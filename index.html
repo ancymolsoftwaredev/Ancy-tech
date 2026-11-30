@@ -3,893 +3,1116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ancymol KK — AI Automation Engineer & Full Stack Developer</title>
-<meta name="description" content="Ancymol KK — AI Automation Engineer and Full Stack Developer in Dubai. AI chatbots, WhatsApp automation and CRM systems for real estate; e-commerce on Next.js, Laravel and Magento 2 for brands in the UAE, Australia and Qatar. UAE employment visa, available to join immediately.">
-<meta property="og:title" content="Ancymol KK — AI Automation Engineer & Full Stack Developer, Dubai">
-<meta property="og:description" content="AI chatbots, WhatsApp automation, CRM systems and e-commerce platforms — 14 shipped projects (9 e-commerce) across the UAE, Australia, Qatar and Indonesia.">
+<title>Ancymol KK — AI Automation, ERP/CRM & E-commerce Engineer · Dubai</title>
+<meta name="description" content="Ancymol KK — Full Stack Developer & AI Automation Engineer in Dubai. n8n, Twilio, OpenAI/LLM, Meta WhatsApp & webhooks, ERP, CRM, inventory, invoicing, Magento, Shopify, WooCommerce, Noon & Amazon. 4 years, immediate joiner.">
+<meta property="og:title" content="Ancymol KK — AI Automation, ERP/CRM & E-commerce Engineer">
 <meta property="og:image" content="assets/profile.webp">
 <link rel="icon" href="assets/profile.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b0a08; --bg2:#12100c; --card:#17140f; --line:#2a241a;
-  --gold:#e8b44a; --gold2:#ffd27a; --goldDim:#8a6a2a;
-  --text:#f3ede2; --muted:#a89f8f; --green:#25d366;
-  --radius:18px;
+  --cream:#f6eedf; --paper:#fbf7ef; --sand:#ecdfc7; --line:#dfcfb2;
+  --oak:#9a6b43; --caramel:#c08a55; --walnut:#5b3b26; --espresso:#2e1f15;
+  --ink:#2b2018; --muted:#7a6650; --gold:#c9a063; --gold2:#e6c48a; --green:#3d8b5a; --red:#b5553c;
+  --r:18px; --shadow:0 18px 50px rgba(62,40,22,.14);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+body{background:var(--cream);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.gold{color:var(--gold)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .mono{font-family:'JetBrains Mono',monospace}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.12;letter-spacing:-.3px}
+h2{font-size:clamp(30px,4vw,46px)}
+.eyebrow{display:inline-block;font:600 12px/1 Inter;letter-spacing:2.2px;text-transform:uppercase;color:var(--oak);margin-bottom:14px}
+.eyebrow::before{content:"";display:inline-block;width:26px;height:1px;background:currentColor;vertical-align:middle;margin-right:10px}
+.sub{color:var(--muted);max-width:640px;margin-top:14px;font-size:17px}
+section{padding:100px 0;position:relative}
+
+/* wood surfaces */
+.wood{color:#f3e7d3;background:
+  repeating-linear-gradient(91deg,rgba(255,235,200,.025) 0 2px,transparent 2px 11px),
+  repeating-linear-gradient(89deg,rgba(0,0,0,.09) 0 1px,transparent 1px 27px),
+  radial-gradient(1200px 500px at 80% 0%,rgba(201,160,99,.18),transparent 60%),
+  linear-gradient(165deg,#4d321f 0%,#2e1f15 55%,#3b2718 100%)}
+.wood .sub{color:#cdb99b}
+.wood .eyebrow{color:var(--gold2)}
+.paper{background:var(--paper)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:14.5px;transition:.25s;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-wood{background:linear-gradient(135deg,#7a5131,#4a2f1d);color:#fbf1df;box-shadow:0 10px 26px rgba(74,47,29,.3)}
+.btn-wood:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(74,47,29,.4)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2e1f15}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-line{border-color:var(--caramel);color:var(--walnut)}
+.btn-line:hover{background:var(--sand)}
+.wood .btn-line{color:#f3e7d3;border-color:rgba(230,196,138,.5)}
+.wood .btn-line:hover{background:rgba(230,196,138,.12)}
 
 /* nav */
-nav{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(12px);background:rgba(11,10,8,.72);border-bottom:1px solid rgba(232,180,74,.12)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-family:'Playfair Display',serif;font-size:22px;font-weight:700}
-.logo span{color:var(--gold)}
-.links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
-.links a:hover{color:var(--gold)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14px;transition:.25s;border:1px solid transparent;cursor:pointer}
-.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1306;box-shadow:0 8px 30px rgba(232,180,74,.25)}
-.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(232,180,74,.4)}
-.btn-ghost{border-color:var(--goldDim);color:var(--text)}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
-.nav-cta{padding:9px 18px}
+nav{position:fixed;inset:0 0 auto;z-index:60;background:rgba(246,238,223,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(154,107,67,.18)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font:700 23px 'Playfair Display',serif;color:var(--espresso)}
+.logo i{color:var(--caramel);font-style:normal}
+.links{display:flex;gap:26px;font-size:14px;color:var(--muted);font-weight:500}
+.links a:hover{color:var(--walnut)}
+@media(max-width:960px){.links{display:none}}
 
 /* hero */
-.hero{overflow:hidden;min-height:100vh;display:flex;align-items:center;padding:140px 0 60px;position:relative;
-  background:radial-gradient(900px 600px at 78% 40%,rgba(232,180,74,.13),transparent 60%),radial-gradient(600px 400px at 10% 90%,rgba(232,180,74,.06),transparent 60%)}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(232,180,74,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(232,180,74,.04) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);pointer-events:none}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative}
-.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid rgba(37,211,102,.35);background:rgba(37,211,102,.08);border-radius:999px;font-size:13px;color:#b8f5cd;margin-bottom:26px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(37,211,102,.7);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-h1{font-family:'Playfair Display',serif;font-size:clamp(40px,6vw,72px);line-height:1.05;letter-spacing:-.5px}
-h1 em{font-style:normal;background:linear-gradient(120deg,var(--gold2),var(--gold) 50%,#c98a1c);-webkit-background-clip:text;background-clip:text;color:transparent}
-.role{margin-top:18px;font-size:clamp(17px,2vw,21px);color:var(--text);font-weight:500;min-height:1.6em}
-.role .typed{color:var(--gold)}
-.role .caret{display:inline-block;width:2px;height:1.1em;background:var(--gold);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
+.hero{padding:150px 0 90px;overflow:hidden;background:
+  radial-gradient(900px 520px at 85% 30%,rgba(192,138,85,.22),transparent 60%),
+  radial-gradient(600px 420px at 0% 100%,rgba(154,107,67,.12),transparent 60%),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border-radius:999px;background:#fff8ea;border:1px solid var(--line);font-size:13px;color:var(--walnut);font-weight:500}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,139,90,.6)}70%{box-shadow:0 0 0 10px rgba(61,139,90,0)}100%{box-shadow:0 0 0 0 rgba(61,139,90,0)}}
+.hero h1{font-size:clamp(40px,5.6vw,70px);margin-top:24px;color:var(--espresso)}
+.hero h1 em{font-style:italic;background:linear-gradient(120deg,#9a6b43,#c08a55 45%,#7a5131);-webkit-background-clip:text;background-clip:text;color:transparent}
+.roles{margin-top:18px;font-size:clamp(17px,2vw,21px);font-weight:600;color:var(--walnut);min-height:1.7em}
+.roles .caret{display:inline-block;width:2px;height:1.05em;background:var(--caramel);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.lead{margin-top:20px;color:var(--muted);font-size:17px;max-width:560px}
-.lead b{color:var(--text);font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-.meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px;color:var(--muted);font-size:14px}
-.meta span{display:flex;align-items:center;gap:7px}
-
-.portrait{position:relative;justify-self:center;width:min(420px,100%);aspect-ratio:1}
-.portrait .ring{position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,var(--gold),transparent 30%,var(--gold2) 50%,transparent 75%,var(--gold));animation:spin 12s linear infinite;filter:blur(.5px)}
-.portrait .ring::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--bg)}
+.lead{color:var(--muted);margin-top:16px;font-size:17px;max-width:600px}
+.lead b{color:var(--ink)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:14px;color:var(--muted)}
+.portrait{position:relative;justify-self:center;width:min(400px,100%);aspect-ratio:1}
+.portrait .ring{position:absolute;inset:-16px;border-radius:50%;background:conic-gradient(from 0deg,#7a5131,#e6c48a,#c08a55,#4a2f1d,#e6c48a,#7a5131);animation:spin 18s linear infinite}
+.portrait .ring::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--cream)}
 @keyframes spin{to{transform:rotate(360deg)}}
-.portrait img{position:relative;width:100%;height:100%;object-fit:cover;object-position:center 20%;border-radius:50%;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(232,180,74,.18)}
-.chip{position:absolute;background:rgba(23,20,15,.92);border:1px solid var(--line);backdrop-filter:blur(8px);border-radius:14px;padding:10px 14px;font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.5);animation:float 5s ease-in-out infinite;white-space:nowrap}
-.chip b{display:block;color:var(--gold);font-size:18px;line-height:1.1}
-.chip.c1{top:6%;left:-12%}
-.chip.c2{bottom:12%;left:-16%;animation-delay:1.2s}
-.chip.c3{top:42%;right:-14%;animation-delay:2.4s}
+.portrait img{position:relative;width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:50%;box-shadow:var(--shadow)}
+.chip{position:absolute;background:#fffaf0;border:1px solid var(--line);border-radius:14px;padding:9px 14px;font-size:12.5px;box-shadow:0 10px 28px rgba(62,40,22,.16);animation:float 6s ease-in-out infinite;white-space:nowrap;color:var(--muted)}
+.chip b{display:block;color:var(--walnut);font-size:15px}
+.chip.c1{top:4%;left:-14%}.chip.c2{bottom:10%;left:-18%;animation-delay:1.5s}.chip.c3{top:38%;right:-16%;animation-delay:.7s}.chip.c4{bottom:-2%;right:4%;animation-delay:2.2s}
 @keyframes float{50%{transform:translateY(-10px)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:70px}
+.stat{background:#fffaf1;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.stat b{font:700 38px 'Playfair Display',serif;color:var(--walnut)}
+.stat span{display:block;color:var(--muted);font-size:13.5px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.portrait{width:280px;margin-top:20px}.stats{grid-template-columns:1fr 1fr}.chip.c1,.chip.c2{left:-6%}.chip.c3{right:-6%}}
 
-/* stats */
-.stats{border-block:1px solid var(--line);background:var(--bg2)}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.stat{padding:34px 20px;text-align:center;border-right:1px solid var(--line)}
-.stat:last-child{border-right:0}
-.stat b{font-family:'Playfair Display',serif;font-size:40px;color:var(--gold);display:block;line-height:1}
-.stat span{color:var(--muted);font-size:14px;margin-top:8px;display:block}
+/* marquee */
+.marquee{overflow:hidden;padding:26px 0;border-block:1px solid rgba(230,196,138,.2)}
+.track{display:flex;gap:56px;width:max-content;animation:mq 40s linear infinite;font:600 20px 'Playfair Display',serif;color:#d9c3a0;white-space:nowrap}
+.track span::before{content:"✦";color:var(--gold);margin-right:56px;font-size:13px}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-/* sections */
-section{padding:110px 0}
-.eyebrow{font-family:'JetBrains Mono',monospace;color:var(--gold);font-size:13px;letter-spacing:2px;text-transform:uppercase;display:inline-flex;align-items:center;gap:12px}
-.eyebrow::before{content:"";flex:0 0 auto;width:34px;height:10px;background:radial-gradient(circle at 5px 5px,var(--gold) 4px,transparent 4.5px),radial-gradient(circle at 17px 5px,transparent 2.6px,var(--gold) 3px,var(--gold) 4px,transparent 4.5px),radial-gradient(circle at 29px 5px,rgba(232,180,74,.35) 4px,transparent 4.5px)}
-.avail{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.avail span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:600;background:var(--card);border:1px solid var(--line)}
-.avail span i{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(232,180,74,.18)}
-.avail span.g i{background:var(--green);box-shadow:0 0 0 3px rgba(37,211,102,.2)}
-h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,48px);line-height:1.15;margin-top:10px}
-.sub{color:var(--muted);max-width:620px;margin-top:14px;font-size:16.5px}
-.head{margin-bottom:56px}
+/* capabilities */
+.caps{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;margin-top:46px}
+.cap{background:#fffaf1;border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.3s;display:flex;flex-direction:column}
+.cap:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--caramel)}
+.cap .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,#f1e2c6,#e2c99f);margin-bottom:14px}
+.cap h3{font-size:20px;color:var(--espresso)}
+.cap p{color:var(--muted);font-size:14.5px;margin:8px 0 14px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--sand);color:var(--walnut)}
+.wood .tag{background:rgba(230,196,138,.14);color:#ecd6b0}
+.cap .watch{margin-top:16px;font-size:13.5px;font-weight:600;color:var(--oak);cursor:pointer;background:none;border:0;text-align:left;font-family:inherit}
+.cap .watch:hover{color:var(--walnut)}
 
-/* about */
-.about{max-width:860px}
-.about p.sub{max-width:none}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
-.facts div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--muted)}
-.facts b{display:block;color:var(--text);font-size:15px}
+/* ===== DEMO STUDIO ===== */
+.studio-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:40px 0 18px}
+.stab{background:rgba(255,248,234,.06);border:1px solid rgba(230,196,138,.25);color:#e9d6b6;padding:9px 15px;border-radius:999px;font:600 13px Inter;cursor:pointer;transition:.2s}
+.stab:hover{background:rgba(230,196,138,.12)}
+.stab.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2e1f15;border-color:transparent}
+.player{display:grid;grid-template-columns:1fr 310px;gap:18px}
+.screen{background:#1d140d;border:1px solid rgba(230,196,138,.25);border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.chrome{display:flex;align-items:center;gap:8px;padding:11px 16px;background:#2a1d13;border-bottom:1px solid rgba(230,196,138,.15)}
+.chrome i{width:11px;height:11px;border-radius:50%;background:#7a5131}.chrome i:nth-child(2){background:#c08a55}.chrome i:nth-child(3){background:#e6c48a}
+.chrome .url{margin-left:12px;flex:1;background:#1d140d;border-radius:8px;padding:5px 12px;font:12px 'JetBrains Mono';color:#bfa883;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.rec{font:600 11px Inter;color:#f0b9a5;display:flex;align-items:center;gap:6px}
+.rec::before{content:"";width:8px;height:8px;border-radius:50%;background:#e0674a;animation:blink 1.2s steps(1) infinite}
+.viewport{position:relative;width:100%;aspect-ratio:760/460;overflow:hidden;background:var(--paper)}
+.canvas{position:absolute;top:0;left:0;width:760px;height:460px;transform-origin:0 0;color:var(--ink);font-size:13px}
+.controls{display:flex;align-items:center;gap:12px;padding:10px 14px;background:#2a1d13}
+.cbtn{width:34px;height:34px;border-radius:50%;border:0;background:var(--gold);color:#2e1f15;font-size:14px;cursor:pointer;display:grid;place-items:center;flex:none}
+.cbtn.ghost{background:transparent;color:#e6c48a;border:1px solid rgba(230,196,138,.35)}
+.bar{flex:1;height:5px;border-radius:9px;background:rgba(230,196,138,.18);overflow:hidden}
+.bar b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--caramel),var(--gold2));transition:width .6s ease}
+.clabel{font:12px 'JetBrains Mono';color:#bfa883;white-space:nowrap}
+.side{background:rgba(255,248,234,.05);border:1px solid rgba(230,196,138,.2);border-radius:20px;padding:22px;display:flex;flex-direction:column}
+.side h3{font-size:22px;color:#fbf1df}
+.side p{font-size:13.5px;color:#cdb99b;margin:8px 0 16px}
+.steps{list-style:none;display:flex;flex-direction:column;gap:9px;flex:1}
+.steps li{font-size:13px;color:#a8946f;padding-left:28px;position:relative;transition:.3s;line-height:1.45}
+.steps li::before{content:"";position:absolute;left:0;top:1px;width:17px;height:17px;border-radius:50%;border:1.5px solid rgba(230,196,138,.35);font-size:10px;display:grid;place-items:center}
+.steps li.now{color:#fbf1df;font-weight:600}
+.steps li.now::before{border-color:var(--gold2);background:rgba(230,196,138,.2);box-shadow:0 0 0 4px rgba(230,196,138,.12)}
+.steps li.done{color:#cdb99b}
+.steps li.done::before{content:"✓";background:var(--gold);border-color:var(--gold);color:#2e1f15;font-weight:700}
+.side .tags{margin-top:16px}
+.note{font-size:12px;color:#a8946f;margin-top:14px}
+.btn-live{background:linear-gradient(135deg,#4fa36f,#2f7a4c);color:#fff;box-shadow:0 10px 26px rgba(47,122,76,.3)}
+.btn-live:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(47,122,76,.42)}
+.livebox{margin-top:16px;padding:14px;border-radius:14px;background:rgba(79,163,111,.12);border:1px solid rgba(79,163,111,.35);font-size:12.5px;color:#d8e8d6}
+.livebox .btn{margin-top:10px;width:100%;justify-content:center}
+@media(max-width:980px){.player{grid-template-columns:1fr}}
 
-/* spotlight */
-.spot{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;background:linear-gradient(160deg,#1a160f,#0f0d09);border:1px solid var(--line);border-radius:28px;padding:56px;position:relative;overflow:hidden}
-.spot::after{content:"";position:absolute;width:420px;height:420px;right:-120px;top:-120px;background:radial-gradient(circle,rgba(232,180,74,.16),transparent 65%);pointer-events:none}
-.tag{display:inline-block;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;background:rgba(232,180,74,.12);color:var(--gold2);border:1px solid rgba(232,180,74,.25)}
-.spot h3{font-family:'Playfair Display',serif;font-size:32px;line-height:1.2;margin:16px 0 14px}
-.spot p{color:var(--muted)}
-.feat{list-style:none;margin:24px 0;display:grid;gap:11px}
-.feat li{display:flex;gap:12px;font-size:15px}
-.feat li::before{content:"";flex:0 0 20px;height:20px;margin-top:2px;border-radius:6px;background:rgba(232,180,74,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23e8b44a'%3E%3Cpath d='M8 13.2 4.8 10l-1.1 1.1L8 15.4l9-9-1.1-1.1z'/%3E%3C/svg%3E") center/14px no-repeat}
-.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 28px;font-size:12.5px}
-.flow span{padding:6px 11px;border-radius:8px;background:#211c13;border:1px solid var(--line)}
-.flow i{color:var(--goldDim);font-style:normal}
+/* shared in-canvas UI */
+.pad{padding:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px}
+.pop{animation:pop .35s cubic-bezier(.2,.9,.3,1.3) both}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.96)}}
+.fade{animation:fade .4s both}@keyframes fade{from{opacity:0}}
+.flash{animation:flash 1s}@keyframes flash{0%{background:#f6dfa9}100%{background:transparent}}
+.tap{animation:tap .5s}@keyframes tap{50%{transform:scale(.93);filter:brightness(.9)}}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700}
+.b-hot{background:#f6d9cc;color:#9a3d22}.b-ok{background:#d9ebdc;color:#2c6b43}.b-warm{background:#f6e6c4;color:#8a5a12}.b-info{background:#e9dcc6;color:#5b3b26}
+.term{background:#1d140d;color:#e6d3b0;font:11.5px/1.65 'JetBrains Mono';border-radius:12px;padding:12px 14px;overflow:hidden}
+.term .g{color:#9fd3a8}.term .y{color:#e6c48a}.term .c{color:#8fb8d6}.term .m{color:#8a7558}.term .r{color:#f0a58a}
+.app{display:grid;grid-template-columns:150px 1fr;height:100%}
+.nav2{background:linear-gradient(180deg,#4a2f1d,#2e1f15);color:#e9d6b6;padding:16px 12px;font-size:12px}
+.nav2 b{font:700 16px 'Playfair Display';color:#fbf1df;display:block;margin-bottom:16px}
+.nav2 div{padding:7px 10px;border-radius:8px;margin-bottom:3px;opacity:.8}
+.nav2 div.on{background:rgba(230,196,138,.2);opacity:1;font-weight:600}
+.main2{padding:16px 18px;overflow:hidden;position:relative}
+.toast{position:absolute;right:16px;bottom:16px;background:#2e1f15;color:#fbf1df;padding:11px 14px;border-radius:12px;font-size:12px;box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:330px;border-left:3px solid var(--gold)}
 
-/* phone */
-.phone{width:min(330px,100%);margin:0 auto;background:#0b141a;border-radius:36px;border:8px solid #1f1b14;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 1px rgba(232,180,74,.25);overflow:hidden;position:relative;z-index:1}
-.wa-top{background:#1f2c34;padding:14px 16px;display:flex;align-items:center;gap:11px}
-.wa-av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));display:grid;place-items:center;color:#1a1306;font-weight:700;font-size:13px}
-.wa-top b{font-size:14.5px;display:block}
-.wa-top small{color:#8696a0;font-size:12px}
-.wa-body{padding:16px 12px;height:430px;display:flex;flex-direction:column;gap:8px;background:#0b141a radial-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/16px 16px;overflow:hidden}
-.msg{max-width:84%;padding:8px 11px;border-radius:10px;font-size:13.2px;line-height:1.45;opacity:0;transform:translateY(8px);transition:.4s}
-.msg.show{opacity:1;transform:none}
-.msg.in{background:#202c33;align-self:flex-start;border-top-left-radius:2px}
-.msg.out{background:#005c4b;align-self:flex-end;border-top-right-radius:2px}
-.msg small{display:block;text-align:right;font-size:10.5px;color:rgba(233,237,239,.55);margin-top:2px}
-.btns{display:flex;flex-direction:column;gap:5px;align-self:flex-start;width:84%;opacity:0;transition:.4s}
-.btns.show{opacity:1}
-.btns span{background:#202c33;color:#53bdeb;text-align:center;padding:7px;border-radius:8px;font-size:13px}
-.btns span.pick{background:#2a3942}
-.hot{align-self:center;font-size:11.5px;background:rgba(232,180,74,.15);color:var(--gold2);border:1px solid rgba(232,180,74,.35);padding:5px 12px;border-radius:999px;opacity:0;transition:.4s}
-.hot.show{opacity:1}
+/* chat */
+.phone{position:absolute;left:40px;top:14px;width:290px;height:432px;border-radius:34px;border:9px solid #2e1f15;background:#efe4d0;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 40px rgba(46,31,21,.3)}
+.wa-h{background:#5b3b26;color:#fbf1df;padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:12.5px}
+.wa-h .av{width:30px;height:30px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font-weight:700;color:#2e1f15}
+.wa-h small{display:block;opacity:.75;font-size:11px}
+.wa-b{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:7px;padding:10px;overflow:hidden;background-image:radial-gradient(rgba(154,107,67,.12) 1px,transparent 1px);background-size:14px 14px}
+.bub{max-width:84%;padding:7px 10px;border-radius:12px;font-size:12px;line-height:1.45;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.bub.in{background:#fff;align-self:flex-start;border-top-left-radius:3px}
+.bub.out{background:#e4ecd2;align-self:flex-end;border-top-right-radius:3px}
+.bub small{display:block;text-align:right;font-size:9.5px;color:#8a7558}
+.qr{display:flex;gap:5px;flex-wrap:wrap;align-self:flex-end;max-width:90%;justify-content:flex-end}
+.qr span{background:#fff;border:1px solid #c9b48f;color:#5b3b26;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:600}
+.typing{display:flex;gap:4px;padding:10px 12px;background:#fff;border-radius:12px;align-self:flex-start}
+.typing i{width:6px;height:6px;border-radius:50%;background:#b39b78;animation:bounce 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bounce{50%{transform:translateY(-4px)}}
+.paycard{background:#fff;border-radius:12px;padding:10px;align-self:flex-start;width:84%;font-size:12px;border:1px solid var(--line)}
+.paycard b{display:block;font-size:13px}
+.paycard .pb{margin-top:8px;background:#5b3b26;color:#fff;text-align:center;border-radius:8px;padding:6px;font-weight:600}
+.brain{position:absolute;left:360px;top:20px;width:380px;display:flex;flex-direction:column;gap:10px}
+
+/* voice */
+.callcard{position:absolute;left:30px;top:30px;width:300px;height:400px;border-radius:24px;background:linear-gradient(170deg,#5b3b26,#2e1f15);color:#fbf1df;text-align:center;padding:30px 20px}
+.callcard .big{width:84px;height:84px;margin:10px auto 14px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font-size:34px;color:#2e1f15}
+.ringing .big{animation:pulse2 1.2s infinite}
+@keyframes pulse2{0%{box-shadow:0 0 0 0 rgba(230,196,138,.6)}100%{box-shadow:0 0 0 26px rgba(230,196,138,0)}}
+.wave{display:flex;gap:4px;justify-content:center;align-items:center;height:60px;margin-top:20px}
+.wave i{width:5px;background:var(--gold2);border-radius:3px;height:8px;transition:height .15s}
+
+/* n8n */
+.flowc{position:absolute;inset:0;background:#f8f1e4;background-image:radial-gradient(rgba(154,107,67,.18) 1px,transparent 1px);background-size:18px 18px}
+.node{position:absolute;width:142px;background:#fff;border:1.5px solid #d9c6a4;border-radius:14px;padding:10px 12px;font-size:11.5px;box-shadow:0 6px 16px rgba(62,40,22,.08);transition:.3s}
+.node b{display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--espresso)}
+.node .i{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;background:var(--sand);font-size:13px}
+.node small{color:var(--muted);display:block;margin-top:3px}
+.node.run{border-color:var(--caramel);box-shadow:0 0 0 5px rgba(192,138,85,.2)}
+.node.ok{border-color:var(--green)}
+.node .ms{position:absolute;top:-9px;right:8px;font-size:10px;background:var(--green);color:#fff;padding:1px 7px;border-radius:999px;display:none}
+.node.ok .ms{display:block}
+svg.edges{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg.edges path{fill:none;stroke:#cdb58f;stroke-width:2}
+svg.edges path.live{stroke:var(--caramel);stroke-width:2.5;stroke-dasharray:6 6;animation:dash .6s linear infinite}
+svg.edges path.done{stroke:var(--green)}
+@keyframes dash{to{stroke-dashoffset:-12}}
+
+/* kanban */
+.kb{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.col{background:#f3e9d7;border-radius:12px;padding:9px;min-height:300px}
+.col h4{font-size:11.5px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between}
+.lc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 9px;margin-bottom:7px;font-size:11.5px}
+.lc b{display:block;font-size:12px}
+.lc .src{font-size:10px;color:var(--muted)}
+.lc.hl{border-color:var(--caramel);box-shadow:0 0 0 3px rgba(192,138,85,.25)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi small{color:var(--muted);font-size:10.5px;display:block}
+.kpi b{font:700 20px 'Playfair Display';color:var(--walnut)}
+.kpis.sm b{font-size:16px}
+.kpi em{font-style:normal;font-size:10.5px;color:var(--green);font-weight:600}
+
+/* erp */
+.chart{display:flex;align-items:flex-end;gap:10px;height:130px;padding:10px 6px 0;border-bottom:1px solid var(--line)}
+.chart i{flex:1;background:linear-gradient(180deg,#c08a55,#7a5131);border-radius:6px 6px 0 0;height:0;transition:height .9s cubic-bezier(.2,.9,.3,1)}
+.tbl{width:100%;border-collapse:collapse;font-size:11.5px}
+.tbl th{text-align:left;color:var(--muted);font-weight:600;font-size:10.5px;padding:5px 6px;border-bottom:1px solid var(--line)}
+.tbl td{padding:6px;border-bottom:1px solid #efe3cd}
+.tbl td.mono{white-space:nowrap;font-size:10.5px}
+.meter{height:6px;border-radius:5px;background:#efe3cd;overflow:hidden;width:90px}
+.meter b{display:block;height:100%;background:var(--green);transition:width .8s}
+.meter b.low{background:var(--red)}
+
+/* checkout */
+.shop{position:absolute;left:18px;top:18px;width:440px;height:424px}
+.bus{position:absolute;right:18px;top:18px;width:270px;height:424px}
+.prod{display:flex;gap:14px}
+.pimg{width:150px;height:170px;border-radius:14px;background:radial-gradient(circle at 50% 35%,#f8e7c4,#d9b27a 60%,#9a6b43);display:grid;place-items:center;font-size:56px}
+.field{border:1px solid var(--line);border-radius:9px;padding:8px 10px;margin-bottom:7px;font-size:12px;background:#fff;min-height:33px}
+.field small{display:block;font-size:9.5px;color:var(--muted)}
+.pm{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.pm div{border:1.5px solid var(--line);border-radius:10px;padding:8px;font-size:11.5px;font-weight:600;background:#fff}
+.pm div small{display:block;font-weight:400;color:var(--muted);font-size:10px}
+.pm div.sel{border-color:var(--walnut);background:#f7ecd8}
+.spinner{width:34px;height:34px;border:4px solid var(--sand);border-top-color:var(--walnut);border-radius:50%;animation:spin .8s linear infinite;margin:20px auto}
+.ev{display:flex;gap:8px;align-items:flex-start;font-size:11.5px;padding:7px 9px;background:#fff;border:1px solid var(--line);border-radius:9px;margin-bottom:6px}
+.ev code{font:600 10.5px 'JetBrains Mono';color:var(--oak)}
+
+/* sync */
+.syncg td.v{font-family:'JetBrains Mono';font-weight:600;text-align:center}
+.mk{font-size:10.5px;font-weight:700}
+
+/* meta ads */
+.adprev{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;width:270px}
+.adimg{height:150px;background:linear-gradient(135deg,#7a5131,#c08a55 55%,#f1dcb3);display:grid;place-items:center;color:#fff;font:700 24px 'Playfair Display';text-align:center;padding:10px}
+.adbody{padding:10px 12px;font-size:12px}
+.variant{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:12px;margin-bottom:7px;min-height:40px}
+.variant.pick{border-color:var(--green);box-shadow:0 0 0 3px rgba(61,139,90,.18)}
+
+/* api */
+.code{background:#1d140d;color:#e6d3b0;font:11.5px/1.6 'JetBrains Mono';border-radius:12px;padding:12px 14px;white-space:pre;overflow:hidden}
+.code .k{color:#e6c48a}.code .s{color:#9fd3a8}.code .n{color:#8fb8d6}.code .p{color:#f0a58a}
 
 /* projects */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.3s;position:relative}
-.card:hover{transform:translateY(-6px);border-color:rgba(232,180,74,.45);box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 0 1px rgba(232,180,74,.1)}
-.shot{height:180px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px}
-.shot::before{content:"";position:absolute;inset:0;background:var(--g)}
-.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(transparent,#000)}
-.browser{position:absolute;top:16px;left:18px;display:flex;gap:5px;z-index:1}
-.browser i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.35)}
-.shot .big{position:relative;z-index:1;font-family:'Playfair Display',serif;font-size:27px;font-weight:700;line-height:1.1;text-shadow:0 2px 20px rgba(0,0,0,.4)}
-.shot .ico{position:absolute;right:18px;top:12px;font-size:44px;z-index:1;opacity:.9}
-.card-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
-.card-body .where{font-size:12px;color:var(--gold);font-weight:600;letter-spacing:.5px;text-transform:uppercase}
-.card-body h4{font-size:19px;margin:6px 0 8px}
-.card-body p{color:var(--muted);font-size:14.5px;flex:1}
-.stack{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 18px}
-.stack span{font-size:11.5px;padding:4px 9px;border-radius:6px;background:#211c13;color:#d9cdb5;border:1px solid var(--line)}
-.view{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--gold)}
-.view svg{transition:.25s}
-.card:hover .view svg{transform:translateX(4px)}
-.card.wide{grid-column:span 2}
-.card.wide .shot{height:180px}
-.card.hide{display:none}
-.card.full{grid-column:1/-1}
-.filters{display:flex;flex-wrap:wrap;gap:10px;margin:-26px 0 34px}
-.filters button{font:inherit;font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);cursor:pointer;transition:.2s}
-.filters button:hover{color:var(--gold);border-color:var(--goldDim)}
-.filters button.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1306;border-color:transparent}
-.filters button small{opacity:.7;margin-left:4px}
-
-/* AI capabilities */
-.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.cap{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.3s}
-.cap:hover{border-color:rgba(232,180,74,.45);transform:translateY(-4px)}
-.cap .ci{width:46px;height:46px;border-radius:13px;background:rgba(232,180,74,.12);display:grid;place-items:center;font-size:22px;margin-bottom:16px}
-.cap h4{font-size:17.5px;margin-bottom:8px}
-.cap p{color:var(--muted);font-size:14.5px}
-.cap .mono{display:block;margin-top:14px;font-size:11.5px;color:var(--goldDim)}
-
-/* announcement bar (store-style) */
-.announce{height:34px;display:flex;align-items:center;justify-content:center;gap:18px;font-size:12.5px;font-weight:500;color:#1a1306;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));overflow:hidden;white-space:nowrap}
-.announce a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
-.announce .sep{opacity:.45}
-
-/* brand ticker */
-.ticker{border-bottom:1px solid var(--line);background:var(--bg);padding:26px 0;overflow:hidden;position:relative}
-.ticker::before,.ticker::after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:1;pointer-events:none}
-.ticker::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
-.ticker::after{right:0;background:linear-gradient(-90deg,var(--bg),transparent)}
-.ticker small{display:block;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:2px;color:var(--muted);text-transform:uppercase;margin-bottom:16px}
-.track{display:flex;width:max-content;animation:marquee 38s linear infinite}
-.ticker:hover .track{animation-play-state:paused}
-.track span{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:#5d5444;padding:0 34px;display:flex;align-items:center;gap:34px;transition:.2s}
-.track span::after{content:"✦";font-size:13px;color:var(--goldDim)}
-.track span:hover{color:var(--gold)}
-@keyframes marquee{to{transform:translateX(-50%)}}
-
-/* store-style project cards */
-.ribbon{position:absolute;top:12px;left:72px;z-index:2;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;padding:4px 10px;border-radius:6px;display:inline-flex;align-items:center;gap:6px}
-.ribbon.live{background:rgba(37,211,102,.16);color:#9ff0bd;border:1px solid rgba(37,211,102,.4)}
-.ribbon.live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green)}
-.ribbon.priv{background:rgba(255,255,255,.08);color:#d9cdb5;border:1px solid rgba(255,255,255,.18)}
-.qv{position:absolute;left:50%;top:50%;z-index:3;transform:translate(-50%,-30%);opacity:0;transition:.3s;background:rgba(11,10,8,.85);border:1px solid var(--gold);color:var(--gold2);font-size:13px;font-weight:700;padding:10px 18px;border-radius:999px;backdrop-filter:blur(6px);white-space:nowrap}
-.card:hover .qv{opacity:1;transform:translate(-50%,-50%)}
-.card .shot::before{transition:transform .6s ease}
-.card:hover .shot::before{transform:scale(1.08)}
-
-/* service packages */
-.pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
-.pk{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 26px;display:flex;flex-direction:column;position:relative;transition:.3s}
-.pk:hover{transform:translateY(-6px);border-color:rgba(232,180,74,.45)}
-.pk.best{background:linear-gradient(170deg,#211a0e,#15120c);border-color:var(--gold);box-shadow:0 30px 70px rgba(232,180,74,.12)}
-.pk .flag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1306;font-size:11.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;padding:5px 14px;border-radius:999px;white-space:nowrap}
-.pk .pi{font-size:30px}
-.pk h4{font-family:'Playfair Display',serif;font-size:24px;margin:12px 0 6px}
-.pk .for{color:var(--muted);font-size:14.5px}
-.pk ul{list-style:none;margin:20px 0 26px;display:grid;gap:10px;flex:1}
-.pk li{display:flex;gap:10px;font-size:14.5px;color:#cfc6b6}
-.pk li::before{content:"✓";color:var(--gold);font-weight:700}
-.pk .btn{justify-content:center}
-.btn-wa{background:var(--green);color:#06210f;box-shadow:0 8px 26px rgba(37,211,102,.25)}
-.btn-wa:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(37,211,102,.4)}
-
-/* floating WhatsApp */
-.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px}
-.wa-float .lbl{background:#fff;color:#0b141a;font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0;transform:translateX(8px);transition:.3s;pointer-events:none;white-space:nowrap}
-.wa-float:hover .lbl,.wa-float.peek .lbl{opacity:1;transform:none}
-.wa-btn{width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.45);position:relative;transition:.25s}
-.wa-btn:hover{transform:scale(1.08)}
-.wa-btn::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:waRing 2.2s ease-out infinite}
-@keyframes waRing{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
-.wa-btn svg{width:32px;height:32px}
-.wa-btn .n{position:absolute;top:-2px;right:-2px;width:20px;height:20px;border-radius:50%;background:#ff3b30;color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;border:2px solid var(--bg)}
-
-/* experience */
-.timeline{position:relative;max-width:860px}
-.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--gold),var(--line))}
-.job{position:relative;padding-left:44px;margin-bottom:46px}
-.job::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);box-shadow:0 0 18px rgba(232,180,74,.5)}
-.job .when{font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--gold)}
-.job h4{font-size:21px;margin-top:4px}
-.job .co{color:var(--muted);font-size:15px}
-.job ul{margin-top:12px;padding-left:18px;color:#cfc6b6;font-size:15px;display:grid;gap:6px}
-.job ul li::marker{color:var(--gold)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.fbtn{border:1px solid var(--line);background:#fffaf1;padding:8px 16px;border-radius:999px;font:600 13px Inter;color:var(--muted);cursor:pointer}
+.fbtn.on{background:var(--walnut);color:#fbf1df;border-color:var(--walnut)}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px;margin-top:26px}
+.proj{background:#fffaf1;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.proj:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.proj .top{height:120px;position:relative;display:flex;align-items:flex-end;padding:16px 18px;color:#fbf1df;background:linear-gradient(135deg,#5b3b26,#2e1f15)}
+.proj .top::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(91deg,rgba(255,235,200,.04) 0 2px,transparent 2px 12px)}
+.proj .top span{position:relative;z-index:1;font:700 22px 'Playfair Display'}
+.proj .top em{position:absolute;right:16px;top:14px;font-size:30px;font-style:normal;z-index:1}
+.proj .body{padding:18px;flex:1;display:flex;flex-direction:column}
+.proj .meta{font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--oak)}
+.proj h3{font-size:18px;margin:6px 0;color:var(--espresso)}
+.proj p{font-size:14px;color:var(--muted);flex:1;margin-bottom:12px}
+.proj a.go{margin-top:14px;font-weight:600;font-size:13.5px;color:var(--walnut)}
+.proj a.go:hover{color:var(--caramel)}
 
 /* skills */
-.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.sk{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.sk h5{font-size:15px;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:9px}
-.sk div{display:flex;flex-wrap:wrap;gap:7px}
-.sk span{font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:#1d1912}
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;margin-top:40px}
+.sk{border:1px solid rgba(230,196,138,.22);background:rgba(255,248,234,.04);border-radius:var(--r);padding:22px}
+.sk h3{font-size:19px;color:#fbf1df;margin-bottom:12px}
+
+/* experience */
+.tl{margin-top:44px;border-left:2px solid var(--line);padding-left:30px;display:flex;flex-direction:column;gap:30px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-39px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--caramel);border:4px solid var(--cream)}
+.job .when{font:600 12px 'JetBrains Mono';color:var(--oak)}
+.job h3{font-size:22px;color:var(--espresso);margin:4px 0}
+.job .co{color:var(--muted);font-weight:600;font-size:14px}
+.job ul{margin:10px 0 0 18px;color:var(--muted);font-size:15px}
+.job li{margin:4px 0}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.sv{background:#fffaf1;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.sv.feat{background:linear-gradient(165deg,#5b3b26,#2e1f15);color:#f3e7d3;border-color:transparent;transform:translateY(-10px)}
+.sv h3{font-size:24px}
+.sv p{color:var(--muted);font-size:14.5px;margin:8px 0 14px}
+.sv.feat p{color:#cdb99b}
+.sv ul{list-style:none;flex:1;font-size:14.5px;margin-bottom:22px}
+.sv li{padding:6px 0 6px 24px;position:relative}
+.sv li::before{content:"✦";position:absolute;left:0;color:var(--caramel)}
+@media(max-width:900px){.svc{grid-template-columns:1fr}.sv.feat{transform:none}}
 
 /* contact */
-.contact{text-align:center;background:radial-gradient(700px 360px at 50% 0%,rgba(232,180,74,.14),transparent 70%),var(--bg2);border-top:1px solid var(--line)}
-.contact h2{max-width:760px;margin:10px auto 0}
-.contact .sub{margin:16px auto 0}
+.contact{text-align:center}
+.contact h2{max-width:780px;margin:0 auto}
 .contact .cta{justify-content:center}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:860px;margin:44px auto 0}
-.cc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;transition:.25s;text-align:left;display:flex;gap:14px;align-items:center}
-.cc:hover{border-color:var(--gold)}
-.cc .ic{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:rgba(232,180,74,.12);display:grid;place-items:center;font-size:19px}
-.cc small{color:var(--muted);font-size:12px;display:block}
-.cc b{font-size:14px;font-weight:600;word-break:break-word}
-footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.clist{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:36px}
+.clist a{border:1px solid rgba(230,196,138,.3);border-radius:14px;padding:14px 20px;font-size:14px;color:#ecd6b0}
+.clist a:hover{background:rgba(230,196,138,.1)}
+footer{text-align:center;padding:26px;font-size:13px;color:#a8946f;background:#21160e}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:70;width:56px;height:56px;border-radius:50%;background:#3d8b5a;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);color:#fff;font-size:26px}
 
-/* reveal */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
-.rv.in{opacity:1;transform:none}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
-/* responsive */
-@media (max-width:980px){
-  .about{grid-template-columns:1fr;gap:44px}
-  .hero-grid,.spot{grid-template-columns:1fr}
-  .portrait{order:-1;width:min(300px,78vw);margin-top:10px}
-  .chip.c1{left:-6%}.chip.c2{left:-8%}.chip.c3{right:-6%}
-  .grid,.caps{grid-template-columns:1fr 1fr}
-  .pk-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto;gap:30px}
-  .card.wide{grid-column:span 2}
-  .skills{grid-template-columns:1fr 1fr}
-  .spot{padding:36px 26px}
-  .links{display:none}
-}
-@media (max-width:640px){
-  .facts{grid-template-columns:1fr}
-    .wrap{padding:0 16px}
-  section{padding:80px 0}
-  .stats .wrap{grid-template-columns:1fr 1fr}
-  .stat:nth-child(2){border-right:0}
-  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .grid,.skills,.cards,.caps,.pk-grid{grid-template-columns:1fr}
-  .pk-grid{gap:30px}
-  .announce .hide-sm{display:none}
-  .track span{font-size:21px;padding:0 22px;gap:22px}
-  .wa-float{right:16px;bottom:16px}
-  .wa-btn{width:54px;height:54px}
-  .wa-float .lbl{display:none}
-  .filters{margin:-30px 0 26px}
-  .card.wide{grid-column:auto}
-  .chip{font-size:11px;padding:7px 10px}.chip b{font-size:15px}
-  .chip.c1{left:-4%}.chip.c2{left:-4%}.chip.c3{right:-4%}
-  .spot{padding:28px 18px;border-radius:22px}
-  .spot h3{font-size:26px}
-  .hero{text-align:left}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.msg,.btns,.hot{opacity:1;transform:none}.track{flex-wrap:wrap;width:auto;justify-content:center}}
+/* =================== PREMIUM LAYER =================== */
+:root{--serif:'Cormorant Garamond','Playfair Display',Georgia,serif;--foil:linear-gradient(115deg,#8a5a2b 0%,#c99a5b 22%,#f3dcae 38%,#b9844a 55%,#e9c98f 72%,#8a5a2b 100%);--hair:rgba(169,124,74,.32)}
+::selection{background:#e6c48a;color:#2e1f15}
+body{background:#f4ebdb}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.07;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3,.logo,.stat b,.side h3,.proj .top span{font-family:var(--serif);letter-spacing:-.2px}
+h2{font-size:clamp(38px,5vw,62px);font-weight:600;line-height:1.02}
+h2 em,.hero h1 em{font-style:italic;font-weight:500}
+.foil{background:var(--foil);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 8s ease-in-out infinite}
+@keyframes foil{50%{background-position:100% 0}}
+.eyebrow{font-size:11px;letter-spacing:3.5px}
+.eyebrow b{font:italic 700 19px var(--serif);letter-spacing:.5px;margin-right:10px;color:var(--oak);font-variant-numeric:lining-nums}
+.wood .eyebrow b{color:#e6c48a}
+.wood .btn-line{background:rgba(255,248,234,.06);color:#f3e7d3;border-color:rgba(230,196,138,.45)}
+.wood .btn-line:hover{background:rgba(230,196,138,.14)}
+.eyebrow::before{width:40px}
+section{padding:130px 0}
 
-/* ===== Wood + cream theme ===== */
-:root{
-  --bg:#2e1d10; --bg2:#3a2615; --card:#46301c; --line:#6b4a2c;
-  --text:#f8efdc; --muted:#d6c2a2; --goldDim:#b88a3e;
-  --grain:repeating-linear-gradient(91deg,rgba(0,0,0,.10) 0 2px,transparent 2px 7px,rgba(255,214,160,.035) 7px 8px,transparent 8px 19px),
-          repeating-linear-gradient(89deg,rgba(0,0,0,.06) 0 1px,transparent 1px 41px);
-}
-body{background:var(--grain),linear-gradient(180deg,#3b2615,#2a1a0e 60%,#331f11);background-attachment:fixed}
-nav{background:rgba(52,33,18,.88);border-bottom-color:rgba(232,180,74,.25)}
-.stats,#experience,.contact{background-image:var(--grain)}
-.chip{background:rgba(70,47,27,.94)}
-.spot{background:var(--grain),linear-gradient(160deg,#4a3019,#2f1d0f)}
-.flow span{background:#563a22}
-.stack span{background:#563a22;color:#f1e2c6}
-.job ul{color:#eadbc0}
-.qv{background:rgba(46,29,16,.9)}
-.track span{color:#a98a63}
+/* scroll progress + floating nav */
+#progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:90;background:var(--foil);box-shadow:0 0 12px rgba(201,154,91,.6)}
+nav{top:14px;left:50%;right:auto;transform:translateX(-50%);width:min(1180px,calc(100% - 28px));border-radius:999px;border:1px solid var(--hair);background:rgba(251,246,236,.72);box-shadow:0 10px 40px rgba(62,40,22,.08);transition:.4s}
+nav .wrap{height:62px;padding:0 10px 0 26px}
+nav.scrolled{background:rgba(251,246,236,.9);box-shadow:0 18px 50px rgba(62,40,22,.16)}
+.logo{font-size:27px;font-weight:700}
+.logo i{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.links a{position:relative}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:1px;background:var(--caramel);transition:.35s}
+.links a:hover::after{right:0}
 
-/* cream bands */
-#about,#ai,#projects,#services,#skills{
-  --bg:#f7efe0; --bg2:#efe3cc; --card:#fffaf2; --line:#e4d3b3;
-  --text:#2f1e10; --muted:#6e573f; --gold:#9a6618; --gold2:#7e500d; --goldDim:#b88a3e;
-  background:radial-gradient(900px 500px at 85% 0%,rgba(232,180,74,.12),transparent 60%),var(--bg);color:var(--text)
-}
-#projects,#services{background:#f2e7d3}
-#about .card,#ai .cap,#projects .card,#services .pk,#skills .sk span,#about .facts div{box-shadow:0 6px 22px rgba(90,58,25,.08)}
-#projects .card:hover,#services .pk:hover,#ai .cap:hover{box-shadow:0 24px 50px rgba(90,58,25,.18),0 0 0 1px rgba(154,102,24,.25)}
-#projects .stack span,#services .stack span{background:#f1e4cc;color:#5a4128;border-color:#e2cfac}
-#services .pk li{color:#4f3b26}
-#services .pk.best{background:linear-gradient(170deg,#fff4dc,#fbe9c6);border-color:#c8963c;box-shadow:0 30px 70px rgba(154,102,24,.18)}
-#skills .sk span{background:#fff6e6;color:#4a3520}
-#projects .filters button.on{color:#fffaf0}
-.eyebrow::before{filter:none}
+/* buttons: sheen */
+.btn{position:relative;overflow:hidden;letter-spacing:.2px}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover::after{left:130%}
+.btn-wood{background:linear-gradient(135deg,#6b452a,#3a2516);box-shadow:0 12px 30px rgba(58,37,22,.32),inset 0 1px 0 rgba(255,230,190,.25)}
+.btn-gold{background:var(--foil);background-size:180% 100%;color:#2e1f15;box-shadow:0 12px 30px rgba(185,132,74,.35),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-line{border-color:var(--hair);background:rgba(255,252,245,.5);backdrop-filter:blur(6px)}
+
+/* hero */
+.hero{padding:170px 0 100px;background:
+ radial-gradient(1100px 600px at 82% 25%,rgba(201,154,91,.26),transparent 60%),
+ radial-gradient(700px 500px at -5% 105%,rgba(154,107,67,.16),transparent 60%),
+ linear-gradient(180deg,#f7efe1,#f1e5cf)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--hair) 1px,transparent 1px);background-size:100% 120px;opacity:.25;mask-image:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent);pointer-events:none}
+.hero{position:relative}
+.hero h1{font-size:clamp(48px,6.8vw,92px);line-height:.98;font-weight:600;letter-spacing:-1px}
+.pill{background:rgba(255,252,245,.7);border-color:var(--hair);backdrop-filter:blur(8px);letter-spacing:.3px}
+.roles{font-family:'JetBrains Mono',monospace;font-size:clamp(13px,1.4vw,15px);letter-spacing:.5px;color:var(--oak);font-weight:400}
+.portrait{width:min(390px,100%);aspect-ratio:4/5}
+.portrait .ring{display:none}
+.portrait::before{content:"";position:absolute;inset:-18px -18px 18px 18px;border-radius:999px 999px 28px 28px;border:1px solid #b9844a;opacity:.7}
+.portrait::after{content:"";position:absolute;inset:-60px;z-index:-1;background:radial-gradient(closest-side,rgba(230,196,138,.55),transparent);filter:blur(10px)}
+.portrait img{border-radius:999px 999px 28px 28px;box-shadow:0 40px 90px rgba(62,40,22,.32),0 0 0 8px rgba(251,246,236,.8);object-position:center 18%}
+.seal{position:absolute;right:-46px;top:-30px;width:132px;height:132px;z-index:3;animation:spin 26s linear infinite}
+.seal .core{position:absolute;inset:34px;border-radius:50%;background:var(--foil);display:grid;place-items:center;font:italic 700 26px var(--serif);color:#2e1f15;box-shadow:0 10px 30px rgba(62,40,22,.3);animation:spin 26s linear infinite reverse}
+.seal svg{width:100%;height:100%}
+.seal text{font:600 10.5px Inter;letter-spacing:3.2px;fill:#5b3b26;text-transform:uppercase}
+.chip{background:rgba(255,252,245,.82);backdrop-filter:blur(10px);border-color:var(--hair);border-radius:16px;box-shadow:0 18px 40px rgba(62,40,22,.14)}
+.chip b{font:600 17px var(--serif)}
+.chip.c1{top:16%;left:-22%}.chip.c3{top:50%;right:-20%}.chip.c4{bottom:4%;right:-6%}.chip.c2{bottom:20%;left:-24%}
+.stats{gap:0;margin-top:90px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.stat{background:none;border:0;border-radius:0;padding:30px 26px;position:relative}
+.stat+.stat::before{content:"";position:absolute;left:0;top:24px;bottom:24px;width:1px;background:var(--hair)}
+.stat b{font-size:58px;font-weight:600;line-height:1;background:linear-gradient(180deg,#b07a45,#5b3b26);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{margin-top:8px;letter-spacing:.2px}
+
+/* wood: vignette + gold hairlines + spotlight */
+.wood{position:relative;isolation:isolate}
+.wood::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(600px 400px at var(--mx,50%) var(--my,30%),rgba(230,196,138,.13),transparent 70%),radial-gradient(ellipse at center,transparent 50%,rgba(0,0,0,.35))}
+section.wood{border-top:1px solid rgba(230,196,138,.25);border-bottom:1px solid rgba(230,196,138,.25)}
+.marquee{background:linear-gradient(90deg,#2e1f15,#4a2f1d,#2e1f15)}
+.track{font:italic 600 26px var(--serif);color:#e6cfa4}
+
+/* capability cards */
+.caps{gap:22px}
+.cap{background:linear-gradient(180deg,#fffdf8,#f8eedc);border:1px solid var(--hair);border-radius:24px;padding:30px;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 #fff,0 1px 2px rgba(62,40,22,.05)}
+.cap::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:var(--foil);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:.4s}
+.cap:hover::before{opacity:1}
+.cap:hover{transform:translateY(-8px);box-shadow:0 30px 60px rgba(62,40,22,.16)}
+.cap .ic{width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff6e2,#e8cfa2 70%);border:1px solid rgba(185,132,74,.45);box-shadow:inset 0 -3px 8px rgba(154,107,67,.2),0 6px 14px rgba(62,40,22,.1);font-size:23px}
+.cap .ic,.proj .top em{filter:sepia(.55) saturate(.9)}
+.cap h3{font-size:26px;font-weight:600}
+.cap .num{position:absolute;right:24px;top:20px;font:italic 500 40px var(--serif);color:rgba(169,124,74,.22)}
+.tag{background:rgba(236,223,199,.6);border:1px solid rgba(169,124,74,.18);font-weight:500}
+.cap .watch{font:italic 600 17px var(--serif);letter-spacing:.2px}
+
+/* demo studio */
+.screen{border:1px solid rgba(230,196,138,.4);border-radius:26px;padding:8px;background:linear-gradient(160deg,#3a2718,#1d140d);box-shadow:0 50px 100px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,230,190,.15)}
+.screen .chrome{border-radius:18px 18px 0 0}
+.screen .controls{border-radius:0 0 18px 18px}
+.side{border-radius:26px;background:linear-gradient(180deg,rgba(255,248,234,.07),rgba(255,248,234,.02));backdrop-filter:blur(8px)}
+.side h3{font-size:30px;font-weight:600}
+.stab{border-radius:999px;padding:10px 17px}
+.stab.on{background:var(--foil);background-size:180% 100%;box-shadow:0 8px 24px rgba(185,132,74,.35)}
+
+/* projects */
+.proj{border-radius:26px;border:1px solid var(--hair);background:#fffcf6}
+.proj .top{height:170px;align-items:flex-end;background:
+ repeating-linear-gradient(91deg,rgba(255,235,200,.035) 0 2px,transparent 2px 12px),
+ radial-gradient(400px 200px at 90% 0%,rgba(230,196,138,.35),transparent 70%),
+ linear-gradient(150deg,#6b452a,#2e1f15)}
+.proj .top span{font-size:32px;font-weight:600}
+.proj .top .idx{position:absolute;left:20px;top:14px;font-variant-numeric:lining-nums;font:italic 600 16px var(--serif);color:#e6c48a;z-index:1;letter-spacing:1px}
+.proj .top em{font-size:34px}
+.proj h3{font-size:23px;font-weight:600}
+.proj a.go{font:italic 600 17px var(--serif)}
+.proj:hover{transform:translateY(-8px);box-shadow:0 30px 60px rgba(62,40,22,.16)}
+.fbtn{border-color:var(--hair);background:rgba(255,252,245,.6)}
+
+/* skills, experience, services */
+.sk{border-radius:22px;background:linear-gradient(180deg,rgba(255,248,234,.06),rgba(255,248,234,.015))}
+.sk h3{font-size:24px;font-weight:600}
+.tl{border-left:1px solid #c9a063}
+.job::before{background:var(--foil);border-color:#fbf7ef;box-shadow:0 0 0 1px #c9a063}
+.job h3{font-size:30px;font-weight:600}
+.sv{border-radius:28px;border:1px solid var(--hair);background:linear-gradient(180deg,#fffdf8,#f8eedc);padding:34px}
+.sv h3{font-size:32px;font-weight:600}
+.sv.feat{background:repeating-linear-gradient(91deg,rgba(255,235,200,.03) 0 2px,transparent 2px 11px),linear-gradient(165deg,#5b3b26,#2e1f15);box-shadow:0 40px 80px rgba(46,31,21,.35);border:1px solid rgba(230,196,138,.4)}
+.contact h2{font-size:clamp(40px,5.4vw,70px)}
+footer{background:#1d140d;padding:60px 20px 30px;border-top:1px solid rgba(230,196,138,.2)}
+footer .sig{display:block;font:italic 600 clamp(56px,10vw,130px)/1 var(--serif);background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:18px;animation:foil 10s ease-in-out infinite}
+
+/* intro */
+#intro{position:fixed;inset:0;z-index:300;background:#21160e;display:grid;place-items:center;transition:opacity .8s,visibility .8s}
+#intro span{font:italic 600 78px var(--serif);background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 2s ease-in-out infinite;letter-spacing:2px}
+#intro i{display:block;width:120px;height:1px;margin:10px auto 0;background:var(--foil);transform-origin:left;animation:line 1.1s ease forwards;transform:scaleX(0)}
+@keyframes line{to{transform:scaleX(1)}}
+#intro.out{opacity:0;visibility:hidden}
+
+@media(max-width:900px){.seal{width:100px;height:100px;right:-18px;top:-26px}.seal .core{inset:26px;font-size:20px}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3)::before{display:none}.stat b{font-size:44px}.chip.c1,.chip.c2{left:-8%}.chip.c3,.chip.c4{right:-8%}nav .links{display:none}section{padding:96px 0}}
+
+/* =================== HERO: WOOD & GOLD =================== */
+.hero{color:#f6e9d2;isolation:isolate;background:
+ radial-gradient(900px 560px at 78% 28%,rgba(230,190,120,.28),transparent 62%),
+ radial-gradient(700px 460px at 8% 100%,rgba(201,154,91,.16),transparent 60%),
+ repeating-linear-gradient(91deg,rgba(255,232,190,.022) 0 2px,transparent 2px 13px),
+ repeating-linear-gradient(89.3deg,rgba(0,0,0,.1) 0 1px,transparent 1px 37px),
+ linear-gradient(160deg,#5a3a24 0%,#3a2617 45%,#24170e 100%)}
+.hero::before{display:none}
+.hero h1.hx{color:#f6e9d2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 45%,rgba(0,0,0,.45))}
+#dust{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero .pill{background:rgba(255,240,210,.06);border-color:rgba(230,196,138,.38);color:#ecd6b0}
+.hx{font-size:clamp(46px,6.2vw,88px)!important;line-height:1.02!important;color:#f6e9d2;margin-top:26px!important;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hx .ln{display:block}
+.hx .w{display:inline-block;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+.hx .ln:nth-child(1) .w:nth-child(1){animation-delay:.9s}.hx .ln:nth-child(1) .w:nth-child(2){animation-delay:1s}
+.hx .ln:nth-child(3) .w:nth-child(1){animation-delay:1.25s}.hx .ln:nth-child(3) .w:nth-child(2){animation-delay:1.33s}.hx .ln:nth-child(3) .w:nth-child(3){animation-delay:1.41s}.hx .ln:nth-child(3) .w:nth-child(4){animation-delay:1.49s}
+@keyframes rise{from{opacity:0;transform:translateY(55%) rotate(2deg);filter:blur(8px)}}
+.gold-i{font-style:italic;font-weight:500;color:#e6c48a}
+.rotl{position:relative;white-space:nowrap;padding-bottom:.08em;animation:rise 1s 1.1s cubic-bezier(.2,.8,.2,1) both}
+.rot{display:inline-block;font-style:italic;font-weight:500;padding:0 .06em .06em 0;background:var(--foil);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 6s ease-in-out infinite;transition:opacity .45s,transform .45s,filter .45s;filter:drop-shadow(0 4px 18px rgba(230,180,100,.25))}
+.rot.out{opacity:0;transform:translateY(-35%);filter:blur(8px)}
+.rot.pre{opacity:0;transform:translateY(35%);filter:blur(8px);transition:none}
+.swash{position:absolute;left:0;bottom:-.06em;height:.26em;width:var(--sw,100%);overflow:visible;transition:width .5s}
+.swash path{fill:none;stroke:url(#sg);stroke-width:3.2;stroke-linecap:round;stroke-dasharray:460;stroke-dashoffset:460;animation:draw 1.2s 1.5s ease forwards}
+.swash.re path{animation:draw 1s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero .roles{color:#e6c48a;margin-top:26px}
+.hero .roles .caret{background:#e6c48a}
+.hero .lead{color:#cdb796}
+.hero .lead b{color:#f6e3c0}
+.hero .facts{color:#bfa883}
+.hero .btn-wood{background:var(--foil);background-size:180% 100%;color:#2e1f15;box-shadow:0 14px 34px rgba(185,132,74,.38),inset 0 1px 0 rgba(255,255,255,.5)}
+.hero .btn-line{background:rgba(255,248,234,.05);color:#f3e7d3;border-color:rgba(230,196,138,.45)}
+.hero .btn-line:hover{background:rgba(230,196,138,.14)}
+.hero .portrait::before{border-color:#d9ae6c;opacity:.85}
+.hero .portrait::after{background:radial-gradient(closest-side,rgba(230,180,100,.45),transparent)}
+.hero .portrait img{box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 8px #2e1f15,0 0 0 9.5px #c9a063}
+.hero .seal text{fill:#e6c48a}
+.hero .chip{background:rgba(40,26,16,.72);border-color:rgba(230,196,138,.38);color:#cbb592;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hero .chip b{color:#f3dcae}
+.hero .stats{border-color:rgba(230,196,138,.3)}
+.hero .stat+.stat::before{background:rgba(230,196,138,.3)}
+.hero .stat b{background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .stat span{color:#cbb592}
+@media(max-width:900px){.hx{font-size:clamp(38px,12vw,56px)!important}}
+
+/* =================== PROJECTS: PREMIUM GALLERY =================== */
+.projects{grid-template-columns:repeat(2,1fr);gap:30px;margin-top:34px}
+.pc{background:#fffcf6;border:1px solid var(--hair);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;position:relative}
+.pc:hover{transform:translateY(-8px);box-shadow:0 40px 80px -20px rgba(62,40,22,.35)}
+.pc .shot{display:block;position:relative;margin:14px 14px 0;border-radius:18px;overflow:hidden;background:#24170e;padding:0;box-shadow:0 0 0 1px rgba(201,154,91,.55),0 18px 40px -18px rgba(46,31,21,.6);isolation:isolate}
+.pc .bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:linear-gradient(180deg,#3a2617,#2b1c11);border-bottom:1px solid rgba(230,196,138,.25)}
+.pc .bar i{width:9px;height:9px;border-radius:50%;background:#7a5636}.pc .bar i:nth-child(1){background:#d9ae6c}
+.pc .bar span{margin-left:10px;flex:1;max-width:260px;font:500 11px 'JetBrains Mono',monospace;color:#d6bf98;background:rgba(255,240,210,.07);border:1px solid rgba(230,196,138,.18);padding:3px 10px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc .view{aspect-ratio:16/10;overflow:hidden;position:relative}
+.pc .view img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .6s;filter:saturate(.92) sepia(.08)}
+.pc:hover .view img{transform:scale(1.06);filter:none}
+.pc .view::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(36,23,14,.55));pointer-events:none}
+.pc .no{position:absolute;left:16px;bottom:14px;z-index:2;font:italic 600 17px var(--serif);color:#f3dcae;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.pc .cat{position:absolute;right:14px;top:44px;z-index:2;font:600 10.5px Inter;letter-spacing:1.4px;text-transform:uppercase;color:#2e1f15;background:var(--foil);background-size:200% 100%;padding:6px 11px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.pc .peek{position:absolute;right:16px;bottom:14px;z-index:2;font:600 12px Inter;color:#2e1f15;background:#f6e9d2;padding:7px 13px;border-radius:999px;opacity:0;transform:translateY(8px);transition:.35s}
+.pc:hover .peek{opacity:1;transform:none}
+.pc .pb{padding:22px 26px 26px;flex:1;display:flex;flex-direction:column}
+.pc .meta{font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--oak)}
+.pc h3{font:600 30px/1.05 var(--serif);color:var(--espresso);margin:8px 0 2px}
+.pc h4{font:italic 500 18px var(--serif);color:#9a7040;margin:0 0 10px}
+.pc p{font-size:14.5px;color:var(--muted);flex:1;margin:0 0 16px;line-height:1.65}
+.pc .go{margin-top:18px;padding-top:16px;border-top:1px solid var(--hair);font:italic 600 18px var(--serif);color:var(--walnut);display:flex;justify-content:space-between;align-items:center}
+.pc .go span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--foil);background-size:200% 100%;color:#2e1f15;font-style:normal;transition:.35s}
+.pc:hover .go span{transform:rotate(-45deg)}
+.pc .go.off{color:#8a735a;font-size:16px}
+/* featured */
+.pc.feat{grid-column:1/-1;display:grid;grid-template-columns:1.35fr 1fr;align-items:stretch;background:linear-gradient(160deg,#4a3020,#2a1b10);border-color:rgba(230,196,138,.4)}
+.pc.feat .shot{margin:18px 0 18px 18px}
+.pc.feat .view{aspect-ratio:auto;height:calc(100% - 30px);min-height:380px}
+.pc.feat .pb{padding:40px 40px 36px;color:#f3e7d3;justify-content:center}
+.pc.feat .meta{color:#d9ae6c}
+.pc.feat h3{font-size:48px;color:#f6e9d2}
+.pc.feat h4{color:#e6c48a;font-size:21px}
+.pc.feat p{color:#cdb796;flex:none;font-size:15.5px}
+.pc.feat .tag{background:rgba(230,196,138,.12);border-color:rgba(230,196,138,.3);color:#ecd6b0}
+.pc.feat .go{color:#f3dcae;border-color:rgba(230,196,138,.3)}
+.pc.feat::before{content:"Featured";position:absolute;right:24px;top:22px;font:italic 600 15px var(--serif);color:#e6c48a;letter-spacing:1px}
+/* brand cover (team projects) */
+.bcover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 30px;color:#f6e9d2;background:radial-gradient(500px 260px at 85% 10%,rgba(230,190,120,.3),transparent 65%),repeating-linear-gradient(91deg,rgba(255,232,190,.035) 0 2px,transparent 2px 11px),linear-gradient(150deg,#5a3a24,#24170e)}
+.bcover .bk{font:600 10.5px Inter;letter-spacing:2px;text-transform:uppercase;color:#d9ae6c}
+.bcover strong{font:600 54px/1 var(--serif);margin:10px 0 6px;background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.bcover em{font:italic 500 18px var(--serif);color:#cdb796}
+.bcover .bgrid{position:absolute;right:-20px;bottom:-14px;display:grid;grid-template-columns:repeat(4,58px);gap:10px;transform:rotate(-8deg);opacity:.45}
+.bcover .bgrid i{height:72px;border-radius:10px;border:1px solid rgba(230,196,138,.5);background:linear-gradient(180deg,rgba(230,196,138,.18) 55%,transparent 55%)}
+/* dashboard mock (private/automation) */
+.dmock{position:absolute;inset:0;display:flex;background:#f6eddc;font-family:Inter}
+.dmock aside{width:46px;background:linear-gradient(180deg,#3a2617,#24170e);display:flex;flex-direction:column;align-items:center;gap:12px;padding-top:12px}
+.dmock aside b{color:#e6c48a;font-size:16px}.dmock aside i{width:18px;height:18px;border-radius:6px;background:rgba(230,196,138,.25)}.dmock aside i:first-of-type{background:#d9ae6c}
+.dm{flex:1;padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.dh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.dh span{font:600 20px var(--serif);color:#2e1f15}.dh em{font-size:10px;color:#9a7040;font-style:normal;white-space:nowrap}
+.dk{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.dk div{background:#fffcf6;border:1px solid rgba(169,124,74,.25);border-radius:10px;padding:7px 9px}
+.dk small{display:block;font-size:9.5px;color:#8a735a}.dk b{font:600 19px var(--serif);color:#5b3b26}
+.dc{flex:1;display:flex;align-items:flex-end;gap:8px;background:#fffcf6;border:1px solid rgba(169,124,74,.25);border-radius:10px;padding:10px 12px;min-height:60px}
+.dc i{flex:1;border-radius:5px 5px 2px 2px;background:linear-gradient(180deg,#d9ae6c,#8a5a2b);animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{height:0}}
+.dr p{display:flex;gap:8px;margin:0 0 5px}.dr i{height:7px;border-radius:4px;background:rgba(169,124,74,.25);flex:1}.dr i:first-child{flex:2;background:rgba(91,59,38,.35)}
+@media(max-width:900px){.projects{grid-template-columns:1fr;gap:22px}.pc.feat{display:flex}.pc.feat .shot{margin:14px 14px 0}.pc.feat .view{height:auto;aspect-ratio:16/10;min-height:0}.pc.feat .pb{padding:24px 22px 26px}.pc.feat h3{font-size:36px}.pc.feat::before{display:none}.pc h3{font-size:27px}.bcover strong{font-size:42px}.dk b{font-size:15px}.dh em{display:none}.dh span{font-size:16px;white-space:nowrap}.dk{gap:5px}.dk div{padding:5px 6px}}
 </style>
 </head>
 <body>
+<div id="intro"><div><span>Ancymol</span><i></i></div></div>
+<div id="progress"></div>
 
-<nav>
-  <div class="announce">
-    <span>✦ Immediate joiner · UAE Employment Visa · Dubai</span>
-    <span class="sep hide-sm">|</span>
-    <span class="hide-sm">Free live walkthrough of any project — <a href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20a%20walkthrough." target="_blank" rel="noopener">book on WhatsApp</a></span>
+<nav><div class="wrap">
+  <a href="#top" class="logo">Ancymol<i>.</i></a>
+  <div class="links">
+    <a href="#capabilities">Capabilities</a><a href="#studio">Live demos</a><a href="#projects">Projects</a>
+    <a href="#stack">Stack</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
   </div>
-  <div class="wrap">
-    <a href="#top" class="logo">Ancymol<span>.</span></a>
-    <div class="links">
-      <a href="#about">About</a>
-      <a href="#ai">AI &amp; Automation</a>
-      <a href="#automation">Featured</a>
-      <a href="#projects">Projects</a>
-      <a href="#services">Services</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-    </div>
-    <a href="#contact" class="btn btn-gold nav-cta">Hire me</a>
-  </div>
-</nav>
+  <a class="btn btn-wood" style="padding:10px 18px" href="assets/Ancymol_KK_CV.pdf" download>Download CV</a>
+</div></nav>
 
 <!-- HERO -->
-<header class="hero" id="top">
-  <div class="wrap hero-grid">
+<header class="hero" id="top"><canvas id="dust"></canvas><div class="wrap">
+  <div class="hero-grid">
     <div>
-      <div class="badge"><span class="dot"></span>Available to join immediately · UAE Employment Visa</div>
-      <h1>Hi, I'm Ancymol.<br>I build <em>AI automation</em> that turns leads into customers.</h1>
-      <p class="role">AI Automation Engineer &amp; Full Stack Developer — <span class="typed" id="typed">AI Chatbots &amp; WhatsApp</span><span class="caret"></span></p>
-      <p class="lead">4 years building <b>AI-powered automation</b>, <b>CRM systems</b> and <b>e-commerce platforms</b> end to end with React, Next.js, Laravel and Node.js. In Dubai I designed and built the <b>uaa.ae</b> website and its <b>Rental Operating System</b> — an AI chatbot that answers Bayut, Dubizzle and website leads on WhatsApp in seconds, recovers missed calls and tracks every enquiry. Before that: enterprise platforms for <b>Acer Australia</b>, <b>Foxtel</b>, <b>Caravel Qatar</b> and <b>Proxima</b>.</p>
+      <span class="pill"><span class="dot"></span>Immediate joiner · UAE Employment Visa · Dubai</span>
+      <h1 class="hx">
+        <span class="ln"><span class="w">I</span> <span class="w">build</span></span>
+        <span class="ln rotl"><span class="rot" id="rot">AI automations</span><svg class="swash" viewBox="0 0 420 26" preserveAspectRatio="none"><defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#8a5a2b"/><stop offset=".45" stop-color="#f3dcae"/><stop offset="1" stop-color="#b9844a"/></linearGradient></defs><path id="swp" d="M4 18 C 110 4, 230 24, 416 9"/></svg></span>
+        <span class="ln"><span class="w">that</span> <span class="w gold-i">run</span> <span class="w">the</span> <span class="w">business.</span></span>
+      </h1>
+      <div class="roles"><span id="typed"></span><span class="caret"></span></div>
+      <p class="lead">Full Stack Developer with <b>4 years</b> shipping AI chatbots, WhatsApp &amp; call assistants, CRM and ERP platforms, and e-commerce on <b>Magento 2, Shopify, WooCommerce, WordPress &amp; Next.js</b> — for Acer, Foxtel, Caravel Qatar, Proxima and growing UAE brands. I connect everything with <b>n8n, Twilio, OpenAI, Meta webhooks, REST &amp; GraphQL</b>.</p>
       <div class="cta">
-        <a href="#projects" class="btn btn-gold">View my projects
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="assets/Ancymol_KK_CV.pdf" class="btn btn-ghost" download>Download CV</a>
+        <a class="btn btn-wood" href="#studio">▶ Watch the live demos</a>
+        <a class="btn btn-line" href="assets/Ancymol_KK_CV.pdf" download>Download CV</a>
+        <a class="btn btn-line" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn btn-live" href="https://wa.me/971504280056?text=Hi%21%20I%27d%20like%20to%20try%20the%20AI%20assistant." target="_blank" rel="noopener"><span class="dot" style="background:#fff"></span>🤖 Try my AI bot live</a>
       </div>
-      <div class="avail"><span class="g"><i></i>Immediate joiner</span><span><i></i>UAE Employment Visa</span><span><i></i>4 yrs experience</span></div>
-      <div class="meta">
-        <span>✉️ ancymol.softwaredev@gmail.com</span>
-        <span>📞 +971 56 183 5793</span>
-      </div>
+      <div class="facts"><span>📍 Dubai, UAE</span><span>✉️ ancymol.softwaredev@gmail.com</span><span>📞 +971 56 183 5793</span></div>
     </div>
     <div class="portrait">
       <div class="ring"></div>
-      <img src="assets/profile.webp" alt="Ancymol KK, Full Stack Developer" width="420" height="420">
-      <div class="chip c1"><b>AI</b>chatbot &amp; CRM</div>
-      <div class="chip c2"><b>14</b>projects shipped</div>
-      <div class="chip c3"><b>24/7</b>lead replies</div>
+      <div class="seal"><svg viewBox="0 0 132 132"><defs><path id="cp" d="M66,66 m-54,0 a54,54 0 1,1 108,0 a54,54 0 1,1 -108,0"/></defs><text><textPath href="#cp">AI automation · ERP · CRM · Commerce ·</textPath></text></svg><div class="core">AK</div></div>
+      <img src="assets/profile.webp" alt="Ancymol KK">
+      <div class="chip c1"><b>n8n + OpenAI</b>workflow automation</div>
+      <div class="chip c2"><b>Twilio · Meta</b>WhatsApp &amp; voice AI</div>
+      <div class="chip c3"><b>ERP · CRM</b>stock, orders, invoices</div>
+      <div class="chip c4"><b>Noon · Amazon</b>marketplace sync</div>
     </div>
   </div>
-</header>
-
-<!-- STATS -->
-<div class="stats">
-  <div class="wrap">
-    <div class="stat"><b data-count="4">0</b><span>Years experience<br>(India + UAE)</span></div>
-    <div class="stat"><b data-count="14">0</b><span>Projects shipped —<br>9 of them e-commerce</span></div>
-    <div class="stat"><b data-count="4">0</b><span>Countries: UAE, Australia,<br>Qatar, Indonesia</span></div>
-    <div class="stat"><b data-count="64" data-suffix="+">0</b><span>Real-estate websites<br>supported (Proxima)</span></div>
+  <div class="stats">
+    <div class="stat"><b data-count="4">0</b><b>+</b><span>Years experience (India + UAE)</span></div>
+    <div class="stat"><b data-count="15">0</b><b>+</b><span>Projects shipped — 10 e-commerce</span></div>
+    <div class="stat"><b data-count="64">0</b><b>+</b><span>Real-estate sites on one platform</span></div>
+    <div class="stat"><b data-count="4">0</b><span>Countries: UAE, Australia, Qatar, Indonesia</span></div>
   </div>
-</div>
+</div></header>
 
-<!-- BRAND TICKER -->
-<div class="ticker" aria-label="Brands and platforms I've worked on">
-  <small>Brands &amp; platforms I've built for</small>
-  <div class="track">
-    <span>Acer</span><span>Foxtel</span><span>Caravel Qatar</span><span>Proxima</span><span>United Arab Agencies</span><span>iPure Herbs</span><span>ESSMI</span><span>AnzGlow</span><span>Baniyas Oasis</span><span>Pakitini</span>
-    <span aria-hidden="true">Acer</span><span aria-hidden="true">Foxtel</span><span aria-hidden="true">Caravel Qatar</span><span aria-hidden="true">Proxima</span><span aria-hidden="true">United Arab Agencies</span><span aria-hidden="true">iPure Herbs</span><span aria-hidden="true">ESSMI</span><span aria-hidden="true">AnzGlow</span><span aria-hidden="true">Baniyas Oasis</span><span aria-hidden="true">Pakitini</span>
-  </div>
-</div>
+<div class="wood marquee"><div class="track" id="track"></div></div>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="wrap about">
-    <div class="rv">
-      <div class="eyebrow">About me</div>
-      <h2>An engineer who owns the whole system — from AI to checkout</h2>
-      <p class="sub">I'm an AI Automation Engineer and Full Stack Developer based in Dubai with 4 years of experience — 3 in India on enterprise e-commerce and PropTech for international brands, and the last year in the UAE building everything a growing real-estate company needs on my own: the uaa.ae website and admin panel, an AI chatbot and WhatsApp automation, a lead CRM, online stores and an inventory system.</p>
-      <p class="sub">I connect systems through REST APIs, webhooks and workflow tools like n8n, and I like taking a problem from a conversation with the business all the way to a live, measurable system — without needing a big team behind me.</p>
-      <div class="facts">
-        <div><b>📍 Dubai, UAE</b>Immediate joiner — available now</div>
-        <div><b>🛂 UAE Employment Visa</b>Already in the UAE, no relocation needed</div>
-        <div><b>💼 4 years experience</b>India + UAE, international clients</div>
-        <div><b>🎓 B.Sc. Computer Science</b>MG University, 2022</div>
-        <div><b>🗣️ 5 languages</b>English, Malayalam, Tamil, Hindi, Arabic</div>
-        <div><b>🤝 Beyond code</b>Hiring, interviewing &amp; user training</div>
+<!-- CAPABILITIES -->
+<section id="capabilities"><div class="wrap">
+  <span class="eyebrow"><b>01</b>What I build</span>
+  <h2>One engineer for the whole pipeline —<br>lead → order → stock → invoice.</h2>
+  <p class="sub">Every card links to an interactive demo below that plays like a video. Press ▶ and watch the system work step by step.</p>
+  <div class="caps" id="caps"></div>
+</div></section>
+
+<!-- DEMO STUDIO -->
+<section id="studio" class="wood"><div class="wrap">
+  <span class="eyebrow"><b>02</b>Demo studio</span>
+  <h2>Watch the systems <em class="foil">run.</em></h2>
+  <p class="sub">Nine product walkthroughs, built like screen recordings: chatbots, voice AI, n8n, CRM, ERP, checkout, marketplace sync, Meta ads and APIs. Pick one, pause it, or go fullscreen to record it.</p>
+  <div class="studio-tabs" id="tabs"></div>
+  <div class="player">
+    <div class="screen" id="screen">
+      <div class="chrome"><i></i><i></i><i></i><div class="url" id="url">demo</div><span class="rec">LIVE DEMO</span></div>
+      <div class="viewport" id="viewport"><div class="canvas" id="stage"></div></div>
+      <div class="controls">
+        <button class="cbtn" id="playBtn" title="Play / pause">❚❚</button>
+        <button class="cbtn ghost" id="restartBtn" title="Restart">↺</button>
+        <div class="bar"><b id="prog"></b></div>
+        <span class="clabel" id="clabel">1/9</span>
+        <button class="cbtn ghost" id="fsBtn" title="Fullscreen">⛶</button>
       </div>
     </div>
+    <aside class="side">
+      <h3 id="dTitle"></h3>
+      <p id="dDesc"></p>
+      <ol class="steps" id="steps"></ol>
+      <div class="tags" id="dStack"></div>
+      <div class="livebox"><b style="color:#fff">Want to try a real one?</b><br>Message my production WhatsApp AI assistant and watch it reply in seconds.<a class="btn btn-live" href="https://wa.me/971504280056?text=Hi%21%20I%27d%20like%20to%20try%20the%20AI%20assistant." target="_blank" rel="noopener"><span class="dot" style="background:#fff"></span>🤖 Try my AI bot live</a></div>
+      <p class="note">Demos use sample data. Real builds and dashboards are available for a live walkthrough on request.</p>
+    </aside>
   </div>
-</section>
-
-<!-- AI & AUTOMATION -->
-<section id="ai" style="padding-top:20px">
-  <div class="wrap">
-    <div class="head rv">
-      <div class="eyebrow">AI &amp; Automation engineering</div>
-      <h2>What I automate for a business</h2>
-      <p class="sub">Not demos — systems running in production for a Dubai real-estate company, answering real customers every day.</p>
-    </div>
-    <div class="caps">
-      <div class="cap rv"><div class="ci">🤖</div><h4>AI chatbots that qualify leads</h4><p>Conversational flows that ask the right questions per property type, match the customer to real inventory and score them HOT / WARM / COLD.</p><span class="mono">LLM-enabled workflows · question engine</span></div>
-      <div class="cap rv"><div class="ci">💬</div><h4>WhatsApp Business automation</h4><p>Interactive buttons, lists and property cards on the Meta Cloud API, approved message templates, bilingual English / Arabic replies.</p><span class="mono">Meta WhatsApp Cloud API · templates</span></div>
-      <div class="cap rv"><div class="ci">📞</div><h4>Missed-call recovery</h4><p>A missed call on a property listing triggers a WhatsApp message to the caller automatically, so no tenant is lost after hours.</p><span class="mono">Bayut leads · business-hours rules</span></div>
-      <div class="cap rv"><div class="ci">🔗</div><h4>Multi-channel lead capture</h4><p>Bayut, Dubizzle and website enquiries land in one CRM, merged by phone number, so nobody contacts the same customer twice.</p><span class="mono">REST APIs · webhooks · sync jobs</span></div>
-      <div class="cap rv"><div class="ci">⚙️</div><h4>Workflow orchestration</h4><p>Timed follow-ups, agent alerts and CRM events orchestrated with n8n, while the business logic stays in a tested Node.js API.</p><span class="mono">n8n · Node.js · TypeScript</span></div>
-      <div class="cap rv"><div class="ci">📊</div><h4>CRM dashboards &amp; accountability</h4><p>Live dashboards with roles and logins, an audit log, response-time stats and an owner view of which leads were (not) followed up.</p><span class="mono">RBAC · audit log · reporting</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- AUTOMATION SPOTLIGHT -->
-<section id="automation" style="padding-top:20px">
-  <div class="wrap">
-    <div class="head rv">
-      <div class="eyebrow">Featured build</div>
-      <h2>UAA Rental Operating System —<br>AI automation for real estate</h2>
-    </div>
-    <div class="spot rv">
-      <div>
-        <span class="tag">Live in production · Node.js · n8n · Meta WhatsApp Cloud API</span>
-        <h3>Every Bayut, Dubizzle and website lead answered in seconds — in English or Arabic.</h3>
-        <p>Property leads arrive at all hours, and a missed call usually means a lost tenant. For United Arab Agencies (74 units across 10 buildings) I designed and built the whole platform: an AI chatbot that qualifies the customer, matches them to real units, scores the lead and hands it to the right salesperson — with a CRM dashboard to track every enquiry.</p>
-        <ul class="feat">
-          <li>Smart question flow per property type (apartment, villa, office, shop)</li>
-          <li>Reads the Bayut listing reference and skips questions it already knows</li>
-          <li>Scores leads HOT / WARM / COLD and assigns an agent automatically</li>
-          <li>Missed-call recovery and timed follow-ups orchestrated with n8n</li>
-          <li>Website enquiries from uaa.ae flow straight into the same CRM</li>
-          <li>Team dashboard: chats, roles &amp; logins, audit log, owner accountability view</li>
-        </ul>
-        <div class="flow mono">
-          <span>Bayut · Dubizzle · uaa.ae</span><i>→</i><span>AI chatbot on WhatsApp</span><i>→</i><span>Qualify</span><i>→</i><span>Match units</span><i>→</i><span>CRM + agent</span>
-        </div>
-        <div class="cta" style="margin-top:0">
-          <a href="https://automation.c36.airoapp.ai/dashboard" target="_blank" rel="noopener" class="btn btn-gold">View live dashboard
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a href="#contact" class="btn btn-ghost">Ask me for a walkthrough</a>
-        </div>
-      </div>
-
-      <div class="phone" aria-label="Example WhatsApp conversation">
-        <div class="wa-top">
-          <div class="wa-av">UAA</div>
-          <div><b>United Arab Agencies</b><small>online</small></div>
-        </div>
-        <div class="wa-body" id="chat">
-          <div class="msg in">Hi, I'm interested in this property. Reference no.: 8737-GwHbTd<small>02:14</small></div>
-          <div class="msg out">Hello! 👋 Thanks for contacting United Arab Agencies. I see you're looking at the <b>2 BR apartment in Al Nahda</b> for rent.<small>02:14 ✓✓</small></div>
-          <div class="msg out">When would you like to move in?<small>02:14 ✓✓</small></div>
-          <div class="btns"><span>Immediately</span><span class="pick">Within 1 month</span><span>Just browsing</span></div>
-          <div class="msg in">Within 1 month<small>02:15</small></div>
-          <div class="msg out">Perfect ✅ I've found 3 matching units. Our consultant <b>Shifa</b> will call you at 9:00 AM.<small>02:15 ✓✓</small></div>
-          <div class="hot">🔥 HOT lead · assigned to Shifa</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+</div></section>
 
 <!-- PROJECTS -->
-<section id="projects" style="padding-top:20px">
-  <div class="wrap">
-    <div class="head rv">
-      <div class="eyebrow">Selected work · 14 projects</div>
-      <h2>Projects I've built &amp; shipped</h2>
-      <p class="sub">14 projects — AI automation, real estate, 9 e-commerce stores and enterprise platforms. Here are 12 of them, from solo builds in Dubai to international brands in Australia, Qatar and Indonesia.</p>
-    </div>
+<section id="projects"><div class="wrap">
+  <span class="eyebrow"><b>03</b>Selected work</span>
+  <h2>Projects I've built <em>&amp; shipped</em></h2>
+  <p class="sub">From solo builds in Dubai to enterprise teams for brands in Australia, Qatar and Indonesia. Screenshots are the live sites; private systems are shown as dashboard previews.</p>
+  <div class="filters" id="filters"></div>
+  <div class="projects" id="plist"></div>
+</div></section>
 
-    <div class="filters rv" role="group" aria-label="Filter projects">
-      <button class="on" data-f="all">All <small>12</small></button>
-      <button data-f="ai">AI &amp; Automation</button>
-      <button data-f="realestate">Real estate</button>
-      <button data-f="ecom">E-commerce <small>9</small></button>
-      <button data-f="intl">International</button>
-    </div>
-
-    <div class="grid" id="pgrid">
-      <a class="card wide rv" data-cat="ai realestate" href="https://automation.c36.airoapp.ai/dashboard" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#0a2a22,#0f6b4f 55%,#25d366)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">🤖</div>
-          <div class="big">UAA Rental<br>Operating System</div>
-        </div>
-        <div class="card-body">
-          <div class="where">Dubai · AI automation · Solo build</div>
-          <h4>AI chatbot, WhatsApp automation &amp; lead CRM</h4>
-          <p>Captures leads from Bayut, Dubizzle and uaa.ae, replies instantly through an AI chatbot on WhatsApp, recovers missed calls, scores and assigns every lead, and tracks follow-ups in a CRM dashboard with roles, audit log and owner reports.</p>
-          <div class="stack"><span>Node.js</span><span>TypeScript</span><span>WhatsApp Cloud API</span><span>n8n</span><span>MySQL</span><span>AI chatbot</span></div>
-          <span class="view">View live dashboard <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-cat="realestate" href="https://uaa.ae/" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#3a2a0e,#8a6420 55%,#e8b44a)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">🏙️</div>
-          <div class="big">uaa.ae</div>
-        </div>
-        <div class="card-body">
-          <div class="where">Dubai · Real estate · Solo build</div>
-          <h4>United Arab Agencies website &amp; admin panel</h4>
-          <p>Property listings, building pages and enquiry forms for 74 units across 10 buildings, with a Filament admin panel — enquiries feed the automation CRM.</p>
-          <div class="stack"><span>Next.js</span><span>Laravel</span><span>Filament</span><span>MySQL</span></div>
-          <span class="view">Visit uaa.ae <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-cat="ecom" href="https://ipureherbs.org" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#0f2a1a,#1f6b3f 60%,#7fcf8a)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">🌿</div>
-          <div class="big">iPure Herbs</div>
-        </div>
-        <div class="card-body">
-          <div class="where">UAE · Headless e-commerce</div>
-          <h4>Herbal supplements store</h4>
-          <p>Headless store with instant search, payments including buy-now-pay-later, international shipping and email marketing — 7 third-party integrations.</p>
-          <div class="stack"><span>Next.js 15</span><span>Laravel 12</span><span>Redis</span><span>Meilisearch</span><span>Stripe · Tabby · Tamara</span></div>
-          <span class="view">View project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-cat="realestate intl ai" href="https://www.proxima.com.au/" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#0d1b2e,#1d4f80 60%,#4fa3d9)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">🏘️</div>
-          <div class="big">Proxima<br><small style="font-size:15px;font-family:Inter">Australia · Indonesia</small></div>
-        </div>
-        <div class="card-body">
-          <div class="where">International · PropTech</div>
-          <h4>Real-estate platform — 64+ agent sites</h4>
-          <p>Shared architecture powering 64+ sub-agent websites, with mobile-app APIs, chatbot &amp; email automation, commission system and sales reporting.</p>
-          <div class="stack"><span>PHP</span><span>REST APIs</span><span>Chatbot</span><span>Multi-site</span></div>
-          <span class="view">View project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-cat="ecom intl" href="https://www.acer.com/ae-en/" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#0d2614,#1d6b2e 60%,#83c341)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">💻</div>
-          <div class="big">Acer</div>
-        </div>
-        <div class="card-body">
-          <div class="where">International · Enterprise e-commerce</div>
-          <h4>Large Magento 2 storefront</h4>
-          <p>Custom modules, third-party API integrations, upgrades and performance tuning on a high-traffic multi-store platform.</p>
-          <div class="stack"><span>Magento 2</span><span>PHP</span><span>MySQL</span><span>APIs</span></div>
-          <span class="view">View project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-cat="ecom intl" href="https://www.caravel.qa" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#2a0f14,#7a1f2e 60%,#d9586c)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">🛍️</div>
-          <div class="big">Caravel Qatar</div>
-        </div>
-        <div class="card-body">
-          <div class="where">International · Qatar e-commerce</div>
-          <h4>Catalog &amp; storefront</h4>
-          <p>Catalog management and storefront development on a large Magento 2 platform, alongside Foxtel (Australia) on the same team.</p>
-          <div class="stack"><span>Magento 2</span><span>PHP</span><span>Catalog</span></div>
-          <span class="view">View project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-cat="ecom" href="https://baniyasoasiselectronics.com/" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#1b1030,#4b2a8a 60%,#a07ae8)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">🔌</div>
-          <div class="big">Baniyas Oasis<br>Electronics</div>
-        </div>
-        <div class="card-body">
-          <div class="where">UAE · Built in 6 days</div>
-          <h4>Electronics e-commerce store</h4>
-          <p>Complete online store launched solo in 6 days, with Stripe payments plus Noon marketplace listings.</p>
-          <div class="stack"><span>WordPress</span><span>WooCommerce</span><span>Stripe</span><span>Noon</span></div>
-          <span class="view">View project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-cat="ecom intl" href="https://www.foxtel.com.au" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#140a24,#3b1a6b 60%,#e2367a)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">📺</div>
-          <div class="big">Foxtel<br><small style="font-size:15px;font-family:Inter">Australia</small></div>
-        </div>
-        <div class="card-body">
-          <div class="where">International · Enterprise e-commerce</div>
-          <h4>Magento 2 platform for an Australian media brand</h4>
-          <p>Custom modules, third-party API integrations, upgrades and production support on Foxtel's Magento 2 platform.</p>
-          <div class="stack"><span>Magento 2</span><span>Adobe Commerce</span><span>PHP</span><span>REST APIs</span></div>
-          <span class="view">View project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-cat="ecom" href="https://www.essmi.ae" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#1f160a,#6b4a14 60%,#d9b066)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">💍</div>
-          <div class="big">ESSMI<br>Jewellery</div>
-        </div>
-        <div class="card-body">
-          <div class="where">UAE · Headless e-commerce</div>
-          <h4>Jewellery shop — off WordPress, onto Next.js</h4>
-          <p>Rebuilt the essmi.ae shop as a fast Next.js storefront that reads the existing product catalogue through the store API.</p>
-          <div class="stack"><span>Next.js 15</span><span>React 19</span><span>TypeScript</span><span>Store API</span></div>
-          <span class="view">Visit essmi.ae <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-cat="ecom" href="https://anzglow.vercel.app" target="_blank" rel="noopener">
-        <div class="shot" style="--g:linear-gradient(135deg,#2a1810,#7a4a2a 60%,#f0d9b5)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">✨</div>
-          <div class="big">AnzGlow</div>
-        </div>
-        <div class="card-body">
-          <div class="where">UAE · Beauty e-commerce</div>
-          <h4>Beauty brand store with WhatsApp checkout</h4>
-          <p>Premium storefront with bag and checkout, PDF invoices, order emails via a serverless function and orders sent to WhatsApp.</p>
-          <div class="stack"><span>JavaScript</span><span>Vercel Functions</span><span>WhatsApp</span><span>PDF invoices</span></div>
-          <span class="view">View project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <div class="card rv" data-cat="ecom">
-        <div class="shot" style="--g:linear-gradient(135deg,#0a1f2a,#145a6b 60%,#4fd1c5)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">🛒</div>
-          <div class="big">Pakitini</div>
-        </div>
-        <div class="card-body">
-          <div class="where">UAE · Cash-on-delivery</div>
-          <h4>Single-product COD landing page</h4>
-          <p>High-converting product landing page with a cash-on-delivery order form and instant email order notifications.</p>
-          <div class="stack"><span>Next.js</span><span>Nodemailer</span><span>Vercel</span></div>
-          <span class="view" style="color:var(--muted)">Demo on request</span>
-        </div>
-      </div>
-
-      <div class="card full rv" data-cat="ecom">
-        <div class="shot" style="--g:linear-gradient(135deg,#1e1a12,#4a3d22 60%,#a88a4a)">
-          <div class="browser"><i></i><i></i><i></i></div><div class="ico">📦</div>
-          <div class="big">Inventory<br>System</div>
-        </div>
-        <div class="card-body">
-          <div class="where">Dubai · In-house software</div>
-          <h4>Inventory &amp; invoicing system</h4>
-          <p>Products, stock, invoicing, returns and transaction tracking — internal software used daily by the operations team.</p>
-          <div class="stack"><span>Yii Framework</span><span>PHP</span><span>MySQL</span></div>
-          <span class="view" style="color:var(--muted)">Private — demo on request</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section id="services" style="padding-top:20px">
-  <div class="wrap">
-    <div class="head rv">
-      <div class="eyebrow">Hire me for</div>
-      <h2>Pick what your business needs</h2>
-      <p class="sub">Full-time role or a project — tell me on WhatsApp what you need and I'll reply with a plan.</p>
-    </div>
-    <div class="pk-grid">
-      <div class="pk rv">
-        <div class="pi">🛒</div>
-        <h4>E-commerce Store</h4>
-        <p class="for">For brands that want to sell online in the UAE and beyond.</p>
-        <ul>
-          <li>Next.js, Shopify, WooCommerce or Magento 2</li>
-          <li>Stripe, Tabby, Tamara, PayTabs or cash on delivery</li>
-          <li>Aramex / DHL shipping, Noon &amp; Amazon.ae</li>
-          <li>Instant search, invoices, email marketing</li>
-        </ul>
-        <a class="btn btn-ghost" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%27m%20interested%20in%20an%20e-commerce%20store." target="_blank" rel="noopener">Enquire on WhatsApp</a>
-      </div>
-      <div class="pk best rv">
-        <span class="flag">Most requested</span>
-        <div class="pi">🤖</div>
-        <h4>AI Automation &amp; Chatbot</h4>
-        <p class="for">For teams losing leads to slow replies and missed calls.</p>
-        <ul>
-          <li>AI chatbot on WhatsApp, English &amp; Arabic</li>
-          <li>Leads from Bayut, Dubizzle, website &amp; forms in one CRM</li>
-          <li>Missed-call recovery &amp; automatic follow-ups</li>
-          <li>Lead scoring, agent assignment, owner reports</li>
-        </ul>
-        <a class="btn btn-wa" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%27m%20interested%20in%20AI%20automation%20and%20a%20WhatsApp%20chatbot." target="_blank" rel="noopener">Enquire on WhatsApp</a>
-      </div>
-      <div class="pk rv">
-        <div class="pi">🏙️</div>
-        <h4>Full Stack Web App</h4>
-        <p class="for">For companies that need a website, portal or internal system.</p>
-        <ul>
-          <li>React / Next.js front end, Laravel or Node.js API</li>
-          <li>Admin panels, dashboards, roles &amp; logins</li>
-          <li>Inventory, invoicing &amp; CRM systems</li>
-          <li>REST APIs, webhooks and integrations</li>
-        </ul>
-        <a class="btn btn-ghost" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%27m%20interested%20in%20a%20web%20application." target="_blank" rel="noopener">Enquire on WhatsApp</a>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- STACK -->
+<section id="stack" class="wood"><div class="wrap">
+  <span class="eyebrow"><b>04</b>Toolkit</span>
+  <h2>Every layer, <em class="foil">every integration.</em></h2>
+  <div class="skillgrid" id="skills"></div>
+</div></section>
 
 <!-- EXPERIENCE -->
-<section id="experience" style="background:var(--bg2);border-block:1px solid var(--line)">
-  <div class="wrap">
-    <div class="head rv">
-      <div class="eyebrow">Experience</div>
-      <h2>Where I've worked</h2>
-    </div>
-    <div class="timeline">
-      <div class="job rv">
-        <div class="when">JAN 2026 — PRESENT</div>
-        <h4>Full Stack Developer — AI Automation &amp; E-commerce</h4>
-        <div class="co">United Arab Agencies · Dubai, UAE</div>
-        <ul>
-          <li>Built the UAA Rental Operating System: a CRM that brings Bayut, Dubizzle and website leads into one dashboard.</li>
-          <li>Developed an AI chatbot and WhatsApp automation that replies to new leads instantly and auto-follows up missed calls.</li>
-          <li>Designed and launched uaa.ae (Next.js, Laravel, Filament admin) and the Baniyas Oasis Electronics store in 6 days.</li>
-          <li>Built the iPure Herbs headless e-commerce platform and an in-house inventory &amp; invoicing system.</li>
-          <li>Report lead results to management; train staff and provide documentation and support.</li>
-        </ul>
-      </div>
-      <div class="job rv">
-        <div class="when">DEC 2023 — SEP 2025</div>
-        <h4>Software Engineer L2</h4>
-        <div class="co">Zerone Consultancy · Infopark, India</div>
-        <ul>
-          <li>Enterprise Magento 2 for Acer Australia, Foxtel and Caravel Qatar.</li>
-          <li>Custom modules for bookings, product lifecycle and event scheduling.</li>
-          <li>PropTech architecture for Proxima's 64+ real-estate websites (Australia &amp; Indonesia).</li>
-        </ul>
-      </div>
-      <div class="job rv">
-        <div class="when">AUG 2022 — NOV 2023</div>
-        <h4>Junior Software Engineer</h4>
-        <div class="co">Accuron Technologies · Infopark, India</div>
-        <ul>
-          <li>CRM applications for real-estate and distribution businesses.</li>
-          <li>Inventory and workflow modules for the Vango B2B platform; secure role-based access.</li>
-        </ul>
-      </div>
-      <div class="job rv" style="margin-bottom:0">
-        <div class="when">2022</div>
-        <h4>B.Sc. Computer Science</h4>
-        <div class="co">MG University, Kerala · plus 1.5 yrs as Chegg Expert Tutor (algorithms &amp; databases)</div>
-      </div>
-    </div>
+<section id="experience" class="paper"><div class="wrap">
+  <span class="eyebrow"><b>05</b>Experience</span>
+  <h2>Where I've worked</h2>
+  <div class="tl">
+    <div class="job reveal"><div class="when">JAN 2026 — PRESENT</div><h3>Full Stack Developer — AI Automation &amp; E-commerce</h3><div class="co">United Arab Agencies · Dubai, UAE</div>
+      <ul><li>Built the UAA Rental Operating System: AI chatbot on the Meta WhatsApp Cloud API, missed-call recovery, and one CRM for Bayut, Dubizzle and website leads.</li>
+      <li>Orchestrated follow-ups, agent alerts and CRM events with n8n and webhooks; lead scoring and auto-assignment.</li>
+      <li>Designed and launched uaa.ae (Next.js, Laravel, Filament) and the Baniyas Oasis Electronics store (WooCommerce + Noon) in 6 days.</li>
+      <li>Built iPure Herbs headless commerce (Next.js 15, Laravel 12, Redis, Meilisearch, Stripe, Tabby, Tamara) and an in-house inventory &amp; invoicing system.</li>
+      <li>Report lead results to management; train staff and write documentation.</li></ul></div>
+    <div class="job reveal"><div class="when">DEC 2023 — SEP 2025</div><h3>Software Engineer L2</h3><div class="co">Zerone Consultancy · Infopark, India</div>
+      <ul><li>Enterprise Magento 2 / Adobe Commerce for Acer Australia, Foxtel and Caravel Qatar.</li>
+      <li>Custom modules for bookings, product lifecycle and event scheduling; third-party REST API integrations, upgrades and production support.</li>
+      <li>Proxima PropTech platform (64+ sites): chatbot, email automation and sales reporting.</li></ul></div>
+    <div class="job reveal"><div class="when">AUG 2022 — NOV 2023</div><h3>Junior Software Engineer</h3><div class="co">Accuron Technologies · Infopark, India</div>
+      <ul><li>CRM applications for real-estate and distribution businesses.</li>
+      <li>Inventory, product workflow and data-processing modules for the Vango B2B platform, with role-based access.</li></ul></div>
+    <div class="job reveal"><div class="when">2022</div><h3>B.Sc. Computer Science</h3><div class="co">MG University, Kerala · plus 1.5 yrs as Chegg Expert Tutor (algorithms &amp; databases)</div></div>
   </div>
-</section>
+</div></section>
 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="wrap">
-    <div class="head rv">
-      <div class="eyebrow">Toolkit</div>
-      <h2>What I work with</h2>
-    </div>
-    <div class="skills">
-      <div class="sk rv"><h5>⚙️ Backend</h5><div><span>PHP</span><span>Laravel</span><span>Magento 2</span><span>Yii</span><span>Node.js</span><span>REST APIs</span><span>MySQL</span><span>Oracle</span></div></div>
-      <div class="sk rv"><h5>🎨 Frontend</h5><div><span>React</span><span>Next.js</span><span>JavaScript</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span><span>WordPress</span></div></div>
-      <div class="sk rv"><h5>🤖 AI &amp; Automation</h5><div><span>AI chatbots</span><span>LLM workflows</span><span>n8n</span><span>WhatsApp Cloud API</span><span>Webhooks</span><span>Lead scoring</span><span>CRM</span><span>Bayut · Dubizzle</span></div></div>
-      <div class="sk rv"><h5>🛒 Ecommerce</h5><div><span>Stripe</span><span>PayTabs</span><span>Tabby</span><span>Tamara</span><span>Aramex / DHL</span><span>Klaviyo</span><span>Noon</span><span>Bayut</span></div></div>
-    </div>
-    <p class="sub rv" style="margin-top:30px">Also: Git, Linux, Apache, Postman, Jira, Azure, cPanel, GoDaddy · Languages: English, Malayalam, Tamil, Hindi, Arabic</p>
+<!-- SERVICES -->
+<section id="services"><div class="wrap">
+  <span class="eyebrow"><b>06</b>Hire me for</span>
+  <h2>Full-time role or a project.</h2>
+  <div class="svc">
+    <div class="sv reveal"><h3>E-commerce &amp; Marketplaces</h3><p>Stores that sell, and stock that stays in sync.</p>
+      <ul><li>Magento 2, Shopify, WooCommerce, Next.js headless</li><li>Stripe, Tabby, Tamara, PayTabs, COD</li><li>Noon &amp; Amazon listings and stock sync</li><li>Aramex / DHL shipping, invoices, emails</li></ul>
+      <a class="btn btn-line" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%27m%20interested%20in%20an%20e-commerce%20project." target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+    <div class="sv feat reveal"><span class="tag" style="align-self:flex-start;margin-bottom:12px">Most requested</span><h3>AI Automation &amp; Chatbots</h3><p>For teams losing leads to slow replies and missed calls.</p>
+      <ul><li>WhatsApp &amp; voice AI (Meta Cloud API, Twilio, OpenAI)</li><li>n8n workflows, webhooks and cron jobs</li><li>Lead capture from Meta ads, website &amp; portals</li><li>Scoring, assignment, follow-ups, reports</li></ul>
+      <a class="btn btn-gold" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%27m%20interested%20in%20AI%20automation." target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+    <div class="sv reveal"><h3>ERP, CRM &amp; Web Apps</h3><p>Internal systems your operations team uses every day.</p>
+      <ul><li>Inventory, purchase orders, returns</li><li>Invoice automation (VAT), B2B &amp; B2C pricing</li><li>CRM pipelines, roles, audit logs, dashboards</li><li>REST &amp; GraphQL APIs, Laravel / Node.js</li></ul>
+      <a class="btn btn-line" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%27m%20interested%20in%20an%20ERP%20or%20CRM%20system." target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
   </div>
-</section>
+</div></section>
 
 <!-- CONTACT -->
-<section class="contact" id="contact">
-  <div class="wrap rv">
-    <div class="eyebrow">Let's talk</div>
-    <h2>Looking for a developer who can build it <em class="gold" style="font-style:normal">end to end?</em></h2>
-    <p class="sub">I'm in Dubai on a UAE employment visa and can join immediately — no notice period, no relocation. Happy to walk you through any of these projects live.</p>
-    <div class="avail" style="justify-content:center"><span class="g"><i></i>Immediate joiner</span><span><i></i>UAE Employment Visa</span><span><i></i>Dubai, UAE</span></div>
-    <div class="cta">
-      <a href="mailto:ancymol.softwaredev@gmail.com?subject=Opportunity%20for%20Ancymol" class="btn btn-gold">Email me</a>
-      <a href="https://wa.me/971561835793" target="_blank" rel="noopener" class="btn btn-ghost">💬 WhatsApp</a>
-      <a href="assets/Ancymol_KK_CV.pdf" class="btn btn-ghost" download>Download CV</a>
-    </div>
-    <div class="cards">
-      <a class="cc" href="mailto:ancymol.softwaredev@gmail.com"><div class="ic">✉️</div><div><small>Email</small><b>ancymol.softwaredev@gmail.com</b></div></a>
-      <a class="cc" href="tel:+971561835793"><div class="ic">📞</div><div><small>Phone</small><b>+971 56 183 5793</b></div></a>
-      <a class="cc" href="https://www.linkedin.com/in/ancy-mol-31ba11220" target="_blank" rel="noopener"><div class="ic">in</div><div><small>LinkedIn</small><b>ancy-mol-31ba11220</b></div></a>
-    </div>
+<section id="contact" class="wood contact"><div class="wrap">
+  <span class="eyebrow"><b>07</b>Let's talk</span>
+  <h2>Need someone who can build it end to end — and automate the rest?</h2>
+  <p class="sub" style="margin:16px auto 0">I'm in Dubai on a UAE employment visa and can join immediately. Happy to walk you through any project live.</p>
+  <div class="cta">
+    <a class="btn btn-gold" href="mailto:ancymol.softwaredev@gmail.com?subject=Opportunity%20for%20Ancymol">Email me</a>
+    <a class="btn btn-line" href="https://wa.me/971561835793" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a class="btn btn-live" href="https://wa.me/971504280056?text=Hi%21%20I%27d%20like%20to%20try%20the%20AI%20assistant." target="_blank" rel="noopener"><span class="dot" style="background:#fff"></span>🤖 Try my AI bot live</a>
+    <a class="btn btn-line" href="assets/Ancymol_KK_CV.pdf" download>Download CV</a>
   </div>
-</section>
-
-<footer>© 2026 Ancymol KK · AI Automation Engineer &amp; Full Stack Developer · Dubai, UAE</footer>
-
-<a class="wa-float" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener" aria-label="Chat with Ancymol on WhatsApp">
-  <span class="lbl">Chat with me on WhatsApp 👋</span>
-  <span class="wa-btn">
-    <svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.64c-1.97 0-3.9-.53-5.58-1.53l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.6 10.6 0 0 1 5.4 16c0-5.86 4.77-10.63 10.64-10.63 5.86 0 10.6 4.77 10.6 10.63 0 5.87-4.74 10.64-10.6 10.64Zm5.83-7.96c-.32-.16-1.9-.94-2.19-1.04-.3-.11-.5-.16-.72.16-.21.32-.82 1.04-1 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.6-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.18.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.53-.54-.72-.55h-.62c-.21 0-.56.08-.85.4-.3.32-1.12 1.1-1.12 2.67 0 1.57 1.15 3.1 1.31 3.3.16.22 2.26 3.45 5.47 4.84.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.1 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38Z"/></svg>
-    <span class="n">1</span>
-  </span>
-</a>
+  <div class="clist">
+    <a href="mailto:ancymol.softwaredev@gmail.com">✉️ ancymol.softwaredev@gmail.com</a>
+    <a href="tel:+971561835793">📞 +971 56 183 5793</a>
+    <a href="https://www.linkedin.com/in/ancy-mol-31ba11220" target="_blank" rel="noopener">in · ancy-mol-31ba11220</a>
+  </div>
+</div></section>
+<footer><span class="sig">Ancymol</span>© 2026 Ancymol KK · Full Stack Developer &amp; AI Automation Engineer · Dubai, UAE</footer>
+<a class="wa-float" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
 
 <script>
-// typing roles
-(function(){
-  var roles=["AI Chatbots & WhatsApp","AI Engineer","Real-Estate CRM Systems","Next.js & Laravel","E-commerce Platforms","n8n Workflows"];
-  var el=document.getElementById('typed'),i=0,j=roles[0].length,del=true;
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  setTimeout(function tick(){
-    var w=roles[i];
-    if(del){ j--; if(j<=0){del=false;i=(i+1)%roles.length;} }
-    else { j++; if(j>=roles[i].length){del=true; el.textContent=roles[i]; return setTimeout(tick,1800);} }
-    el.textContent=roles[i].slice(0,Math.max(j,0));
-    setTimeout(tick,del?35:70);
-  },2200);
-})();
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
 
-// reveal on scroll + counters
-(function(){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
-  document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});
-  var co=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(!e.isIntersecting)return; co.unobserve(e.target);
-    var n=e.target,t=+n.dataset.count,s=n.dataset.suffix||'',k=0,st=Math.max(1,Math.ceil(t/30));
-    var h=setInterval(function(){k=Math.min(t,k+st);n.textContent=k+s;if(k>=t)clearInterval(h);},40);
-  })},{threshold:.5});
-  document.querySelectorAll('[data-count]').forEach(function(n){co.observe(n)});
-})();
+/* ---------- hero typing ---------- */
+(()=>{const roles=["AI Chatbots · OpenAI · LLM workflows","n8n · Twilio · Meta webhooks","ERP · CRM · stock & invoice automation","Magento · Shopify · WooCommerce · WordPress","Noon · Amazon · B2B & B2C commerce","REST · GraphQL · cron jobs"];
+let i=0,j=0,del=false;const t=$('#typed');
+(function loop(){const w=roles[i];t.textContent=w.slice(0,j);if(!del&&j<w.length)j++;else if(del&&j>0)j--;else if(!del){del=true;return setTimeout(loop,1600)}else{del=false;i=(i+1)%roles.length}setTimeout(loop,del?28:55)})();})();
 
-// store-style badges on project cards
-(function(){
-  document.querySelectorAll('#pgrid .card').forEach(function(c){
-    var shot=c.querySelector('.shot'),live=c.tagName==='A';
-    var r=document.createElement('span');r.className='ribbon '+(live?'live':'priv');r.textContent=live?'Live':'Private';shot.appendChild(r);
-    if(live){var q=document.createElement('span');q.className='qv';q.textContent=/dashboard/.test(c.href)?'Open live dashboard →':'Quick view →';shot.appendChild(q);}
-  });
-})();
+/* ---------- marquee ---------- */
+(()=>{const b=["Acer","Foxtel","Caravel Qatar","Proxima","United Arab Agencies","iPure Herbs","ESSMI","AnzGlow","Baniyas Oasis","Let's Organic","Pakitini","Vango B2B"];
+$('#track').innerHTML=[...b,...b].map(x=>`<span>${x}</span>`).join('');})();
 
-// WhatsApp label peeks once after a few seconds
-(function(){
-  var w=document.querySelector('.wa-float');
-  setTimeout(function(){w.classList.add('peek');setTimeout(function(){w.classList.remove('peek')},4500)},3500);
-})();
+/* ---------- capabilities ---------- */
+const CAPS=[
+ ["🤖","AI chatbots & LLM agents","OpenAI-powered assistants that answer, qualify, quote and take orders — grounded in your live stock and catalogue.",["OpenAI","LLM","RAG","EN / AR"],"chat"],
+ ["📞","Voice & call assistant","Twilio voice AI that answers calls, books appointments, and turns missed calls into WhatsApp follow-ups in seconds.",["Twilio","Voice AI","Missed-call"],"voice"],
+ ["🔗","n8n workflow automation","Webhooks, schedules and approvals wired across CRM, WhatsApp, Sheets, email and your own APIs.",["n8n","Webhooks","Cron"],"n8n"],
+ ["🎯","CRM & lead automation","Leads from Meta ads, website, Bayut and Dubizzle in one pipeline — scored, assigned and followed up automatically.",["CRM","Lead scoring","RBAC"],"crm"],
+ ["📦","ERP · inventory · invoices","Stock, purchase orders, returns, B2B / B2C pricing and VAT invoices generated and emailed automatically.",["ERP","Stock","Invoices","B2B"],"erp"],
+ ["💳","Checkout & payments","Cart, checkout and payment integrations, with order webhooks that update stock, invoices and shipping.",["Stripe","Tabby","Tamara","PayTabs"],"checkout"],
+ ["🛒","Marketplace stock sync","One master stock for WooCommerce, Shopify, Noon and Amazon, kept in sync by cron jobs and order webhooks.",["Noon","Amazon","Shopify","Woo"],"sync"],
+ ["📣","Meta marketing automation","AI-written ad variants, campaigns via the Meta Marketing API, and Lead Ads delivered to the CRM by webhook.",["Meta API","Lead Ads","WhatsApp"],"meta"],
+ ["🧩","APIs: REST · GraphQL · Woo","Clean, documented APIs and integrations: Laravel / Node REST, Shopify GraphQL, WooCommerce REST and signed webhooks.",["REST","GraphQL","WooCommerce"],"api"],
+];
+$('#caps').innerHTML=CAPS.map(c=>`<div class="cap reveal"><span class="num">${String(CAPS.indexOf(c)+1).padStart(2,"0")}</span><div class="ic">${c[0]}</div><h3>${c[1]}</h3><p>${c[2]}</p><div class="tags">${c[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div><button class="watch" data-demo="${c[4]}">▶ Watch demo →</button></div>`).join('');
 
-// project filters
-(function(){
-  var bs=document.querySelectorAll('.filters button'),cs=document.querySelectorAll('#pgrid .card');
-  bs.forEach(function(b){b.addEventListener('click',function(){
-    bs.forEach(function(x){x.classList.toggle('on',x===b)});
-    var f=b.dataset.f;
-    cs.forEach(function(c){var m=f==='all'||(' '+c.dataset.cat+' ').indexOf(' '+f+' ')>-1;c.classList.toggle('hide',!m);c.classList.toggle('wide',m&&f==='all'&&c.dataset.wide==='1');c.classList.toggle('full',m&&f==='all'&&c.dataset.full==='1');if(m)c.classList.add('in');});
-  })});
-  cs.forEach(function(c){if(c.classList.contains('wide'))c.dataset.wide='1';if(c.classList.contains('full'))c.dataset.full='1'});
-})();
+/* ================= DEMO ENGINE ================= */
+const STOP={};const run={id:0,paused:false};
+function wait(ms,id=run.id){return new Promise((res,rej)=>{let left=ms;const tick=()=>{if(id!==run.id)return rej(STOP);if(run.paused)return setTimeout(tick,80);if(left<=0)return res();const s=Math.min(left,80);left-=s;setTimeout(tick,s)};tick()})}
+const W=ms=>wait(ms);
+async function typeIn(node,text,speed=24){for(let i=0;i<text.length;i+=2){node.textContent=text.slice(0,i+2);await W(speed)}}
+async function typeHTML(node,html,speed=14){/* reveal html line by line */const lines=html.split('\n');node.innerHTML='';for(const l of lines){node.innerHTML+=(node.innerHTML?'\n':'')+l;await W(speed*6)}}
+function countTo(node,to,ms=900,fmt=v=>v.toLocaleString()){const t0=performance.now(),from=0;const f=n=>{const p=Math.min((n-t0)/ms,1);node.textContent=fmt(Math.round(from+(to-from)*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 
-// WhatsApp chat playback
-(function(){
-  var chat=document.getElementById('chat'),items=chat.children,started=false;
-  function play(){
-    for(var k=0;k<items.length;k++) items[k].classList.remove('show');
-    Array.prototype.forEach.call(items,function(n,k){ setTimeout(function(){n.classList.add('show')},600+k*1100); });
-    setTimeout(play,600+items.length*1100+4000);
+const DEMOS=[
+/* 1. CHATBOT */
+{key:"chat",tab:"🤖 AI Chatbot",url:"wa.me · AI Sales Assistant (Meta Cloud API + OpenAI)",title:"AI WhatsApp sales chatbot",
+ desc:"A customer asks on WhatsApp; the AI checks live stock, answers, takes the order and sends a payment link — no human needed.",
+ stack:["Meta WhatsApp Cloud API","OpenAI","Node.js","Webhooks","CRM"],
+ steps:["Customer message hits the Meta webhook","LLM detects intent: product + stock enquiry","Live stock & price fetched via REST API","Interactive reply buttons sent","Payment link created (Stripe / Tabby)","Paid → order, invoice & CRM updated"],
+ async run(S,step){
+  S.innerHTML=`<div class="phone"><div class="wa-h"><div class="av">G</div><div><b>Glow Naturals</b><small>AI assistant · online</small></div></div><div class="wa-b" id="wb"></div></div><div class="brain" id="br"></div>`;
+  const wb=$('#wb',S),br=$('#br',S);
+  const add=(h,c)=>{const n=el('div',c+' pop',h);wb.appendChild(n);while(wb.children.length>7)wb.firstChild.remove();return n};
+  const log=(h)=>{const n=el('div','card pad pop',h);n.style.padding='11px 14px';br.appendChild(n);while(br.children.length>4)br.firstChild.remove()};
+  step(0);await W(500);add('Hi! Do you have the Vitamin C serum in stock? Need it by tomorrow 🙏<small>10:42</small>','bub in');
+  log('<div class="term"><span class="m">POST</span> /webhooks/whatsapp <span class="g">200</span>\n<span class="y">messages[0].text</span> "Do you have the Vitamin C serum…"</div>'.replace(/\n/g,'<br>'));
+  await W(1100);step(1);const ty=add('<i></i><i></i><i></i>','typing');
+  log('<b>🧠 OpenAI · intent</b><div style="margin-top:6px"><span class="badge b-info">product_enquiry</span> <span class="badge b-info">sku: VC-30</span> <span class="badge b-warm">urgency: high</span></div>');
+  await W(1300);step(2);log('<div class="term"><span class="c">GET</span> /api/v1/inventory/VC-30\n<span class="g">{ "stock": 42, "price": 89, "eta": "tomorrow" }</span></div>'.replace(/\n/g,'<br>'));
+  await W(1100);ty.remove();add('Hi Sara 👋 Yes — <b>42 in stock</b>. AED 89, delivered <b>tomorrow</b> in Dubai. Shall I reserve one?<small>10:42 ✓✓</small>','bub out');
+  step(3);await W(500);const q=add('<span>🛒 Order now</span><span>⭐ Reviews</span><span>👩 Agent</span>','qr');
+  await W(1300);q.firstChild.classList.add('tap');await W(500);add('🛒 Order now<small>10:43</small>','bub in');
+  await W(900);step(4);add('<b>Vitamin C Serum 30ml</b>AED 89.00 · free delivery<div class="pb">Pay now · Card / Tabby / Tamara</div>','paycard');
+  log('<b>💳 Payment link</b><div class="mono" style="font-size:11px;margin-top:4px;color:#7a6650">checkout.session.created · AED 89.00</div>');
+  await W(1700);step(5);add('✅ Payment received! Order <b>#10482</b> confirmed. Invoice PDF attached 📄<small>10:44 ✓✓</small>','bub out');
+  log('<b>📊 CRM</b> Sara M. → <span class="badge b-ok">Customer</span> · order #10482 · ERP stock 42 → 41');
+  await W(1500);}},
+
+/* 2. VOICE */
+{key:"voice",tab:"📞 Voice AI",url:"twilio.com · Programmable Voice → AI call agent",title:"AI call assistant & missed-call recovery",
+ desc:"Twilio routes the call to an AI voice agent that talks, qualifies and books — then logs the call summary to the CRM.",
+ stack:["Twilio Voice","OpenAI (speech)","Webhooks","WhatsApp","CRM"],
+ steps:["Inbound call reaches Twilio number","AI voice agent answers in English","Speech → text → LLM → speech in real time","Call summary & lead score generated","Missed-call fallback: WhatsApp in 4 seconds","Call + transcript saved to CRM"],
+ async run(S,step){
+  S.innerHTML=`<div class="callcard ringing" id="cc"><div style="font-size:12px;opacity:.75">Incoming call · Twilio</div><div class="big">📞</div><b style="font-size:18px">+971 5• ••• 4821</b><div id="cst" style="font-size:12.5px;opacity:.8;margin-top:4px">Ringing…</div><div class="wave" id="wv">${'<i></i>'.repeat(18)}</div><div id="tm" class="mono" style="margin-top:8px;font-size:12px;color:#e6c48a"></div></div>
+  <div style="position:absolute;left:360px;top:24px;width:380px" id="tr"></div>`;
+  const tr=$('#tr',S),cc=$('#cc',S),bars=$$('#wv i',S);let talking=false,sec=0;
+  const anim=setInterval(()=>{bars.forEach(b=>b.style.height=(talking?8+Math.random()*44:6)+'px');},140);
+  const clock=setInterval(()=>{if(talking&&!run.paused){sec++;$('#tm',S)&&($('#tm',S).textContent='00:'+String(sec).padStart(2,'0'))}},1000);
+  const line=(who,txt)=>{const n=el('div','card pop',`<b style="font-size:11px;color:${who=='AI'?'#9a6b43':'#3d8b5a'}">${who=='AI'?'🤖 AI agent':'👤 Caller'}</b><div style="margin-top:3px"></div>`);n.style.cssText='padding:9px 12px;margin-bottom:8px';tr.appendChild(n);while(tr.children.length>5)tr.firstChild.remove();return typeIn(n.lastChild,txt,30)};
+  try{
+  step(0);await W(1800);cc.classList.remove('ringing');$('#cst',S).textContent='Connected · AI agent';talking=true;step(1);
+  await line('AI','Hello, thanks for calling Glow Naturals! How can I help you today?');
+  step(2);await W(400);await line('Caller','Hi, I want to order 20 boxes for my salon. Do you have wholesale prices?');
+  await W(300);await line('AI','Yes! For 20+ boxes our B2B price is AED 64 each. Shall I send a quote on WhatsApp?');
+  await W(300);await line('Caller','Yes please.');
+  talking=false;$('#cst',S).textContent='Call ended';step(3);await W(500);
+  const s=el('div','card pad pop',`<b>📝 Call summary</b><div style="margin:6px 0;font-size:12px;color:#7a6650">B2B enquiry · 20 boxes · wholesale quote requested</div><span class="badge b-hot">🔥 HOT · score 91</span> <span class="badge b-info">B2B</span>`);tr.appendChild(s);while(tr.children.length>4)tr.firstChild.remove();
+  await W(1600);step(4);const m=el('div','card pad pop','<b>📲 Missed-call rule</b><div class="term" style="margin-top:6px"><span class="y">if</span> call.status == "no-answer" <span class="m">→</span> wa.template("missed_call_followup")\n<span class="g">✓ sent in 4.1s</span></div>'.replace(/\n/g,'<br>'));tr.appendChild(m);while(tr.children.length>4)tr.firstChild.remove();
+  await W(1600);step(5);const c=el('div','card pad pop','<b>📊 CRM</b> Lead #L-2291 created · recording + transcript attached · assigned to Sales B2B');tr.appendChild(c);while(tr.children.length>4)tr.firstChild.remove();
+  await W(1800);}finally{clearInterval(anim);clearInterval(clock)}}},
+
+/* 3. N8N */
+{key:"n8n",tab:"🔗 n8n Workflow",url:"n8n.cloud · Workflow: Meta Lead → AI score → Route",title:"n8n lead-routing workflow",
+ desc:"A Meta Lead Ad fires a webhook; n8n scores it with OpenAI, then routes hot leads to CRM + WhatsApp and cold ones to nurture.",
+ stack:["n8n","Meta Lead Ads","OpenAI","WhatsApp","Google Sheets","Cron"],
+ steps:["Webhook trigger: new Meta Lead Ad","OpenAI node scores & summarises the lead","IF node: score ≥ 70?","HOT → CRM deal + WhatsApp template","COLD → Google Sheet + nurture email","Execution finished · logged"],
+ async run(S,step){
+  S.innerHTML=`<div class="flowc" id="fc"><svg class="edges" id="eg"></svg>
+  <div class="node" id="n1" style="left:22px;top:150px"><b><span class="i">⚡</span>Webhook</b><small>Meta Lead Ad</small><span class="ms">12ms</span></div>
+  <div class="node" id="n2" style="left:206px;top:150px"><b><span class="i">🧠</span>OpenAI</b><small>Score + summary</small><span class="ms">840ms</span></div>
+  <div class="node" id="n3" style="left:390px;top:150px"><b><span class="i">⑂</span>IF</b><small>score ≥ 70</small><span class="ms">2ms</span></div>
+  <div class="node" id="n4" style="left:590px;top:52px"><b><span class="i">🎯</span>CRM</b><small>Create deal</small><span class="ms">120ms</span></div>
+  <div class="node" id="n5" style="left:590px;top:150px"><b><span class="i">💬</span>WhatsApp</b><small>Send template</small><span class="ms">310ms</span></div>
+  <div class="node" id="n6" style="left:590px;top:248px"><b><span class="i">📄</span>Sheets + Email</b><small>Nurture list</small><span class="ms">—</span></div>
+  <div class="term" id="lg" style="position:absolute;left:22px;right:22px;bottom:14px;height:96px"></div>
+  <div style="position:absolute;left:22px;top:16px;font:700 15px 'Playfair Display';color:#5b3b26">Lead router <span class="badge b-ok" style="font-family:Inter">Active</span> <span class="badge b-info" style="font-family:Inter">⏱ cron */5 retry queue</span></div></div>`;
+  const fc=$('#fc',S),eg=$('#eg',S),lg=$('#lg',S);
+  const E=[['n1','n2'],['n2','n3'],['n3','n4'],['n3','n5'],['n3','n6']],P={};
+  await W(30);
+  const c=(id,side)=>{const n=$('#'+id,S);return{x:n.offsetLeft+(side?n.offsetWidth:0),y:n.offsetTop+n.offsetHeight/2}};
+  E.forEach(([a,b])=>{const A=c(a,1),B=c(b,0),mx=(A.x+B.x)/2;const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',`M${A.x} ${A.y} C${mx} ${A.y},${mx} ${B.y},${B.x} ${B.y}`);eg.appendChild(p);P[a+b]=p});
+  const L=t=>{lg.innerHTML+=t+'<br>';const ls=lg.innerHTML.split('<br>');if(ls.length>5)lg.innerHTML=ls.slice(-5).join('<br>')};
+  const go=async(id,ms=900)=>{const n=$('#'+id,S);n.classList.add('run');await W(ms);n.classList.remove('run');n.classList.add('ok')};
+  const edge=async(k)=>{P[k].classList.add('live');await W(700);P[k].classList.remove('live');P[k].classList.add('done')};
+  step(0);L('<span class="m">10:42:01</span> <span class="y">trigger</span> leadgen_id=88213 · form "Ramadan Offer"');await go('n1',800);await edge('n1n2');
+  step(1);L('<span class="m">10:42:01</span> <span class="c">openai</span> → {"score":86,"intent":"buy","budget":"AED 2k"}');await go('n2',1300);await edge('n2n3');
+  step(2);L('<span class="m">10:42:02</span> <span class="y">if</span> 86 ≥ 70 → <span class="g">true branch</span>');await go('n3',700);
+  step(3);await Promise.all([edge('n3n4'),edge('n3n5')]);await Promise.all([go('n4',900),go('n5',1100)]);L('<span class="m">10:42:03</span> <span class="g">✓</span> CRM deal D-512 · WhatsApp "welcome_offer" delivered');
+  step(4);P['n3n6'].style.opacity=.35;$('#n6',S).style.opacity=.45;L('<span class="m">10:42:03</span> <span class="m">false branch skipped (cold leads → Sheets + Mailchimp)</span>');await W(1200);
+  step(5);L('<span class="g">✓ Execution #4471 succeeded in 2.3s</span>');await W(2000);}},
+
+/* 4. CRM */
+{key:"crm",tab:"🎯 CRM Pipeline",url:"crm.yourcompany.ae/pipeline",title:"CRM lead pipeline on autopilot",
+ desc:"Leads from every channel land in one pipeline, get an instant reply, a score and an owner — and move forward automatically.",
+ stack:["Laravel / Node.js","MySQL","Webhooks","RBAC","Audit log"],
+ steps:["New lead from Meta Lead Ad (deduped by phone)","Auto-reply on WhatsApp in 9 seconds","AI qualifies: budget, timeline, product","Scored HOT → assigned to agent","Deal won · revenue & reports update"],
+ async run(S,step){
+  const cols=['New','Contacted','Qualified','Won'];
+  S.innerHTML=`<div class="app"><div class="nav2"><b>LeadDesk</b><div>📊 Dashboard</div><div class="on">🎯 Pipeline</div><div>💬 Inbox</div><div>👥 Team</div><div>📜 Audit log</div><div>⚙️ Rules</div></div><div class="main2">
+  <div class="kpis"><div class="kpi"><small>Leads today</small><b id="k1">36</b> <em>▲ 12%</em></div><div class="kpi"><small>Avg first reply</small><b>9s</b> <em>auto</em></div><div class="kpi"><small>Hot leads</small><b id="k3">8</b></div><div class="kpi"><small>Won this month</small><b id="k4" style="font-size:16px">AED 184,200</b></div></div>
+  <div class="kb">${cols.map((c,i)=>`<div class="col" id="c${i}"><h4>${c}<span id="cn${i}"></span></h4></div>`).join('')}</div></div></div>`;
+  const seed=[[0,'Omar K.','Website · Villa'],[0,'Priya S.','Bayut · 1BR'],[1,'Hassan A.','Dubizzle · Office'],[1,'Lina R.','Meta · Serum kit'],[2,'Daniel P.','WhatsApp · B2B'],[3,'Aisha M.','Website · Shop']];
+  seed.forEach(([c,n,s])=>$('#c'+c,S).appendChild(el('div','lc',`<b>${n}</b><span class="src">${s}</span>`)));
+  const cnt=()=>[0,1,2,3].forEach(i=>$('#cn'+i,S).textContent=$('#c'+i,S).querySelectorAll('.lc').length);cnt();
+  const card=el('div','lc hl pop','<b>Fatima Z.</b><span class="src">Meta Lead Ad · Ramadan offer</span><div class="tg" style="margin-top:4px"><span class="badge b-info">New</span></div>');
+  const mv=async(i,badge)=>{card.remove();card.classList.remove('pop');void card.offsetWidth;card.classList.add('pop');$('#c'+i,S).insertBefore(card,$('#c'+i,S).children[1]);$('.tg',card).innerHTML=badge;cnt()};
+  step(0);await W(700);$('#c0',S).insertBefore(card,$('#c0',S).children[1]);cnt();$('#k1',S).textContent='37';$('#k1',S).classList.add('flash');
+  await W(1700);step(1);await mv(1,'<span class="badge b-ok">💬 Replied in 9s</span>');
+  await W(1800);step(2);await mv(2,'<span class="badge b-warm">AED 4,800 · this week</span>');
+  await W(1500);step(3);$('.tg',card).innerHTML='<span class="badge b-hot">🔥 HOT 88</span> <span class="badge b-info">👩 Shifa</span>';$('#k3',S).textContent='9';
+  await W(1800);step(4);await mv(3,'<span class="badge b-ok">✅ Won · AED 4,800</span>');countTo($('#k4',S),189000,900,v=>'AED '+v.toLocaleString());
+  const t=el('div','toast pop','📜 Audit: deal D-513 won by Shifa · owner report updated');$('.main2',S).appendChild(t);await W(2200);}},
+
+/* 5. ERP */
+{key:"erp",tab:"📦 ERP & Inventory",url:"erp.yourcompany.ae/dashboard",title:"ERP: stock, orders & invoice automation",
+ desc:"One dashboard for sales, stock and invoicing. Low stock triggers a purchase order; every order gets a VAT invoice automatically.",
+ stack:["Laravel","Yii / PHP","MySQL","Cron jobs","PDF invoices","B2B / B2C"],
+ steps:["Live KPIs: revenue, orders, stock value","7-day sales from all channels","Order deducts stock across warehouses","Low stock → purchase order drafted","VAT invoice generated & emailed"],
+ async run(S,step){
+  S.innerHTML=`<div class="app"><div class="nav2"><b>Oak ERP</b><div class="on">📊 Dashboard</div><div>📦 Inventory</div><div>🧾 Invoices</div><div>🚚 Purchase</div><div>↩️ Returns</div><div>🏢 B2B accounts</div></div><div class="main2">
+  <div class="kpis"><div class="kpi"><small>Revenue today</small><b id="r1">0</b></div><div class="kpi"><small>Orders</small><b id="r2">0</b></div><div class="kpi"><small>Stock value</small><b id="r3">0</b></div><div class="kpi"><small>Invoices sent</small><b id="r4">0</b></div></div>
+  <div style="display:grid;grid-template-columns:1fr 1.15fr;gap:12px;margin-top:12px">
+   <div class="card pad" style="padding:12px"><b style="font-size:12px">Sales · last 7 days</b><div class="chart" id="ch">${'<i></i>'.repeat(7)}</div><div style="display:flex;justify-content:space-between;font-size:10px;color:#7a6650;margin-top:4px"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></div>
+   <div class="card pad" style="padding:12px"><b style="font-size:12px">Stock levels</b><table class="tbl" style="margin-top:6px"><tr><th>SKU</th><th>Item</th><th>Qty</th><th>Level</th></tr>
+   <tbody id="st"></tbody></table></div></div></div></div>`;
+  const items=[['VC-30','Vitamin C Serum',41,80],['HN-500','Organic Honey',126,150],['AR-12','Argan Oil',14,90],['SP-04','Soap Bar Pack',230,240]];
+  $('#st',S).innerHTML=items.map(i=>`<tr id="r-${i[0]}"><td class="mono">${i[0]}</td><td>${i[1]}</td><td class="q">${i[2]}</td><td><div class="meter"><b style="width:${Math.min(100,i[2]/i[3]*100)}%" class="${i[2]/i[3]<.25?'low':''}"></b></div></td></tr>`).join('');
+  step(0);countTo($('#r1',S),18640,1200,v=>'AED '+v.toLocaleString());countTo($('#r2',S),214);countTo($('#r3',S),412300,1200,v=>'AED '+(v/1000).toFixed(0)+'k');countTo($('#r4',S),198);
+  await W(1500);step(1);[40,62,48,75,58,92,84].forEach((h,i)=>setTimeout(()=>$$('#ch i',S)[i]&&($$('#ch i',S)[i].style.height=h+'%'),i*120));
+  await W(1800);step(2);const r=$('#r-AR-12',S);for(const q of [13,11,9]){$('.q',r).textContent=q;r.classList.remove('flash');void r.offsetWidth;r.classList.add('flash');$('.meter b',r).style.width=(q/90*100)+'%';$('.meter b',r).className='low';await W(650)}
+  $('#r2',S).textContent='217';
+  step(3);const t=el('div','toast pop','⚠️ <b>AR-12 below reorder point (10)</b><br>Purchase order <b>PO-2291</b> · 120 units drafted to supplier for approval');$('.main2',S).appendChild(t);
+  await W(2400);t.remove();step(4);const t2=el('div','toast pop','🧾 <b>INV-2026-0832</b> generated · AED 1,412.25 incl. 5% VAT<br>📧 emailed to B2B client · ledger posted');$('.main2',S).appendChild(t2);$('#r4',S).textContent='199';
+  await W(2400);}},
+
+/* 6. CHECKOUT */
+{key:"checkout",tab:"💳 Checkout & Pay",url:"shop.glownaturals.ae/checkout",title:"Checkout & payment integration",
+ desc:"Add to bag, checkout, pay in 4 with Tabby — and the order webhooks update stock, create the invoice and book the courier.",
+ stack:["WooCommerce / Shopify / Next.js","Stripe","Tabby","Tamara","PayTabs","Aramex"],
+ steps:["Customer adds product to bag","Checkout details auto-filled","Payment method: Tabby (pay in 4)","Payment authorised via gateway webhook","order.created fans out to ERP, invoice, WhatsApp, courier"],
+ async run(S,step){
+  S.innerHTML=`<div class="shop card pad" id="sp"></div><div class="bus"><b style="font:700 15px 'Playfair Display';color:#5b3b26">⚡ Event bus</b><div style="font-size:11px;color:#7a6650;margin-bottom:8px">webhooks &amp; jobs</div><div id="ev"></div></div>`;
+  const sp=$('#sp',S),ev=$('#ev',S);const E=(c,t)=>{const n=el('div','ev pop',`<code>${c}</code><span>${t}</span>`);ev.appendChild(n);while(ev.children.length>7)ev.firstChild.remove()};
+  step(0);sp.innerHTML=`<div class="prod"><div class="pimg">🍯</div><div><div class="mono" style="font-size:10px;color:#9a6b43">ORGANIC · 500g</div><b style="font:700 20px 'Playfair Display'">Raw Sidr Honey</b><div style="margin:6px 0;color:#7a6650;font-size:12px">⭐ 4.9 · 312 reviews</div><b style="font-size:18px">AED 149</b><div style="margin-top:14px"><span class="btn btn-wood" id="atb" style="padding:9px 18px;font-size:12.5px">Add to bag</span></div></div></div><div style="margin-top:18px;font-size:12px;color:#7a6650">In stock · ships today with Aramex</div>`;
+  await W(1300);$('#atb',S).classList.add('tap');E('cart.add','SKU HN-500 · qty 1');await W(900);
+  step(1);sp.innerHTML=`<b style="font:700 17px 'Playfair Display'">Checkout</b><div style="margin-top:10px"><div class="field"><small>Name</small><span id="f1"></span></div><div class="field"><small>Phone</small><span id="f2"></span></div><div class="field"><small>Address</small><span id="f3"></span></div></div><div id="pmw"></div>`;
+  await typeIn($('#f1',S),'Mariam Al Nuaimi',20);await typeIn($('#f2',S),'+971 50 ••• ••12',20);await typeIn($('#f3',S),'Al Barsha 1, Dubai',20);
+  step(2);$('#pmw',S).innerHTML=`<div class="pm fade"><div>💳 Card<small>Stripe / PayTabs</small></div><div id="tb">Tabby<small>4 × AED 37.25</small></div><div>Tamara<small>Split in 3</small></div><div>💵 COD<small>+ AED 10</small></div></div><div style="display:flex;justify-content:space-between;margin-top:10px;font-weight:700"><span>Total</span><span>AED 149.00</span></div>`;
+  await W(1100);$('#tb',S).classList.add('sel','tap');E('payment.init','tabby · session created');await W(900);
+  step(3);sp.innerHTML=`<div style="text-align:center;padding-top:110px"><div class="spinner"></div><b>Authorising with Tabby…</b></div>`;await W(1500);
+  E('payment.authorized','tabby webhook · signature ✓');
+  sp.innerHTML=`<div style="text-align:center;padding-top:80px" class="pop"><div style="font-size:52px">✅</div><b style="font:700 22px 'Playfair Display'">Order #GN-10571 confirmed</b><div style="color:#7a6650;margin-top:6px">Thank you, Mariam! Arriving tomorrow.</div></div>`;
+  await W(700);step(4);E('order.created','#GN-10571 · AED 149');await W(500);E('erp.stock','HN-500 126 → 125');await W(500);E('invoice.pdf','INV-0833 · VAT 5% · emailed');await W(500);E('wa.notify','order_confirmation sent');await W(500);E('aramex.awb','AWB 44129830 booked');await W(2000);}},
+
+/* 7. SYNC */
+{key:"sync",tab:"🛒 Noon · Amazon Sync",url:"erp.yourcompany.ae/channels · cron: sync:inventory",title:"Multi-channel stock & order sync",
+ desc:"A master stock in the ERP keeps WooCommerce, Shopify, Noon and Amazon.ae in step, so you never oversell. Cron jobs plus order webhooks.",
+ stack:["Noon Seller API","Amazon SP-API","Shopify GraphQL","WooCommerce REST","Cron","Queues"],
+ steps:["Cron job runs every 15 minutes","Order arrives from Noon","Master stock reduced in the ERP","New stock pushed to every channel","Prices & listings reconciled · report logged"],
+ async run(S,step){
+  const rows=[['HN-500','Organic Honey',125],['VC-30','Vitamin C Serum',41],['AR-12','Argan Oil',9],['SP-04','Soap Bar Pack',230]];
+  S.innerHTML=`<div class="pad"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font:700 18px 'Playfair Display';color:#5b3b26">Channel inventory</b><span class="badge b-ok">● All channels connected</span></div>
+  <table class="tbl syncg card" style="margin-top:10px;background:#fff"><tr><th>SKU</th><th>Product</th><th style="text-align:center">Master</th><th style="text-align:center">WooCommerce</th><th style="text-align:center">Shopify</th><th style="text-align:center">Noon</th><th style="text-align:center">Amazon.ae</th></tr>
+  ${rows.map(r=>`<tr id="s-${r[0]}"><td class="mono">${r[0]}</td><td>${r[1]}</td>${[0,1,2,3,4].map(i=>`<td class="v" data-i="${i}">${r[2]}</td>`).join('')}</tr>`).join('')}</table>
+  <div class="term" id="tm" style="margin-top:12px;height:150px"></div></div>`;
+  const tm=$('#tm',S);const L=t=>{tm.innerHTML+=t+'<br>';const ls=tm.innerHTML.split('<br>');if(ls.length>8)tm.innerHTML=ls.slice(-8).join('<br>')};
+  const set=(sku,i,v)=>{const c=$(`#s-${sku} td[data-i="${i}"]`,S);c.textContent=v;c.classList.remove('flash');void c.offsetWidth;c.classList.add('flash')};
+  step(0);L('<span class="y">$ crontab -l</span>');L('<span class="m">*/15 * * * *</span> php artisan sync:inventory --channels=all');await W(900);L('<span class="m">[10:45:00]</span> <span class="c">sync:inventory</span> started · 4 channels · 1,284 SKUs');await W(1100);
+  step(1);L('<span class="m">[10:45:02]</span> <span class="y">noon</span> new order N-778201 · HN-500 × 3');set('HN-500',3,122);await W(1100);
+  step(2);set('HN-500',0,122);L('<span class="m">[10:45:02]</span> <span class="g">erp</span> master HN-500 125 → 122 · reserved');await W(1000);
+  step(3);for(const [i,n] of [[1,'woocommerce'],[2,'shopify'],[4,'amazon']]){set('HN-500',i,122);L(`<span class="m">[10:45:0${2+i}]</span> <span class="c">${n}</span> HN-500 qty=122 <span class="g">✓ 200</span>`);await W(550)}
+  set('AR-12',3,0);set('AR-12',4,0);L('<span class="m">[10:45:07]</span> <span class="r">AR-12 under safety stock (10) → paused on Noon & Amazon</span>');await W(1200);
+  step(4);L('<span class="m">[10:45:08]</span> <span class="g">✓ done</span> 1,284 SKUs · 37 updated · 0 errors · 8.1s');await W(2200);}},
+
+/* 8. META */
+{key:"meta",tab:"📣 Meta Ads AI",url:"business.facebook.com · Marketing API automation",title:"Meta ad creation & lead capture",
+ desc:"Describe an offer; the AI writes ad variants, the best one is launched through the Meta Marketing API, and Lead Ads flow into the CRM.",
+ stack:["OpenAI","Meta Marketing API","Lead Ads webhooks","Instagram","WhatsApp CTA","n8n"],
+ steps:["Brief: offer, audience, budget","AI writes 3 ad copy variants","Creative + audience assembled","Campaign published via Marketing API","Results & leads stream into the CRM"],
+ async run(S,step){
+  S.innerHTML=`<div style="position:absolute;left:18px;top:18px;width:420px"><div class="card pad" style="padding:12px"><small style="color:#7a6650;font-size:10.5px">AI BRIEF</small><div id="br" class="mono" style="font-size:12px;min-height:36px;margin-top:4px"></div></div><div style="margin-top:10px" id="vs"></div><div id="aud"></div></div>
+  <div style="position:absolute;right:18px;top:18px;width:290px" id="rt"></div>`;
+  step(0);await typeIn($('#br',S),'Ramadan offer: 20% off organic honey gift boxes · women 25–45 · Dubai & Sharjah · AED 150/day',18);
+  step(1);const V=['🌙 Gift something pure this Ramadan — 20% off our raw Sidr honey boxes. Delivered tomorrow.','✨ Share sweetness with family: handcrafted organic honey gift sets, now 20% off.','🍯 Pure, raw, UAE-delivered. Ramadan gift boxes 20% off — this week only.'];
+  for(const v of V){const n=el('div','variant pop','');$('#vs',S).appendChild(n);await typeIn(n,v,14);await W(150)}
+  await W(500);$$('.variant',S)[0].classList.add('pick');
+  step(2);$('#aud',S).innerHTML=`<div class="tags pop" style="margin-top:4px"><span class="tag">👩 Women 25–45</span><span class="tag">📍 Dubai, Sharjah</span><span class="tag">💰 AED 150/day</span><span class="tag">🎯 Lead form + WhatsApp CTA</span></div>`;
+  $('#rt',S).innerHTML=`<div class="adprev pop"><div style="padding:8px 10px;font-size:11px"><b>Glow Naturals</b> · Sponsored</div><div class="adimg">Ramadan<br>20% OFF</div><div class="adbody">${V[0]}<div class="btn btn-wood" style="margin-top:8px;padding:6px 12px;font-size:11px">Get offer</div></div></div>`;
+  await W(1800);step(3);$('#rt',S).appendChild(el('div','term pop',`<span class="c">POST</span> /act_…/campaigns <span class="g">201</span><br><span class="c">POST</span> /adsets · /ads <span class="g">201</span><br><span class="y">status</span> ACTIVE`));$('#rt',S).lastChild.style.marginTop='10px';
+  await W(1600);step(4);const k=el('div','kpis sm pop','<div class="kpi"><small>Reach</small><b id="m1">0</b></div><div class="kpi"><small>CTR</small><b>3.8%</b></div><div class="kpi"><small>Leads</small><b id="m3">0</b></div><div class="kpi"><small>CPL</small><b>AED 11</b></div>');k.style.marginTop='12px';$('#vs',S).parentNode.appendChild(k);
+  countTo($('#m1',S),48210,1400);countTo($('#m3',S),126,1400);await W(1600);
+  const t=el('div','toast pop','📥 leadgen webhook → n8n → CRM · 126 leads auto-replied on WhatsApp');S.appendChild(t);await W(2200);}},
+
+/* 9. API */
+{key:"api",tab:"🧩 REST · GraphQL",url:"api.yourcompany.ae · Postman workspace",title:"REST, GraphQL & WooCommerce APIs",
+ desc:"The glue behind every demo: clean REST endpoints, GraphQL queries, WooCommerce REST and verified webhooks.",
+ stack:["Laravel / Node.js REST","Shopify GraphQL","WooCommerce REST v3","Webhooks (HMAC)","Postman"],
+ steps:["WooCommerce REST: create an order","Shopify GraphQL: query products & stock","Laravel REST: update ERP inventory","Webhook: verify the HMAC signature"],
+ async run(S,step){
+  S.innerHTML=`<div class="pad" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;height:100%"><div><div style="font-size:10.5px;color:#7a6650;font-weight:700;margin-bottom:6px">REQUEST <span id="rq" class="badge b-info"></span></div><div class="code" id="req" style="height:392px"></div></div><div><div style="font-size:10.5px;color:#7a6650;font-weight:700;margin-bottom:6px">RESPONSE <span id="rs"></span></div><div class="code" id="res" style="height:392px"></div></div></div>`;
+  const X=[
+   ['WooCommerce REST',`<span class="p">POST</span> /wp-json/wc/v3/orders
+<span class="k">Authorization</span>: Basic ck_••••:cs_••••
+{
+  <span class="k">"payment_method"</span>: <span class="s">"tabby"</span>,
+  <span class="k">"set_paid"</span>: <span class="n">true</span>,
+  <span class="k">"billing"</span>: { <span class="k">"first_name"</span>: <span class="s">"Mariam"</span> },
+  <span class="k">"line_items"</span>: [
+    { <span class="k">"sku"</span>: <span class="s">"HN-500"</span>, <span class="k">"quantity"</span>: <span class="n">1</span> }
+  ]
+}`,`{
+  <span class="k">"id"</span>: <span class="n">10571</span>,
+  <span class="k">"status"</span>: <span class="s">"processing"</span>,
+  <span class="k">"total"</span>: <span class="s">"149.00"</span>,
+  <span class="k">"currency"</span>: <span class="s">"AED"</span>
+}`,'201 Created · 182ms'],
+   ['Shopify GraphQL',`<span class="p">POST</span> /admin/api/2026-01/graphql.json
+<span class="k">query</span> {
+  products(first: <span class="n">2</span>, query: <span class="s">"tag:organic"</span>) {
+    nodes {
+      title
+      variants(first: <span class="n">1</span>) {
+        nodes { sku inventoryQuantity price }
+      }
+    }
   }
-  new IntersectionObserver(function(es,o){ if(es[0].isIntersecting && !started){started=true;o.disconnect();play();} },{threshold:.3}).observe(chat);
-})();
+}`,`{ <span class="k">"data"</span>: { <span class="k">"products"</span>: { <span class="k">"nodes"</span>: [
+  { <span class="k">"title"</span>: <span class="s">"Raw Sidr Honey"</span>,
+    <span class="k">"variants"</span>: { <span class="k">"nodes"</span>: [{
+      <span class="k">"sku"</span>: <span class="s">"HN-500"</span>,
+      <span class="k">"inventoryQuantity"</span>: <span class="n">122</span>,
+      <span class="k">"price"</span>: <span class="s">"149.00"</span> }] } }
+] } } }`,'200 OK · 96ms'],
+   ['Laravel REST',`<span class="p">PATCH</span> /api/v1/inventory/AR-12
+<span class="k">Authorization</span>: Bearer eyJ•••
+{
+  <span class="k">"warehouse"</span>: <span class="s">"DXB-01"</span>,
+  <span class="k">"adjust"</span>: <span class="n">120</span>,
+  <span class="k">"reason"</span>: <span class="s">"PO-2291 received"</span>
+}`,`{
+  <span class="k">"sku"</span>: <span class="s">"AR-12"</span>,
+  <span class="k">"qty"</span>: <span class="n">129</span>,
+  <span class="k">"channels_queued"</span>: [<span class="s">"woo"</span>,<span class="s">"shopify"</span>,<span class="s">"noon"</span>,<span class="s">"amazon"</span>]
+}`,'200 OK · 41ms'],
+   ['Webhook · HMAC',`<span class="m" style="color:#8a7558">// Meta / Shopify / Stripe webhook guard</span>
+<span class="k">const</span> sig = req.headers[<span class="s">'x-hub-signature-256'</span>];
+<span class="k">const</span> expected = <span class="s">'sha256='</span> + crypto
+  .createHmac(<span class="s">'sha256'</span>, APP_SECRET)
+  .update(req.rawBody).digest(<span class="s">'hex'</span>);
+<span class="k">if</span> (!timingSafeEqual(sig, expected))
+  <span class="k">return</span> res.sendStatus(<span class="n">401</span>);
+queue.add(<span class="s">'process-event'</span>, req.body);
+res.sendStatus(<span class="n">200</span>);`,`<span class="s">✓ signature verified</span>
+<span class="k">job</span> process-event #88412 queued
+<span class="k">retries</span>: 3 · backoff: exponential
+<span class="k">ack</span> in 12ms`,'200 OK · 12ms']];
+  for(let i=0;i<X.length;i++){step(i);const [n,rq,rs,st]=X[i];$('#rq',S).textContent=n;$('#res',S).innerHTML='';$('#rs',S).innerHTML='';
+   await typeHTML($('#req',S),rq,16);await W(500);$('#rs',S).innerHTML=`<span class="badge b-ok">${st}</span>`;await typeHTML($('#res',S),rs,14);await W(1600)}}},
+];
+
+/* ---------- player ---------- */
+let cur=0;const stage=$('#stage');
+$('#tabs').innerHTML=DEMOS.map((d,i)=>`<button class="stab" data-i="${i}">${d.tab}</button>`).join('');
+function markStep(i,n){$$('#steps li').forEach((li,k)=>li.className=k<i?'done':k===i?'now':'');$('#prog').style.width=((i+1)/n*100)+'%'}
+async function play(i){
+  cur=i;const d=DEMOS[i];const id=++run.id;run.paused=false;$('#playBtn').textContent='❚❚';
+  $$('.stab').forEach((b,k)=>b.classList.toggle('on',k===i));
+  $('#url').textContent=d.url;$('#dTitle').textContent=d.title;$('#dDesc').textContent=d.desc;$('#clabel').textContent=`${i+1}/${DEMOS.length}`;
+  $('#dStack').innerHTML=d.stack.map(t=>`<span class="tag">${t}</span>`).join('');
+  $('#steps').innerHTML=d.steps.map(s=>`<li>${s}</li>`).join('');
+  while(id===run.id){
+    stage.innerHTML='';$('#prog').style.transition='none';$('#prog').style.width='0';void stage.offsetWidth;$('#prog').style.transition='';
+    try{await d.run(stage,k=>markStep(k,d.steps.length));markStep(d.steps.length,d.steps.length);await W(1500);
+      if(autoNext&&id===run.id){return play((i+1)%DEMOS.length)}}catch(e){if(e!==STOP)console.error(e);return}
+  }
+}
+let autoNext=true;
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('.stab');if(b){autoNext=false;play(+b.dataset.i)}});
+$('#playBtn').onclick=()=>{run.paused=!run.paused;$('#playBtn').textContent=run.paused?'▶':'❚❚';userPaused=run.paused};
+$('#restartBtn').onclick=()=>play(cur);
+$('#fsBtn').onclick=()=>{const s=$('#screen');document.fullscreenElement?document.exitFullscreen():s.requestFullscreen&&s.requestFullscreen()};
+$('#caps').addEventListener('click',e=>{const b=e.target.closest('.watch');if(!b)return;autoNext=false;const i=DEMOS.findIndex(d=>d.key===b.dataset.demo);document.getElementById('studio').scrollIntoView({behavior:'smooth'});play(i)});
+/* scale fixed canvas to fit */
+const fit=()=>{const w=$('#viewport').clientWidth,h=$('#viewport').clientHeight;stage.style.transform=`scale(${Math.min(w/760,h/460)})`};
+new ResizeObserver(fit).observe($('#viewport'));document.addEventListener('fullscreenchange',()=>setTimeout(fit,100));
+/* only run while visible */
+let started=false,userPaused=false;
+new IntersectionObserver(([en])=>{if(en.isIntersecting){if(!started){started=true;play(0)}else if(!userPaused){run.paused=false;$('#playBtn').textContent='❚❚'}}else if(started){run.paused=true;$('#playBtn').textContent='▶'}},{threshold:.25}).observe($('#screen'));
+
+/* ---------- projects ---------- */
+const PROJ=[
+ ["web","uaa.ae","🏙️","Dubai · Real estate · Solo build","Luxury real-estate website & admin","Listings and building pages for 74 units across 10 buildings, bilingual EN/AR, a Filament admin panel, and every enquiry fed straight into the AI automation CRM.",["Next.js","Laravel","Filament","MySQL","EN / AR"],"https://uaa.ae/","Visit uaa.ae","uaa"],
+ ["ai","UAA Rental OS","🤖","Dubai · AI automation · Solo build","AI chatbot, WhatsApp automation & lead CRM","Bayut, Dubizzle and website leads answered instantly on WhatsApp, missed calls recovered, leads scored and assigned, follow-ups tracked with roles and audit log.",["Node.js","TypeScript","WhatsApp Cloud API","n8n","MySQL"],"https://automation.c36.airoapp.ai/dashboard","View live dashboard","@crm"],
+ ["shop","AnzGlow","✨","UAE · Beauty e-commerce · My build","Store with WhatsApp checkout","Premium storefront with bag and checkout, PDF invoices, order emails via serverless functions and orders sent to WhatsApp.",["JavaScript","Vercel Functions","WhatsApp","PDF invoices"],"https://anzglow.vercel.app/","View project","anz"],
+ ["shop","iPure Herbs","🌿","UAE · Headless e-commerce","Herbal supplements store","Instant search, BNPL payments, international shipping and email marketing — 7 third-party integrations.",["Next.js 15","Laravel 12","Redis","Meilisearch","Stripe · Tabby · Tamara"],"https://ipureherbs.org","View project","ipure"],
+ ["shop","Baniyas Oasis Electronics","🔌","UAE · Built in 6 days","Electronics store + Noon","Complete WooCommerce store launched solo in 6 days with Stripe payments and Noon marketplace listings.",["WordPress","WooCommerce","Stripe","Noon"],"https://baniyasoasiselectronics.com/","View project","baniyas"],
+ ["shop","Let's Organic","🥬","UAE · Grocery e-commerce","Organic market store","Store development plus automation work for an organic grocery brand — categories, offers and delivery flows.",["E-commerce","Automation"],"https://www.letsorganic.com","View project","organic"],
+ ["intl","Proxima","🏘️","Australia · Indonesia · PropTech","Real-estate platform — 64+ sites","Shared architecture for 64+ agent websites with mobile APIs, chatbot & email automation, commissions and sales reporting.",["PHP","REST APIs","Chatbot","Multi-site"],"https://www.proxima.com.au/","View project","proxima"],
+ ["shop","ESSMI Jewellery","💍","UAE · Headless","WordPress → Next.js","Rebuilt the shop as a fast Next.js storefront reading the existing catalogue through the store API.",["Next.js 15","React 19","TypeScript","Woo Store API"],"https://www.essmi.ae","Visit essmi.ae","essmi"],
+ ["intl","Acer","💻","Team · Enterprise e-commerce","Large Magento 2 storefront","Custom modules, third-party API integrations, upgrades and performance tuning on a high-traffic multi-store platform.",["Magento 2","PHP","MySQL","APIs"],"https://www.acer.com/ae-en/","View project","#Magento 2 · Multi-store"],
+ ["intl","Caravel Qatar","🛍️","Qatar · E-commerce","Catalog & storefront","Catalog management and storefront development on a large Magento 2 platform.",["Magento 2","PHP","Catalog"],"https://www.caravel.qa","View project","#Magento 2 · Catalog"],
+ ["intl","Foxtel","📺","Australia · Enterprise","Magento 2 / Adobe Commerce","Custom modules, API integrations, upgrades and production support.",["Magento 2","Adobe Commerce","REST APIs"],"https://www.foxtel.com.au","View project","#Adobe Commerce"],
+ ["erp","Inventory & Invoicing","📦","Dubai · In-house ERP","Stock, invoices & returns","Products, stock, invoicing, returns and transaction tracking — used daily by the operations team.",["Yii","PHP","MySQL"],null,"Private — demo on request","@erp"],
+ ["erp","Vango B2B","🏭","India · B2B platform","Inventory & workflow modules","Inventory, product workflow and data-processing modules for a B2B distribution platform, with role-based access.",["PHP","MySQL","RBAC","B2B"],null,"Private — demo on request","@b2b"],
+];
+const F=[["all","All"],["ai","AI & Automation"],["shop","E-commerce"],["erp","ERP & B2B"],["intl","International"],["web","Web apps"]];
+$('#filters').innerHTML=F.map((f,i)=>`<button class="fbtn ${i?'':'on'}" data-f="${f[0]}">${f[1]}</button>`).join('');
+const FL={ai:"AI & Automation",shop:"E-commerce",erp:"ERP & B2B",intl:"International",web:"Web app"};
+const dash=k=>{const T={crm:["Leads pipeline",["New 42","Qualified 18","Viewing 9","Won 6"],[38,62,45,80,58,92,70],"WhatsApp · Bayut · Dubizzle"],erp:["Inventory & invoices",["SKUs 1,284","Low stock 12","Invoices 326","Returns 4"],[55,40,72,60,85,66,90],"Stock · Invoices · Returns"],b2b:["B2B distribution",["Orders 214","Dealers 58","Pending 17","Shipped 190"],[30,48,52,70,64,88,76],"Dealers · Workflow · RBAC"]}[k];
+ return `<div class="dmock"><aside><b>◆</b>${'<i></i>'.repeat(5)}</aside><div class="dm"><div class="dh"><span>${T[0]}</span><em>${T[3]}</em></div><div class="dk">${T[1].map(x=>{const [l,...v]=x.split(' ');return `<div><small>${l}</small><b>${v.join(' ')}</b></div>`}).join('')}</div><div class="dc">${T[2].map(h=>`<i style="height:${h}%"></i>`).join('')}</div><div class="dr">${'<p><i></i><i></i><i></i></p>'.repeat(3)}</div></div></div>`};
+const cover=(name,line)=>`<div class="bcover"><span class="bk">Team project</span><strong>${name}</strong><em>${line}</em><div class="bgrid">${'<i></i>'.repeat(8)}</div></div>`;
+const dom=u=>u?u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/.*$/,''):'private · internal';
+const renderP=f=>{const L=PROJ.filter(p=>f==='all'||p[0]===f);$('#plist').innerHTML=L.map((p,i)=>{const n=String(PROJ.indexOf(p)+1).padStart(2,"0");const v=p[9];
+ const view=v[0]==='@'?dash(v.slice(1)):v[0]==='#'?cover(p[1],v.slice(1)):`<img src="assets/work/${v}.jpg" alt="${p[1]} — homepage screenshot" loading="lazy">`;
+ const Tag=p[7]?'a':'div',href=p[7]?` href="${p[7]}" target="_blank" rel="noopener"`:'';
+ return `<article class="pc pop${i===0&&L.length>2?' feat':''}" style="animation-delay:${i*40}ms"><${Tag} class="shot"${href} aria-label="${p[1]}"><div class="bar"><i></i><i></i><i></i><span>${p[7]?'🔒 ':''}${dom(p[7])}</span></div><div class="view">${view}</div><span class="no">No. ${n}</span><span class="cat">${FL[p[0]]}</span>${p[7]?'<span class="peek">Open site ↗</span>':''}</${Tag}><div class="pb"><div class="meta">${p[3]}</div><h3>${p[1]}</h3><h4>${p[4]}</h4><p>${p[5]}</p><div class="tags">${p[6].map(t=>`<span class="tag">${t}</span>`).join('')}</div>${p[7]?`<a class="go" href="${p[7]}" target="_blank" rel="noopener">${p[8]} <span>→</span></a>`:`<span class="go off">🔒 ${p[8]}</span>`}</div></article>`}).join('')};
+renderP('all');
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('.fbtn');if(!b)return;$$('.fbtn').forEach(x=>x.classList.toggle('on',x===b));renderP(b.dataset.f)});
+
+/* ---------- skills ---------- */
+const SK=[["🤖 AI & Automation",["OpenAI API","LLM workflows","AI chatbots","Voice AI","n8n","Twilio","Webhooks","Cron jobs","Lead scoring"]],
+ ["📣 Meta & messaging",["WhatsApp Cloud API","Message templates","Meta Lead Ads","Marketing API","Instagram","Webhooks"]],
+ ["🛒 E-commerce",["Magento 2 / Adobe Commerce","Shopify","WooCommerce","WordPress","Next.js headless","B2B & B2C"]],
+ ["🏪 Marketplaces & portals",["Noon","Amazon.ae","Bayut","Dubizzle"]],
+ ["📦 ERP & CRM",["Inventory & stock","Purchase orders","Invoice automation (VAT)","Returns","CRM pipelines","RBAC · audit log","Dashboards & reports"]],
+ ["💳 Payments & shipping",["Stripe","Tabby","Tamara","PayTabs","Cash on delivery","Aramex","DHL","Klaviyo"]],
+ ["⚙️ Backend & APIs",["PHP","Laravel","Yii","Filament","Node.js","TypeScript","REST APIs","GraphQL","WooCommerce REST"]],
+ ["🎨 Frontend",["React","Next.js","JavaScript","HTML5","CSS3","Responsive UI"]],
+ ["🗄️ Data & DevOps",["MySQL","Oracle","Redis","Meilisearch","Git","Linux","Apache","Azure","cPanel","Vercel","Postman","Jira"]]];
+$('#skills').innerHTML=SK.map(s=>`<div class="sk reveal"><h3>${s[0]}</h3><div class="tags">${s[1].map(t=>`<span class="tag">${t}</span>`).join('')}</div></div>`).join('');
+
+/* ---------- reveal + counters ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.reveal').forEach(n=>io.observe(n));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){countTo(e.target,+e.target.dataset.count,1200);co.unobserve(e.target)}}));
+$$('[data-count]').forEach(n=>co.observe(n));
+
+/* ---------- premium interactions ---------- */
+window.addEventListener('load',()=>setTimeout(()=>$('#intro').classList.add('out'),900));
+setTimeout(()=>$('#intro').classList.add('out'),2500);
+const onScroll=()=>{const h=document.documentElement;$('#progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';$('nav').classList.toggle('scrolled',h.scrollTop>40)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+$$('.wood').forEach(w=>w.addEventListener('pointermove',e=>{const r=w.getBoundingClientRect();w.style.setProperty('--mx',(e.clientX-r.left)+'px');w.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+/* ---------- hero rotator + gold dust ---------- */
+(()=>{const words=["AI automations","ERP systems","CRM pipelines","online stores","WhatsApp AI bots","n8n workflows"];
+const r=$('#rot'),sw=$('.swash'),rl=$('.rotl');let k=0;
+const size=()=>{sw.style.setProperty('--sw',r.offsetWidth+'px')};size();addEventListener('resize',size);
+setInterval(()=>{r.classList.add('out');setTimeout(()=>{k=(k+1)%words.length;r.textContent=words[k];r.classList.remove('out');r.classList.add('pre');void r.offsetWidth;r.classList.remove('pre');size();sw.classList.remove('re');void sw.offsetWidth;sw.classList.add('re')},450)},2800);
+const c=$('#dust'),x=c.getContext('2d');let W,H,P=[];
+const rs=()=>{const b=c.getBoundingClientRect();W=c.width=b.width*devicePixelRatio;H=c.height=b.height*devicePixelRatio};rs();addEventListener('resize',rs);
+for(let i=0;i<70;i++)P.push({x:Math.random(),y:Math.random(),r:Math.random()*1.8+.4,v:Math.random()*.00035+.0001,a:Math.random()*Math.PI*2});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function f(){x.clearRect(0,0,W,H);for(const p of P){if(!reduce){p.y-=p.v;p.a+=.01;if(p.y<-.02){p.y=1.02;p.x=Math.random()}}
+ const tw=.35+.35*Math.sin(p.a*3);x.beginPath();x.arc((p.x+Math.sin(p.a)*.01)*W,p.y*H,p.r*devicePixelRatio,0,7);
+ x.fillStyle=`rgba(240,205,140,${tw})`;x.shadowColor='rgba(240,200,120,.9)';x.shadowBlur=8*devicePixelRatio;x.fill()}
+ requestAnimationFrame(f)})();})();
 </script>
 </body>
 </html>
