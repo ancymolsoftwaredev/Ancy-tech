@@ -566,6 +566,156 @@ footer .sig{display:block;font:italic 600 clamp(56px,10vw,130px)/1 var(--serif);
 @keyframes grow{from{height:0}}
 .dr p{display:flex;gap:8px;margin:0 0 5px}.dr i{height:7px;border-radius:4px;background:rgba(169,124,74,.25);flex:1}.dr i:first-child{flex:2;background:rgba(91,59,38,.35)}
 @media(max-width:900px){.projects{grid-template-columns:1fr;gap:22px}.pc.feat{display:flex}.pc.feat .shot{margin:14px 14px 0}.pc.feat .view{height:auto;aspect-ratio:16/10;min-height:0}.pc.feat .pb{padding:24px 22px 26px}.pc.feat h3{font-size:36px}.pc.feat::before{display:none}.pc h3{font-size:27px}.bcover strong{font-size:42px}.dk b{font-size:15px}.dh em{display:none}.dh span{font-size:16px;white-space:nowrap}.dk{gap:5px}.dk div{padding:5px 6px}}
+
+/* ================= MOBILE MENU ================= */
+.nav-r{display:flex;align-items:center;gap:10px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--hair,rgba(154,107,67,.3));background:linear-gradient(135deg,#6b452a,#3a2516);cursor:pointer;position:relative;box-shadow:0 8px 22px rgba(58,37,22,.3)}
+.burger i{position:absolute;left:13px;right:13px;height:2px;border-radius:2px;background:#f3dcae;transition:.35s cubic-bezier(.7,0,.3,1)}
+.burger i:nth-child(1){top:16px}.burger i:nth-child(2){top:22px;right:19px}.burger i:nth-child(3){top:28px}
+body.menu-open .burger i:nth-child(1){top:22px;transform:rotate(45deg)}
+body.menu-open .burger i:nth-child(2){opacity:0;transform:translateX(10px)}
+body.menu-open .burger i:nth-child(3){top:22px;transform:rotate(-45deg)}
+@media(max-width:960px){.burger{display:block}}
+@media(max-width:520px){nav .wrap{padding:0 8px 0 20px}.nav-cv{padding:9px 14px!important;font-size:13px!important}.nav-cv .full{display:none}}
+@media(min-width:521px){.nav-cv .short{display:none}}
+body.menu-open,body.bot-open-m{overflow:hidden}
+#drawer{position:fixed;inset:0;z-index:58;color:#f3e7d3;padding:100px 28px calc(30px + env(safe-area-inset-bottom));display:flex;flex-direction:column;
+  background:radial-gradient(500px 360px at 100% 0%,rgba(201,160,99,.28),transparent 60%),radial-gradient(420px 320px at 0% 100%,rgba(79,163,111,.14),transparent 60%),
+  repeating-linear-gradient(89deg,rgba(0,0,0,.09) 0 1px,transparent 1px 27px),linear-gradient(165deg,#4d321f 0%,#2e1f15 60%,#3b2718 100%);
+  clip-path:circle(0 at calc(100% - 44px) 44px);visibility:hidden;transition:clip-path .75s cubic-bezier(.7,0,.2,1),visibility 0s .75s;overflow-y:auto}
+body.menu-open #drawer{clip-path:circle(150% at calc(100% - 44px) 44px);visibility:visible;transition:clip-path .75s cubic-bezier(.7,0,.2,1)}
+#drawer small.k{font:600 11px Inter;letter-spacing:3px;text-transform:uppercase;color:#e6c48a;opacity:.8;margin-bottom:10px}
+.dlinks{display:flex;flex-direction:column}
+.dlinks a{display:flex;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px solid rgba(230,196,138,.14);font:600 clamp(28px,8vw,40px)/1.1 'Cormorant Garamond','Playfair Display',serif;color:#f6e9d2;opacity:0;transform:translateX(40px);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1),color .25s}
+.dlinks a b{font:italic 600 15px 'Cormorant Garamond',serif;color:#c9a063;min-width:26px}
+.dlinks a span.arr{margin-left:auto;font:400 20px Inter;opacity:.4;transition:.3s}
+.dlinks a.on,.dlinks a:active{color:#e6c48a}.dlinks a.on span.arr{opacity:1;transform:translateX(-4px)}
+body.menu-open .dlinks a{opacity:1;transform:none}
+.dfoot{margin-top:auto;padding-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:10px;opacity:0;transform:translateY(20px);transition:.6s .45s}
+body.menu-open .dfoot{opacity:1;transform:none}
+.dfoot .btn{justify-content:center;padding:13px 10px}
+.dfoot .wide{grid-column:1/-1}
+.dmeta{grid-column:1/-1;text-align:center;font-size:12.5px;color:#bfa883;margin-top:6px}
+
+/* ================= ROBOT (shared) ================= */
+.robo{--eye:#7ff0c0;display:block;overflow:visible}
+.robo .ant{transform-origin:60px 22px;animation:antWig 3.2s ease-in-out infinite}
+.robo .bulb{animation:bulb 1.6s ease-in-out infinite}
+.robo .eyes{animation:blinkE 4.5s infinite;transform-origin:60px 62px}
+.robo .pupil{transition:transform .18s ease-out}
+.robo .mouth{animation:talk 2.4s ease-in-out infinite;transform-origin:60px 80px}
+.robo .ear{animation:earGlow 2s ease-in-out infinite}
+@keyframes antWig{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes bulb{50%{opacity:.45}}
+@keyframes blinkE{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes talk{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.55)}}
+@keyframes earGlow{50%{opacity:.5}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* ================= ROBOT SECTION ================= */
+#assistant{overflow:hidden}
+.ab-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.ab-bot{position:relative;display:grid;place-items:center;aspect-ratio:1;max-width:420px;margin:0 auto;width:100%}
+.ab-bot::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(230,196,138,.28),transparent 65%);animation:bulb 3s ease-in-out infinite}
+.ab-bot .orbit{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(230,196,138,.35);animation:spin 26s linear infinite}
+.ab-bot .orbit.o2{inset:13%;border-style:solid;border-color:rgba(230,196,138,.14);animation-duration:40s;animation-direction:reverse}
+.ab-bot .orbit i{position:absolute;top:-17px;left:50%;margin-left:-17px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:16px;font-style:normal;background:#3a2516;border:1px solid rgba(230,196,138,.5);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.ab-bot .orbit i:nth-child(2){top:auto;bottom:-17px}.ab-bot .orbit i:nth-child(3){top:50%;left:-17px;margin:-17px 0 0}.ab-bot .orbit i:nth-child(4){top:50%;left:auto;right:-17px;margin:-17px 0 0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ab-bot .robo{width:62%;position:relative;animation:floaty 4s ease-in-out infinite;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.ab-bot .say{position:absolute;top:8%;right:-2%;background:#fbf7ef;color:#2e1f15;padding:10px 14px;border-radius:16px 16px 16px 4px;font-size:13.5px;font-weight:600;box-shadow:0 14px 30px rgba(0,0,0,.3);animation:floaty 4s 1s ease-in-out infinite;max-width:180px}
+.ab-txt h2{margin-bottom:6px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:26px}
+.qcard{display:flex;align-items:center;gap:12px;text-align:left;padding:14px 16px;border-radius:16px;border:1px solid rgba(230,196,138,.25);background:rgba(255,248,234,.05);color:#f3e7d3;font:600 14.5px Inter;cursor:pointer;transition:.3s;backdrop-filter:blur(6px)}
+.qcard i{font-style:normal;width:36px;height:36px;flex:none;border-radius:11px;display:grid;place-items:center;background:rgba(230,196,138,.14);font-size:17px}
+.qcard small{display:block;font-weight:400;font-size:12px;color:#bfa883;margin-top:2px}
+.qcard:hover,.qcard:focus-visible{transform:translateY(-3px);border-color:#e6c48a;background:rgba(230,196,138,.12);outline:none}
+.ab-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+@media(max-width:900px){.ab-grid{grid-template-columns:1fr;gap:26px}.ab-bot{max-width:300px}}
+@media(max-width:520px){.qgrid{grid-template-columns:1fr 1fr;gap:8px}.qcard{flex-direction:column;align-items:flex-start;gap:8px;padding:12px;font-size:13.5px}.qcard small{font-size:11px}.ab-cta .btn{flex:1;justify-content:center}}
+
+/* ================= CHAT WIDGET ================= */
+.fab-stack{position:fixed;right:22px;bottom:22px;z-index:72;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.wa-float{position:static!important;width:54px!important;height:54px!important;background:#25d366!important;box-shadow:0 10px 30px rgba(37,211,102,.4)!important;transition:transform .3s}
+.wa-float:hover{transform:scale(1.08) rotate(-6deg)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2.4s ease-out infinite;pointer-events:none}
+.wa-float{position:relative!important}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.7);opacity:0}}
+.bot-fab{width:68px;height:68px;border-radius:50%;border:0;cursor:pointer;position:relative;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,#7a5131,#2e1f15);box-shadow:0 14px 34px rgba(46,31,21,.45),0 0 0 3px rgba(230,196,138,.55);transition:transform .3s}
+.bot-fab:hover{transform:scale(1.06)}
+.bot-fab .robo{width:46px}
+.bot-fab .badge-n{position:absolute;top:-2px;right:-2px;width:20px;height:20px;border-radius:50%;background:#e0553c;color:#fff;font:700 11px/20px Inter;text-align:center;box-shadow:0 0 0 2px #fbf7ef}
+.bot-tip{position:absolute;right:80px;bottom:14px;white-space:nowrap;background:#fbf7ef;color:#2e1f15;font:600 13px Inter;padding:9px 14px;border-radius:14px 14px 4px 14px;box-shadow:0 12px 30px rgba(0,0,0,.2);opacity:0;transform:translateX(10px);transition:.4s;pointer-events:none}
+.bot-tip.show{opacity:1;transform:none}
+body.bot-open .bot-fab .badge-n,body.bot-open .bot-tip{display:none}
+
+#bot{position:fixed;right:22px;bottom:110px;z-index:80;width:380px;height:min(600px,calc(100vh - 140px));display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:#fbf7ef;box-shadow:0 30px 80px rgba(46,31,21,.4),0 0 0 1px rgba(154,107,67,.2);
+  transform-origin:bottom right;transform:scale(.6) translateY(30px);opacity:0;visibility:hidden;transition:transform .45s cubic-bezier(.2,.9,.3,1.2),opacity .3s,visibility 0s .45s}
+body.bot-open #bot{transform:none;opacity:1;visibility:visible;transition:transform .45s cubic-bezier(.2,.9,.3,1.2),opacity .3s}
+.bot-h{display:flex;align-items:center;gap:12px;padding:16px 16px 14px;color:#f6e9d2;background:radial-gradient(300px 140px at 100% 0,rgba(201,160,99,.35),transparent 70%),linear-gradient(135deg,#4d321f,#2e1f15)}
+.bot-h .av{width:46px;height:46px;border-radius:50%;background:rgba(255,248,234,.08);border:1px solid rgba(230,196,138,.4);display:grid;place-items:center;flex:none}
+.bot-h .av .robo{width:34px}
+.bot-h b{font:700 17px 'Playfair Display',serif;display:block}
+.bot-h small{font-size:12px;color:#bfe7c9;display:flex;align-items:center;gap:6px}
+.bot-h small::before{content:"";width:7px;height:7px;border-radius:50%;background:#4fd18b;box-shadow:0 0 8px #4fd18b}
+.bot-h .x{margin-left:auto;width:36px;height:36px;border-radius:50%;border:1px solid rgba(230,196,138,.3);background:transparent;color:#f3dcae;font-size:18px;cursor:pointer}
+.bot-b{flex:1;overflow-y:auto;padding:18px 14px 8px;display:flex;flex-direction:column;gap:10px;background:repeating-linear-gradient(0deg,transparent 0 23px,rgba(154,107,67,.04) 23px 24px),#fbf7ef;overscroll-behavior:contain}
+.msg{max-width:84%;padding:10px 14px;border-radius:18px;font-size:14.5px;line-height:1.5;animation:msgIn .4s cubic-bezier(.2,.9,.3,1.2) both}
+.msg.b{align-self:flex-start;background:#fff;border:1px solid #eadcc3;border-bottom-left-radius:5px;color:#2b2018;box-shadow:0 4px 14px rgba(62,40,22,.06)}
+.msg.u{align-self:flex-end;background:linear-gradient(135deg,#6b452a,#3a2516);color:#fbf1df;border-bottom-right-radius:5px}
+.msg b{color:#6b452a}.msg.u b{color:#f3dcae}
+.msg .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.msg .acts a,.msg .acts button{font:600 12.5px Inter;padding:7px 12px;border-radius:999px;border:1px solid #d9c3a0;background:#fbf3e4;color:#5b3b26;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:.2s}
+.msg .acts a:hover,.msg .acts button:hover{background:#5b3b26;color:#fbf1df;border-color:#5b3b26}
+.msg .acts .pri{background:linear-gradient(135deg,#4fa36f,#2f7a4c);border-color:transparent;color:#fff}
+.typing{display:flex;gap:4px;padding:14px 16px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#c08a55;animation:dot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-5px);opacity:1}}
+@keyframes msgIn{from{opacity:0;transform:translateY(12px) scale(.96)}}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:10px 12px 4px;scrollbar-width:none;background:#fbf7ef;border-top:1px solid #eee2cd}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;font:600 12.5px Inter;padding:8px 13px;border-radius:999px;border:1px solid #d9c3a0;background:#fff;color:#5b3b26;cursor:pointer;transition:.2s}
+.chips button:hover{background:#f3e7d3}
+.bot-f{display:flex;gap:8px;padding:8px 12px 12px;background:#fbf7ef}
+.bot-f input{flex:1;min-width:0;border:1px solid #dfcfb2;border-radius:999px;padding:12px 16px;font:15px Inter;background:#fff;color:#2b2018;outline:none}
+.bot-f input:focus{border-color:#c08a55;box-shadow:0 0 0 3px rgba(192,138,85,.15)}
+.bot-f button{width:46px;height:46px;flex:none;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,#6b452a,#3a2516);color:#f3dcae;font-size:18px}
+.bot-pw{text-align:center;font-size:10.5px;color:#a8927a;padding:0 0 8px;background:#fbf7ef}
+
+/* ================= MOBILE DOCK ================= */
+#dock{display:none}
+@media(max-width:760px){
+  .fab-stack{display:none}
+  #dock{display:flex;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:74;height:66px;align-items:center;justify-content:space-around;padding:0 6px;border-radius:24px;
+    background:rgba(46,31,21,.88);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(230,196,138,.25);box-shadow:0 18px 40px rgba(0,0,0,.35);transition:transform .4s}
+  body.menu-open #dock{transform:translateY(200%)}
+  #dock a,#dock button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:#cdb99b;font:600 10.5px Inter;background:none;border:0;cursor:pointer;padding:6px 0;position:relative;transition:color .25s}
+  #dock svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  #dock .on{color:#f3dcae}
+  #dock .on::before{content:"";position:absolute;top:-1px;width:18px;height:3px;border-radius:3px;background:#e6c48a;box-shadow:0 0 10px #e6c48a}
+  #dock .mid{flex:none;width:66px;height:66px;margin-top:-34px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#7a5131,#2e1f15);box-shadow:0 10px 26px rgba(0,0,0,.45),0 0 0 4px #f6eedf,0 0 0 5px rgba(230,196,138,.6);justify-content:center;color:#f3dcae}
+  #dock .mid .robo{width:42px}
+  #dock .mid span{position:absolute;bottom:-17px;color:#f3dcae}
+  #dock .wa{color:#5fe39a}
+  #dock .wa svg{fill:#5fe39a;stroke:none}
+  footer{padding-bottom:110px!important}
+  #bot{left:0;right:0;bottom:0;width:auto;height:100%;height:100dvh;border-radius:0;transform-origin:bottom center}
+  .bot-h{padding-top:calc(16px + env(safe-area-inset-top))}
+  .bot-f{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+  /* general mobile polish */
+  section{padding:76px 0!important}
+  .wrap{padding:0 18px}
+  .hero{padding:118px 0 60px!important}
+  .rotl{font-size:.8em}
+  .hero .cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero .cta .btn{justify-content:center;padding:13px 10px;font-size:13.5px}
+  .hero .cta .btn:first-child,.hero .cta .btn-live{grid-column:1/-1}
+  .contact .cta .btn{flex:1 1 100%;justify-content:center}
+  .facts{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){#drawer{transition:none}.robo *{animation:none!important}}
 </style>
 </head>
 <body>
@@ -578,8 +728,33 @@ footer .sig{display:block;font:italic 600 clamp(56px,10vw,130px)/1 var(--serif);
     <a href="#capabilities">Capabilities</a><a href="#studio">Live demos</a><a href="#projects">Projects</a>
     <a href="#stack">Stack</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
   </div>
-  <a class="btn btn-wood" style="padding:10px 18px" href="assets/Ancymol_KK_CV.pdf" download>Download CV</a>
+  <div class="nav-r">
+    <a class="btn btn-wood nav-cv" style="padding:10px 18px" href="assets/Ancymol_KK_CV.pdf" download><span class="full">Download CV</span><span class="short">⬇ CV</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+  </div>
 </div></nav>
+
+<!-- MOBILE MENU -->
+<div id="drawer" aria-hidden="true">
+  <small class="k">Menu</small>
+  <div class="dlinks">
+    <a href="#top"><b>00</b>Home<span class="arr">→</span></a>
+    <a href="#capabilities"><b>01</b>Capabilities<span class="arr">→</span></a>
+    <a href="#studio"><b>02</b>Live demos<span class="arr">→</span></a>
+    <a href="#projects"><b>03</b>Projects<span class="arr">→</span></a>
+    <a href="#assistant"><b>🤖</b>AI assistant<span class="arr">→</span></a>
+    <a href="#stack"><b>04</b>Stack<span class="arr">→</span></a>
+    <a href="#experience"><b>05</b>Experience<span class="arr">→</span></a>
+    <a href="#services"><b>06</b>Hire me<span class="arr">→</span></a>
+    <a href="#contact"><b>07</b>Contact<span class="arr">→</span></a>
+  </div>
+  <div class="dfoot">
+    <a class="btn btn-gold wide" href="assets/Ancymol_KK_CV.pdf" download>⬇ Download CV</a>
+    <a class="btn btn-live js-wa" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <button class="btn btn-line js-bot" type="button">🤖 Ask AncyBot</button>
+    <div class="dmeta">B.Sc. Computer Science · CGPA 7.5 · Dubai, UAE</div>
+  </div>
+</div>
 
 <!-- HERO -->
 <header class="hero" id="top"><canvas id="dust"></canvas><div class="wrap">
@@ -667,6 +842,35 @@ footer .sig{display:block;font:italic 600 clamp(56px,10vw,130px)/1 var(--serif);
   <div class="projects" id="plist"></div>
 </div></section>
 
+<!-- AI ASSISTANT -->
+<section id="assistant" class="wood"><div class="wrap">
+  <div class="ab-grid">
+    <div class="ab-bot">
+      <div class="orbit"><i>🎓</i><i>📄</i><i>💬</i><i>⚡</i></div>
+      <div class="orbit o2"></div>
+      <div data-robo></div>
+      <div class="say">Hi! Ask me about Ancy 👋</div>
+    </div>
+    <div class="ab-txt">
+      <span class="eyebrow"><b>✦</b>AI assistant</span>
+      <h2>Ask <em class="foil">AncyBot</em> anything.</h2>
+      <p class="sub">Tap a question — my assistant answers instantly, hands you the CV, or opens WhatsApp. No forms, no waiting.</p>
+      <div class="qgrid">
+        <button class="qcard" data-ask="edu"><i>🎓</i><span>Education<small>B.Sc. Computer Science</small></span></button>
+        <button class="qcard" data-ask="cgpa"><i>📊</i><span>CGPA<small>Academic score</small></span></button>
+        <button class="qcard" data-ask="cv"><i>📄</i><span>Download CV<small>PDF, one tap</small></span></button>
+        <button class="qcard" data-ask="phone"><i>📞</i><span>Contact number<small>Call or WhatsApp</small></span></button>
+        <button class="qcard" data-ask="exp"><i>💼</i><span>Experience<small>4 years, 3 companies</small></span></button>
+        <button class="qcard" data-ask="join"><i>✅</i><span>Availability<small>Notice &amp; visa</small></span></button>
+      </div>
+      <div class="ab-cta">
+        <button class="btn btn-gold js-bot" type="button">🤖 Open the chat</button>
+        <a class="btn btn-live js-wa" href="#" target="_blank" rel="noopener">💬 WhatsApp me</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
 <!-- STACK -->
 <section id="stack" class="wood"><div class="wrap">
   <span class="eyebrow"><b>04</b>Toolkit</span>
@@ -692,7 +896,7 @@ footer .sig{display:block;font:italic 600 clamp(56px,10vw,130px)/1 var(--serif);
     <div class="job reveal"><div class="when">AUG 2022 — NOV 2023</div><h3>Junior Software Engineer</h3><div class="co">Accuron Technologies · Infopark, India</div>
       <ul><li>CRM applications for real-estate and distribution businesses.</li>
       <li>Inventory, product workflow and data-processing modules for the Vango B2B platform, with role-based access.</li></ul></div>
-    <div class="job reveal"><div class="when">2022</div><h3>B.Sc. Computer Science</h3><div class="co">MG University, Kerala · plus 1.5 yrs as Chegg Expert Tutor (algorithms &amp; databases)</div></div>
+    <div class="job reveal"><div class="when">2022</div><h3>B.Sc. Computer Science · CGPA 7.5</h3><div class="co">MG University, Kerala · plus 1.5 yrs as Chegg Expert Tutor (algorithms &amp; databases)</div></div>
   </div>
 </div></section>
 
@@ -731,7 +935,39 @@ footer .sig{display:block;font:italic 600 clamp(56px,10vw,130px)/1 var(--serif);
   </div>
 </div></section>
 <footer><span class="sig">Ancymol</span>© 2026 Ancymol KK · Full Stack Developer &amp; AI Automation Engineer · Dubai, UAE</footer>
-<a class="wa-float" href="https://wa.me/971561835793?text=Hi%20Ancymol%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<!-- FLOATING: WhatsApp + AncyBot (desktop) -->
+<div class="fab-stack">
+  <a class="wa-float js-wa" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c2 1.1 4.2 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6C4.9 9.8 9.9 4.9 16 4.9s11.1 4.9 11.1 10.9S22.1 26.3 16 26.3zm6.1-8.1c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.5z"/></svg></a>
+  <div style="position:relative">
+    <div class="bot-tip" id="botTip">Hi! Need my CV or number? 👋</div>
+    <button class="bot-fab js-bot" type="button" aria-label="Open AncyBot assistant"><div data-robo></div><span class="badge-n">1</span></button>
+  </div>
+</div>
+
+<!-- CHAT PANEL -->
+<div id="bot" role="dialog" aria-label="AncyBot assistant" aria-hidden="true">
+  <div class="bot-h">
+    <div class="av"><div data-robo></div></div>
+    <div><b>AncyBot</b><small>Online · replies instantly</small></div>
+    <button class="x" id="botX" aria-label="Close chat">✕</button>
+  </div>
+  <div class="bot-b" id="botB"></div>
+  <div class="chips" id="botChips"></div>
+  <form class="bot-f" id="botF" autocomplete="off">
+    <input id="botI" placeholder="Ask about CV, CGPA, number…" aria-label="Type your question">
+    <button aria-label="Send">➤</button>
+  </form>
+  <div class="bot-pw">AncyBot · built by Ancymol · answers from her profile</div>
+</div>
+
+<!-- MOBILE DOCK -->
+<div id="dock" role="navigation" aria-label="Quick navigation">
+  <a href="#top" data-sec="top"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</a>
+  <a href="#projects" data-sec="projects"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Work</a>
+  <button class="mid js-bot" type="button" aria-label="Open AncyBot"><div data-robo></div><span>AncyBot</span></button>
+  <a href="#studio" data-sec="studio"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg>Demos</a>
+  <a class="wa js-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c2 1.1 4.2 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm6.1 15.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.5z"/></svg>WhatsApp</a>
+</div>
 
 <script>
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -1113,6 +1349,99 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const tw=.35+.35*Math.sin(p.a*3);x.beginPath();x.arc((p.x+Math.sin(p.a)*.01)*W,p.y*H,p.r*devicePixelRatio,0,7);
  x.fillStyle=`rgba(240,205,140,${tw})`;x.shadowColor='rgba(240,200,120,.9)';x.shadowBlur=8*devicePixelRatio;x.fill()}
  requestAnimationFrame(f)})();})();
+
+/* ================= ROBOT, MENU, ANCYBOT, DOCK ================= */
+(()=>{
+/* --- profile facts the bot answers from (edit here) --- */
+const ME={phone:'+971 56 665 0328',tel:'+971566650328',wa:'971566650328',email:'ancymol.softwaredev@gmail.com',cv:'assets/Ancymol_KK_CV.pdf',cvWeb:'cv.html'};
+const waLink=(t='Hi Ancymol, I saw your portfolio.')=>`https://wa.me/${ME.wa}?text=${encodeURIComponent(t)}`;
+$$('.js-wa').forEach(a=>a.href=waLink());
+
+/* --- robot svg (eyes follow pointer) --- */
+let rid=0;
+const robo=()=>{const g='rg'+(++rid);return `<svg class="robo" viewBox="0 0 120 122" aria-hidden="true"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e2b8"/><stop offset=".55" stop-color="#d9b072"/><stop offset="1" stop-color="#a8743f"/></linearGradient></defs>
+<g class="ant"><line x1="60" y1="24" x2="60" y2="9" stroke="#a8743f" stroke-width="3.5" stroke-linecap="round"/><circle class="bulb" cx="60" cy="8" r="5.5" fill="#7ff0c0"/></g>
+<rect class="ear" x="10" y="50" width="11" height="24" rx="5" fill="#7ff0c0" opacity=".9"/><rect class="ear" x="99" y="50" width="11" height="24" rx="5" fill="#7ff0c0" opacity=".9"/>
+<rect x="18" y="22" width="84" height="74" rx="26" fill="url(#${g})" stroke="#8a5a2b" stroke-width="2"/>
+<rect x="28" y="36" width="64" height="48" rx="18" fill="#21160e"/>
+<g class="eyes"><ellipse cx="46" cy="58" rx="8" ry="9" fill="#7ff0c0"/><ellipse cx="74" cy="58" rx="8" ry="9" fill="#7ff0c0"/>
+<circle class="pupil" cx="46" cy="58" r="3.6" fill="#0d2a1f"/><circle class="pupil" cx="74" cy="58" r="3.6" fill="#0d2a1f"/></g>
+<path class="mouth" d="M51 73 Q60 80 69 73" stroke="#7ff0c0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="35" cy="76" r="3.5" fill="#e0886a" opacity=".55"/><circle cx="85" cy="76" r="3.5" fill="#e0886a" opacity=".55"/>
+<rect x="46" y="95" width="28" height="8" rx="3" fill="#8a5a2b"/><rect x="32" y="102" width="56" height="18" rx="9" fill="url(#${g})" stroke="#8a5a2b" stroke-width="2"/><circle cx="60" cy="111" r="3.5" fill="#7ff0c0" class="bulb"/></svg>`};
+$$('[data-robo]').forEach(n=>n.outerHTML=robo());
+const look=(x,y)=>$$('.robo').forEach(s=>{const r=s.getBoundingClientRect();if(!r.width)return;const dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,m=Math.min(3.2,d/60);
+  s.querySelectorAll('.pupil').forEach(p=>p.style.transform=`translate(${dx/d*m}px,${dy/d*m}px)`)});
+addEventListener('pointermove',e=>look(e.clientX,e.clientY),{passive:true});
+addEventListener('touchstart',e=>{const t=e.touches[0];look(t.clientX,t.clientY)},{passive:true});
+
+/* --- mobile menu --- */
+const B=document.body,burger=$('#burger'),drawer=$('#drawer');
+const menu=o=>{B.classList.toggle('menu-open',o);burger.setAttribute('aria-expanded',o);drawer.setAttribute('aria-hidden',!o)};
+burger.addEventListener('click',()=>menu(!B.classList.contains('menu-open')));
+$$('.dlinks a',drawer).forEach((a,i)=>{a.style.transitionDelay=`${.12+i*.045}s`;a.addEventListener('click',()=>menu(false))});
+$$('.dfoot a',drawer).forEach(a=>a.addEventListener('click',()=>menu(false)));
+addEventListener('resize',()=>{if(innerWidth>960)menu(false)});
+
+/* --- AncyBot --- */
+const QA={
+ edu:{q:'🎓 Education',a:`I'm a <b>B.Sc. Computer Science graduate</b> from MG University, Kerala (2022), with a <b>CGPA of 7.5</b>. I also spent 1.5 years as a Chegg Expert Tutor in algorithms &amp; databases.`,acts:[['⬇ Download CV','cv',1],['📊 CGPA','ask:cgpa']]},
+ cgpa:{q:'📊 CGPA',a:`My CGPA is <b>7.5</b> — B.Sc. Computer Science, MG University (graduated 2022).`,acts:[['⬇ Download CV','cv',1]]},
+ cv:{q:'📄 Download CV',a:`Here's my CV 👇 One tap and the PDF downloads.`,acts:[['⬇ Download CV (PDF)','cv',1],['👀 View online','cvweb']]},
+ phone:{q:'📞 Contact number',a:`You can reach me on <b>${ME.phone}</b> — call or WhatsApp, I reply fast.`,acts:[['💬 WhatsApp','wa',1],['📞 Call now','tel'],['✉️ Email','mail']]},
+ exp:{q:'💼 Experience',a:`<b>4 years</b> as a Full Stack Developer:<br>• <b>United Arab Agencies</b>, Dubai — 2026–now<br>• <b>Zerone Consultancy</b> — Software Engineer L2, 2023–25<br>• <b>Accuron Technologies</b> — 2022–23`,acts:[['See timeline','#experience'],['⬇ CV','cv']]},
+ skills:{q:'🛠️ Skills',a:`AI automation (OpenAI, n8n, Twilio, WhatsApp Cloud API), Laravel / PHP / Node.js, React &amp; Next.js, Magento 2, Shopify, WooCommerce, MySQL and Redis.`,acts:[['Full toolkit','#stack']]},
+ proj:{q:'🚀 Projects',a:`15+ shipped — uaa.ae, an AI WhatsApp lead CRM, iPure Herbs, AnzGlow, plus enterprise Magento for <b>Acer, Foxtel</b> and <b>Caravel Qatar</b>.`,acts:[['View projects','#projects'],['▶ Live demos','#studio']]},
+ join:{q:'✅ Available to join?',a:`Yes! I'm in <b>Dubai on a UAE employment visa</b> and can <b>join immediately</b>.`,acts:[['💬 Let\'s talk','wa',1],['⬇ CV','cv']]},
+ email:{q:'✉️ Email',a:`<b>${ME.email}</b>`,acts:[['✉️ Send email','mail',1]]},
+ wa:{q:'💬 WhatsApp me',a:`Opening WhatsApp… if it doesn't open, tap below.`,acts:[['💬 Open WhatsApp','wa',1]],run:'wa'}
+};
+const MATCH=[['cgpa',/c\.?g\.?p\.?a|gpa|grade|marks?|score|percent/i],['cv',/\bcv\b|resume|résumé|download/i],['email',/e-?mail|gmail/i],['wa',/whats ?app/i],
+ ['phone',/number|phone|call|mobile|contact|reach/i],['edu',/edu|degree|b\.?sc|graduat|college|universit|stud|qualif/i],['join',/avail|join|notice|visa|start|hire|reloc|free/i],
+ ['proj',/project|portfolio|built|work|site|client/i],['skills',/skill|stack|tech|language|framework|know|laravel|react|php|n8n/i],['exp',/experience|job|years|compan|career/i]];
+const body=$('#botB'),chips=$('#botChips');let greeted=false;
+chips.innerHTML=Object.entries(QA).map(([k,v])=>`<button type="button" data-ask="${k}">${v.q}</button>`).join('');
+const scrollB=()=>body.scrollTo({top:body.scrollHeight,behavior:'smooth'});
+const add=(cls,html)=>{const m=el('div','msg '+cls,html);body.appendChild(m);scrollB();return m};
+const act=([label,a,pri])=>{const c=pri?' class="pri"':'';
+ if(a==='cv')return `<a${c} href="${ME.cv}" download>${label}</a>`;
+ if(a==='cvweb')return `<a${c} href="${ME.cvWeb}" target="_blank" rel="noopener">${label}</a>`;
+ if(a==='wa')return `<a${c} href="${waLink()}" target="_blank" rel="noopener">${label}</a>`;
+ if(a==='tel')return `<a${c} href="tel:${ME.tel}">${label}</a>`;
+ if(a==='mail')return `<a${c} href="mailto:${ME.email}?subject=Opportunity%20for%20Ancymol">${label}</a>`;
+ return `<button type="button"${c} data-go="${a}">${label}</button>`};
+const reply=(html,acts)=>{const t=add('b typing','<i></i><i></i><i></i>');
+ setTimeout(()=>{t.remove();add('b',html+(acts?`<div class="acts">${acts.map(act).join('')}</div>`:''))},550+Math.random()*450)};
+const ask=(k,shown)=>{const it=QA[k];add('u',shown||it.q);reply(it.a,it.acts);if(it.run==='wa')setTimeout(()=>open(waLink(),'_blank','noopener'),900)};
+const greet=()=>{if(greeted)return;greeted=true;
+ reply(`Hi 👋 I'm <b>AncyBot</b>, Ancymol's assistant. Ask me anything — or tap a question below.`,[['🎓 Education','ask:edu'],['📊 CGPA','ask:cgpa'],['📄 Download CV','ask:cv'],['📞 Number','ask:phone']])};
+const isM=()=>matchMedia('(max-width:760px)').matches;
+const bot=o=>{B.classList.toggle('bot-open',o);B.classList.toggle('bot-open-m',o&&isM());$('#bot').setAttribute('aria-hidden',!o);if(o){menu(false);greet();if(!isM())setTimeout(()=>$('#botI').focus(),400)}};
+$$('.js-bot').forEach(b=>b.addEventListener('click',()=>bot(!B.classList.contains('bot-open')||b.closest('#drawer'))));
+$('#botX').addEventListener('click',()=>bot(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'){bot(false);menu(false)}});
+document.addEventListener('click',e=>{
+ const q=e.target.closest('[data-ask]');
+ if(q){const k=q.dataset.ask;const was=B.classList.contains('bot-open');bot(true);setTimeout(()=>ask(k),was?0:greeted&&body.children.length>1?150:1300);return}
+ const g=e.target.closest('[data-go]');
+ if(g){const v=g.dataset.go;if(v.startsWith('ask:'))ask(v.slice(4));else{if(isM())bot(false);document.querySelector(v)?.scrollIntoView({behavior:'smooth'})}}});
+$('#botF').addEventListener('submit',e=>{e.preventDefault();const i=$('#botI'),v=i.value.trim();if(!v)return;i.value='';
+ const hit=MATCH.find(([,r])=>r.test(v));
+ if(hit)return ask(hit[0],v.replace(/</g,'&lt;'));
+ add('u',v.replace(/</g,'&lt;'));
+ if(/^(hi|hello|hey|hai|salam|hlo)\b/i.test(v))return reply(`Hello! 😊 What would you like to know — education, CGPA, CV or contact number?`);
+ if(/thank/i.test(v))return reply(`You're welcome! Have a great day 🙌`,[['💬 WhatsApp Ancymol','wa',1]]);
+ reply(`I'm not sure about that one — Ancymol can answer directly on WhatsApp. Or try a quick question:`,[['💬 Ask on WhatsApp','wa',1],['📄 CV','ask:cv'],['📞 Number','ask:phone']])});
+/* tooltip nudge (desktop) */
+setTimeout(()=>{if(!B.classList.contains('bot-open')){$('#botTip').classList.add('show');setTimeout(()=>$('#botTip').classList.remove('show'),5000)}},6000);
+
+/* --- active section → dock + drawer --- */
+const secs=$$('header#top, section[id]');
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id;
+ $$('#dock [data-sec]').forEach(a=>a.classList.toggle('on',a.dataset.sec===id));
+ $$('.dlinks a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>so.observe(s));
+})();
 </script>
 </body>
 </html>
